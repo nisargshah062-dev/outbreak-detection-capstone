@@ -14,6 +14,7 @@ optuna         # DAI weight learning (TPE sampler)
 scikit-optimize  # DAI weight learning (Gaussian-process Bayesian optimization)
 deap           # DAI weight learning (genetic algorithm)
 pyswarms       # DAI weight learning (particle swarm optimization)
+streamlit      # Streamlit web dashboard (dashboard.py)
 requests       # src/ingest.py always calls src/real_data_collector.py (Google News RSS,
                # TOI RSS, GDELT, NewsAPI, WHO FluNet, Mastodon, Wikipedia Pageviews), which
                # needs this even if you never set an API key -- so it's required to import
