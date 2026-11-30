@@ -1,0 +1,120 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-07,Delhi,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-07,Delhi,fever,news_api,0,0.0125,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-11,Delhi,fever,news_api,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-12,Delhi,headache,gdelt,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-13,Delhi,fever,gdelt,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-14,Delhi,headache,news_api,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-15,Delhi,fever,gdelt,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-19,Delhi,headache,gdelt,0,0.0108,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-21,Delhi,headache,gdelt,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-22,Delhi,fever,gdelt,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-23,Delhi,fever,news_api,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-07 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-07 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-11 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-12 00:00:00,Delhi,headache,gdelt,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-13 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-14 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-15 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-19 00:00:00,Delhi,headache,gdelt,0,0.0108,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-21 00:00:00,Delhi,headache,gdelt,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-22 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-23 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Schools in Delhi report increased absences linked to fever,2024-03-01 00:00:00,Delhi,fever,news_api,1,0.9884,1,False
+Local health department monitoring cluster of rash in Delhi,2024-03-01 00:00:00,Delhi,rash,news_api,1,0.9903,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-02 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi clinics report surge in patients with body ache,2024-03-03 00:00:00,Delhi,body ache,gdelt,1,0.9906,1,False
+Health officials in Delhi confirm rise in headache cases,2024-03-03 00:00:00,Delhi,headache,news_api,1,0.9882,1,False
+Schools in Delhi report increased absences linked to fever,2024-03-04 00:00:00,Delhi,fever,gdelt,1,0.9884,1,False
+Delhi clinics report surge in patients with nausea,2024-03-04 00:00:00,Delhi,nausea,gdelt,1,0.9908,1,False
+Health officials in Delhi confirm rise in body ache cases,2024-03-05 00:00:00,Delhi,body ache,gdelt,1,0.988,1,False
+Delhi hospital sees uptick in emergency visits for rash,2024-03-05 00:00:00,Delhi,rash,gdelt,1,0.9918,1,False
+Delhi hospital sees uptick in emergency visits for headache,2024-03-06 00:00:00,Delhi,headache,news_api,1,0.9907,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-07 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-08 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-09 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-10 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-11 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-11 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-12 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-13 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-14 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-15 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-18 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-20 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-21 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi hospital sees uptick in emergency visits for rash,2024-03-27 00:00:00,Delhi,rash,gdelt,1,0.9918,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-29 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-01 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Schools in Delhi report increased absences linked to fever,2024-03-02 00:00:00,Delhi,fever,news_api,1,0.9884,1,False
+Local health department monitoring cluster of rash in Delhi,2024-03-02 00:00:00,Delhi,rash,news_api,1,0.9903,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-03 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi clinics report surge in patients with body ache,2024-03-04 00:00:00,Delhi,body ache,gdelt,1,0.9906,1,False
+Health officials in Delhi confirm rise in headache cases,2024-03-04 00:00:00,Delhi,headache,news_api,1,0.9882,1,False
+Schools in Delhi report increased absences linked to fever,2024-03-05 00:00:00,Delhi,fever,gdelt,1,0.9884,1,False
+Delhi clinics report surge in patients with nausea,2024-03-05 00:00:00,Delhi,nausea,gdelt,1,0.9908,1,False
+Health officials in Delhi confirm rise in body ache cases,2024-03-06 00:00:00,Delhi,body ache,gdelt,1,0.988,1,False
+Delhi hospital sees uptick in emergency visits for rash,2024-03-06 00:00:00,Delhi,rash,gdelt,1,0.9918,1,False
+Delhi hospital sees uptick in emergency visits for headache,2024-03-07 00:00:00,Delhi,headache,news_api,1,0.9907,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-08 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-09 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-10 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-11 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-12 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-12 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-13 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-14 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-15 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-16 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-19 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-21 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-22 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi hospital sees uptick in emergency visits for rash,2024-03-28 00:00:00,Delhi,rash,gdelt,1,0.9918,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-30 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-02 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-04 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-06 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-08 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local health department monitoring cluster of fatigue in Delhi,2024-03-10 00:00:00,Delhi,fatigue,gdelt,1,0.9899,1,False
+Local health department monitoring cluster of rash in Delhi,2024-03-10 00:00:00,Delhi,rash,gdelt,1,0.9903,1,False
+Health officials in Delhi confirm rise in shortness of breath cases,2024-03-10 00:00:00,Delhi,shortness of breath,news_api,1,0.9882,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-14 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-17 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-18 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-22 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-25 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-30 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-01 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-03 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-04 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-10 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-13 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-15 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local health department monitoring cluster of fatigue in Delhi,2024-03-19 00:00:00,Delhi,fatigue,gdelt,1,0.9899,1,False
+Local health department monitoring cluster of rash in Delhi,2024-03-19 00:00:00,Delhi,rash,gdelt,1,0.9903,1,False
+Health officials in Delhi confirm rise in shortness of breath cases,2024-03-19 00:00:00,Delhi,shortness of breath,news_api,1,0.9882,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-21 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-23 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-26 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-27 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-29 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-31 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-01 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-03 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-04 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-06 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-10 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-11 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-13 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-15 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-17 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local health department monitoring cluster of fatigue in Delhi,2024-03-19 00:00:00,Delhi,fatigue,gdelt,1,0.9899,1,False
+Local health department monitoring cluster of rash in Delhi,2024-03-19 00:00:00,Delhi,rash,gdelt,1,0.9903,1,False
+Health officials in Delhi confirm rise in shortness of breath cases,2024-03-19 00:00:00,Delhi,shortness of breath,news_api,1,0.9882,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-21 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-23 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-26 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2024-03-27 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2024-03-29 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2024-03-31 00:00:00,Delhi,headache,news_api,0,0.0093,0,False

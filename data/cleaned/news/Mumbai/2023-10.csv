@@ -1,0 +1,34 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-11,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-18,Mumbai,headache,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-20,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-24,Mumbai,headache,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-26,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-11 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-18 00:00:00,Mumbai,headache,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-20 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-24 00:00:00,Mumbai,headache,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-26 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2023-10-07 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-08 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2023-10-09 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-10 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-13 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2023-10-15 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-18 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2023-10-24 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2023-10-01 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2023-10-08 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-09 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2023-10-10 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-11 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-14 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2023-10-16 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-19 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2023-10-25 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-25 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2023-10-28 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-31 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-25 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2023-10-28 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2023-10-31 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False

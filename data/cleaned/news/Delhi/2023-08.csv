@@ -1,0 +1,44 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-05,Delhi,fever,gdelt,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-12,Delhi,fever,gdelt,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-18,Delhi,headache,gdelt,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-20,Delhi,fever,news_api,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-20,Delhi,headache,news_api,0,0.0108,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-21,Delhi,headache,gdelt,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-29,Delhi,fever,news_api,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-05 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-12 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-18 00:00:00,Delhi,headache,gdelt,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-20 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-20 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-21 00:00:00,Delhi,headache,gdelt,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-29 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-08-05 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-11 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-13 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-08-14 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-15 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-16 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-08-16 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-19 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-20 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-29 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-08-06 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-12 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-14 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-08-15 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-17 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-08-17 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-20 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-21 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-30 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-08-06 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-12 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-14 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-08-15 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-16 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-17 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-08-17 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-20 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-08-21 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-08-30 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True

@@ -1,0 +1,141 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Kolkata clinics report surge in patients with body ache,2026-05-08,Kolkata,body ache,gdelt,1,0.936,1,False
+The Secular Ghosts of Park Street | Sreejith Kalandy,2026-05-22 00:00:00,Kolkata,malaria,gdelt,1,0.7999,1,False
+क्यों कभी शादी नहीं कर पाए रस्किन बॉन्ड ? 92वें जन्मदिन पर जानिए उनकी जिंदगी का सबसे बड़ा सच | Why could Ruskin Bond never get married ? Know the biggest truth of his life on his 92nd birthday,2026-05-18 00:00:00,Kolkata,malaria,gdelt,1,0.7999,1,False
+What is Norovirus ? Caribbean Princess cruise ship outbreak sparks global concern ; Is India at risk too ? ,2026-05-11 00:00:00,Kolkata,influenza,gdelt,1,0.7999,1,False
+The Secular Ghosts of Park Street | Sreejith Kalandy,2026-05-22 00:00:00,Kolkata,malaria,gdelt,1,0.8584,1,False
+क्यों कभी शादी नहीं कर पाए रस्किन बॉन्ड ? 92वें जन्मदिन पर जानिए उनकी जिंदगी का सबसे बड़ा सच | Why could Ruskin Bond never get married ? Know the biggest truth of his life on his 92nd birthday,2026-05-18 00:00:00,Kolkata,malaria,gdelt,1,0.8584,1,False
+What is Norovirus ? Caribbean Princess cruise ship outbreak sparks global concern ; Is India at risk too ? ,2026-05-11 00:00:00,Kolkata,influenza,gdelt,1,0.8584,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-01 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-03 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-08 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-11 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-14 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-22 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-23 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-24 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-27 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-27 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for fever,2026-05-29 00:00:00,Kolkata,fever,news_api,1,0.9784,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-30 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-30 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-02 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-04 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-09 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-12 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-15 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-23 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-24 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-25 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-28 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-28 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for fever,2026-05-30 00:00:00,Kolkata,fever,news_api,1,0.9784,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-31 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-31 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+What is Norovirus ? Caribbean Princess cruise ship outbreak sparks global concern ; Is India at risk too ? ,2026-05-11 00:00:00,Kolkata,influenza,gdelt,1,0.8986,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-02 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-03 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-04 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Schools in Kolkata report increased absences linked to fatigue,2026-05-05 00:00:00,Kolkata,fatigue,news_api,1,0.9903,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-06 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-08 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-17 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-22 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-24 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-28 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-28 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-31 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+What is Norovirus ? Caribbean Princess cruise ship outbreak sparks global concern ; Is India at risk too ? ,2026-05-11 00:00:00,Kolkata,influenza,gdelt,1,0.9035,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2026-05-20 00:00:00,Kolkata,chills,gdelt,1,0.9904,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-25 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-28 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+"Ayushman Bharat enrollment begins in West Bengal , benefits likely from July : CM Suvendu Adhikari",2026-05-23 00:00:00,Kolkata,dengue,gdelt,1,0.9035,1,False
+ഫാത്തിമ ഹവ്വ പ്രതിസന്ധികളെ അതിജീവിച്ച കഥ | From Darkness to Harmony : The Inspiring Journey of Fatima Hawa,2026-05-28 00:00:00,Kolkata,fever,gdelt,1,0.9035,1,False
+The Secular Ghosts of Park Street | Sreejith Kalandy,2026-05-22 00:00:00,Kolkata,fever,gdelt,1,0.9035,1,False
+Everybody cooked for me except me,2026-05-17 00:00:00,Kolkata,fever,gdelt,1,0.9035,1,False
+"Prakash Mehra Death Anniversary : Zanjeer Movie Script , Amitabh Bachchan Angry Young Man Journey",2026-05-17 00:00:00,Kolkata,fever,gdelt,1,0.9035,1,False
+Can people catch infections from plants ? ,2026-05-16 00:00:00,Kolkata,fever,gdelt,1,0.9035,1,False
+Trincas Revives Live Music Format Lost from Indian Dining Floors Over Half a Century Ago,2026-05-15 00:00:00,Kolkata,fever,gdelt,1,0.9035,1,False
+What is Norovirus ? Caribbean Princess cruise ship outbreak sparks global concern ; Is India at risk too ? ,2026-05-11 00:00:00,Kolkata,fever,gdelt,1,0.9035,1,False
+  Not like Covid : Indian - American scientist says there is no need to panic over Hantavirus in US,2026-05-10 00:00:00,Kolkata,fever,gdelt,1,0.9035,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2026-05-21 00:00:00,Kolkata,chills,gdelt,1,0.9904,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-26 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-29 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+क्यों कभी शादी नहीं कर पाए रस्किन बॉन्ड ? 92वें जन्मदिन पर जानिए उनकी जिंदगी का सबसे बड़ा सच | Why could Ruskin Bond never get married ? Know the biggest truth of his life on his 92nd birthday,2026-05-18 00:00:00,Kolkata,malaria,gdelt,1,0.9035,1,False
+Schools in Kolkata report increased absences linked to cough,2026-05-04 00:00:00,Kolkata,cough,gdelt,1,0.9896,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-05 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-08 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local health department monitoring cluster of nausea in Kolkata,2026-05-15 00:00:00,Kolkata,nausea,news_api,1,0.9931,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-15 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Schools in Kolkata report increased absences linked to loss of appetite,2026-05-16 00:00:00,Kolkata,loss of appetite,news_api,1,0.9898,1,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2026-05-16 00:00:00,Kolkata,loss of appetite,news_api,1,0.9873,1,False
+Schools in Kolkata report increased absences linked to nausea,2026-05-17 00:00:00,Kolkata,nausea,gdelt,1,0.9894,1,False
+Schools in Kolkata report increased absences linked to muscle pain,2026-05-18 00:00:00,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2026-05-18 00:00:00,Kolkata,rash,news_api,1,0.9908,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2026-05-19 00:00:00,Kolkata,loss of appetite,news_api,1,0.9887,1,False
+Kolkata clinics report surge in patients with vomiting,2026-05-20 00:00:00,Kolkata,vomiting,gdelt,1,0.9893,1,False
+Local health department monitoring cluster of headache in Kolkata,2026-05-20 00:00:00,Kolkata,headache,news_api,1,0.9873,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-21 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-22 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2026-05-22 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9873,1,False
+Kolkata clinics report surge in patients with vomiting,2026-05-23 00:00:00,Kolkata,vomiting,gdelt,1,0.9893,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2026-05-23 00:00:00,Kolkata,nausea,news_api,1,0.9906,1,False
+Local health department monitoring cluster of vomiting in Kolkata,2026-05-24 00:00:00,Kolkata,vomiting,news_api,1,0.9927,1,False
+Health officials in Kolkata confirm rise in headache cases,2026-05-24 00:00:00,Kolkata,headache,news_api,1,0.9864,1,False
+Schools in Kolkata report increased absences linked to fever,2026-05-24 00:00:00,Kolkata,fever,news_api,1,0.987,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2026-05-25 00:00:00,Kolkata,muscle pain,gdelt,1,0.9881,1,False
+Local health department monitoring cluster of headache in Kolkata,2026-05-25 00:00:00,Kolkata,headache,gdelt,1,0.9873,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2026-05-26 00:00:00,Kolkata,nausea,gdelt,1,0.9906,1,False
+Local health department monitoring cluster of nausea in Kolkata,2026-05-26 00:00:00,Kolkata,nausea,news_api,1,0.9931,1,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2026-05-26 00:00:00,Kolkata,muscle pain,news_api,1,0.9903,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2026-05-27 00:00:00,Kolkata,loss of appetite,news_api,1,0.9887,1,False
+Kolkata clinics report surge in patients with headache,2026-05-27 00:00:00,Kolkata,headache,gdelt,1,0.9882,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2026-05-27 00:00:00,Kolkata,body ache,gdelt,1,0.9901,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-27 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local health department monitoring cluster of fever in Kolkata,2026-05-28 00:00:00,Kolkata,fever,gdelt,1,0.987,1,False
+Kolkata clinics report surge in patients with vomiting,2026-05-28 00:00:00,Kolkata,vomiting,news_api,1,0.9893,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2026-05-29 00:00:00,Kolkata,nausea,gdelt,1,0.9906,1,False
+Kolkata clinics report surge in patients with loss of appetite,2026-05-29 00:00:00,Kolkata,loss of appetite,news_api,1,0.9892,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2026-05-30 00:00:00,Kolkata,fever,news_api,1,0.9891,1,False
+Health officials in Kolkata confirm rise in fever cases,2026-05-30 00:00:00,Kolkata,fever,news_api,1,0.9853,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2026-05-30 00:00:00,Kolkata,nausea,news_api,1,0.9906,1,False
+Kolkata clinics report surge in patients with muscle pain,2026-05-31 00:00:00,Kolkata,muscle pain,gdelt,1,0.9895,1,False
+Schools in Kolkata report increased absences linked to rash,2026-05-31 00:00:00,Kolkata,rash,news_api,1,0.9894,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-06 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-07 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-09 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Schools in Kolkata report increased absences linked to cough,2026-05-13 00:00:00,Kolkata,cough,gdelt,1,0.9896,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-14 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-17 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local health department monitoring cluster of nausea in Kolkata,2026-05-24 00:00:00,Kolkata,nausea,news_api,1,0.9931,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-24 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Schools in Kolkata report increased absences linked to loss of appetite,2026-05-25 00:00:00,Kolkata,loss of appetite,news_api,1,0.9898,1,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2026-05-25 00:00:00,Kolkata,loss of appetite,news_api,1,0.9873,1,False
+Schools in Kolkata report increased absences linked to nausea,2026-05-26 00:00:00,Kolkata,nausea,gdelt,1,0.9894,1,False
+Schools in Kolkata report increased absences linked to muscle pain,2026-05-27 00:00:00,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2026-05-27 00:00:00,Kolkata,rash,news_api,1,0.9908,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2026-05-28 00:00:00,Kolkata,loss of appetite,news_api,1,0.9887,1,False
+Kolkata clinics report surge in patients with vomiting,2026-05-29 00:00:00,Kolkata,vomiting,gdelt,1,0.9893,1,False
+Local health department monitoring cluster of headache in Kolkata,2026-05-29 00:00:00,Kolkata,headache,news_api,1,0.9873,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-30 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-31 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2026-05-31 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9873,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-06 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-07 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-09 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Schools in Kolkata report increased absences linked to cough,2026-05-13 00:00:00,Kolkata,cough,gdelt,1,0.9896,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-05-14 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-17 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local health department monitoring cluster of nausea in Kolkata,2026-05-24 00:00:00,Kolkata,nausea,news_api,1,0.9931,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-24 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Schools in Kolkata report increased absences linked to loss of appetite,2026-05-25 00:00:00,Kolkata,loss of appetite,news_api,1,0.9898,1,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2026-05-25 00:00:00,Kolkata,loss of appetite,news_api,1,0.9873,1,False
+Schools in Kolkata report increased absences linked to nausea,2026-05-26 00:00:00,Kolkata,nausea,gdelt,1,0.9894,1,False
+Schools in Kolkata report increased absences linked to muscle pain,2026-05-27 00:00:00,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2026-05-27 00:00:00,Kolkata,rash,news_api,1,0.9908,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2026-05-28 00:00:00,Kolkata,loss of appetite,news_api,1,0.9887,1,False
+Kolkata clinics report surge in patients with vomiting,2026-05-29 00:00:00,Kolkata,vomiting,gdelt,1,0.9893,1,False
+Local health department monitoring cluster of headache in Kolkata,2026-05-29 00:00:00,Kolkata,headache,news_api,1,0.9873,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-05-30 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-05-31 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2026-05-31 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9873,1,False

@@ -1,0 +1,446 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-07,Mumbai,fatigue,gdelt,1,0.9408,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-07,Mumbai,fatigue,gdelt,1,0.9314,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-04-08,Mumbai,shortness of breath,gdelt,1,0.9296,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-08,Mumbai,fatigue,gdelt,1,0.9349,1,False
+Mumbai clinics report surge in patients with chills,2026-04-15,Mumbai,chills,gdelt,1,0.9332,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-04 00:00:00,Mumbai,sore throat,gdelt,1,0.9278,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-06 00:00:00,Mumbai,cough,gdelt,1,0.9327,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-06 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9127,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-08 00:00:00,Mumbai,fatigue,news_api,1,0.9355,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-09 00:00:00,Mumbai,shortness of breath,news_api,1,0.9309,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-09 00:00:00,Mumbai,cough,news_api,1,0.9167,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-04-10 00:00:00,Mumbai,sore throat,gdelt,1,0.935,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-13 00:00:00,Mumbai,chills,gdelt,1,0.9347,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-18 00:00:00,Mumbai,shortness of breath,news_api,1,0.9258,1,False
+Mumbai clinics report surge in patients with cough,2026-04-25 00:00:00,Mumbai,cough,news_api,1,0.9301,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2026-04-01 00:00:00,Mumbai,headache,gdelt,1,0.9311,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-01 00:00:00,Mumbai,sore throat,news_api,1,0.9361,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-02 00:00:00,Mumbai,fatigue,gdelt,1,0.93,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-07 00:00:00,Mumbai,cough,news_api,1,0.9399,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-04-08 00:00:00,Mumbai,sore throat,news_api,1,0.9326,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-09 00:00:00,Mumbai,sore throat,gdelt,1,0.9267,1,False
+Mumbai clinics report surge in patients with cough,2026-04-09 00:00:00,Mumbai,cough,news_api,1,0.929,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-10 00:00:00,Mumbai,cough,gdelt,1,0.9179,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-11 00:00:00,Mumbai,fatigue,gdelt,1,0.936,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-12 00:00:00,Mumbai,shortness of breath,news_api,1,0.9305,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-15 00:00:00,Mumbai,cough,news_api,1,0.9366,1,False
+Mumbai clinics report surge in patients with chills,2026-04-16 00:00:00,Mumbai,chills,gdelt,1,0.9292,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-02 00:00:00,Mumbai,chills,news_api,1,0.9375,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-04 00:00:00,Mumbai,fatigue,gdelt,1,0.9328,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-04 00:00:00,Mumbai,sore throat,news_api,1,0.9321,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-04-05 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9306,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-06 00:00:00,Mumbai,fatigue,gdelt,1,0.9402,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-06 00:00:00,Mumbai,sore throat,news_api,1,0.9329,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-09 00:00:00,Mumbai,cough,gdelt,1,0.939,1,False
+Mumbai clinics report surge in patients with cough,2026-04-13 00:00:00,Mumbai,cough,news_api,1,0.9317,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-17 00:00:00,Mumbai,chills,news_api,1,0.9349,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-01 00:00:00,Mumbai,sore throat,news_api,1,0.9343,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-08 00:00:00,Mumbai,fatigue,gdelt,1,0.9408,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-08 00:00:00,Mumbai,fatigue,gdelt,1,0.9314,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-04-09 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9296,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-09 00:00:00,Mumbai,fatigue,gdelt,1,0.9349,1,False
+Mumbai clinics report surge in patients with chills,2026-04-16 00:00:00,Mumbai,chills,gdelt,1,0.9332,1,False
+Mumbai clinics report surge in patients with chills,2026-04-01 00:00:00,Mumbai,chills,news_api,1,0.932,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-02 00:00:00,Mumbai,fatigue,gdelt,1,0.9354,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-03 00:00:00,Mumbai,cough,news_api,1,0.9196,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-04 00:00:00,Mumbai,fatigue,news_api,1,0.9283,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-04 00:00:00,Mumbai,fatigue,news_api,1,0.9288,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-04-07 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9331,1,False
+Schools in Mumbai report increased absences linked to sore throat,2026-04-11 00:00:00,Mumbai,sore throat,news_api,1,0.931,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-12 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9254,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-12 00:00:00,Mumbai,fatigue,news_api,1,0.9339,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-13 00:00:00,Mumbai,chills,news_api,1,0.938,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-13 00:00:00,Mumbai,chills,gdelt,1,0.9294,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-04-14 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9259,1,False
+Mumbai clinics report surge in patients with cough,2026-04-16 00:00:00,Mumbai,cough,news_api,1,0.9296,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-19 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9152,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-02 00:00:00,Mumbai,chills,news_api,1,0.9329,1,False
+Mumbai clinics report surge in patients with cough,2026-04-02 00:00:00,Mumbai,cough,news_api,1,0.9336,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-04-04 00:00:00,Mumbai,fatigue,news_api,1,0.915,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-04 00:00:00,Mumbai,sore throat,gdelt,1,0.9263,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-05 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9319,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-06 00:00:00,Mumbai,sore throat,gdelt,1,0.913,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-08 00:00:00,Mumbai,chills,gdelt,1,0.93,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-04-09 00:00:00,Mumbai,sore throat,news_api,1,0.93,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-14 00:00:00,Mumbai,chills,news_api,1,0.9364,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-04-01 00:00:00,Mumbai,shortness of breath,news_api,1,0.9221,1,False
+Mumbai clinics report surge in patients with chills,2026-04-05 00:00:00,Mumbai,chills,news_api,1,0.9297,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-05 00:00:00,Mumbai,chills,gdelt,1,0.9363,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-06 00:00:00,Mumbai,cough,news_api,1,0.9237,1,False
+Mumbai clinics report surge in patients with cough,2026-04-06 00:00:00,Mumbai,cough,gdelt,1,0.9294,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-06 00:00:00,Mumbai,cough,gdelt,1,0.9384,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-04-10 00:00:00,Mumbai,fatigue,news_api,1,0.9143,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-12 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9284,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-13 00:00:00,Mumbai,fever,news_api,1,0.91,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-13 00:00:00,Mumbai,chills,gdelt,1,0.9239,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-14 00:00:00,Mumbai,sore throat,news_api,1,0.934,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-14 00:00:00,Mumbai,fatigue,news_api,1,0.9257,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-14 00:00:00,Mumbai,cough,news_api,1,0.936,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-04-17 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9316,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-19 00:00:00,Mumbai,sore throat,gdelt,1,0.9294,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-01 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9309,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-01 00:00:00,Mumbai,chills,gdelt,1,0.9324,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-02 00:00:00,Mumbai,sore throat,news_api,1,0.9343,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-09 00:00:00,Mumbai,fatigue,gdelt,1,0.9408,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-09 00:00:00,Mumbai,fatigue,gdelt,1,0.9314,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-04-10 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9296,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-10 00:00:00,Mumbai,fatigue,gdelt,1,0.9349,1,False
+Mumbai clinics report surge in patients with chills,2026-04-17 00:00:00,Mumbai,chills,gdelt,1,0.9332,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-03 00:00:00,Mumbai,fatigue,gdelt,1,0.9316,1,False
+Schools in Mumbai report increased absences linked to sore throat,2026-04-04 00:00:00,Mumbai,sore throat,news_api,1,0.931,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-06 00:00:00,Mumbai,shortness of breath,news_api,1,0.9163,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-04-08 00:00:00,Mumbai,fever,gdelt,1,0.9021,1,False
+Mumbai clinics report surge in patients with cough,2026-04-09 00:00:00,Mumbai,cough,gdelt,1,0.934,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-10 00:00:00,Mumbai,chills,news_api,1,0.9375,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-11 00:00:00,Mumbai,sore throat,news_api,1,0.9312,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-12 00:00:00,Mumbai,fatigue,gdelt,1,0.9365,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-14 00:00:00,Mumbai,sore throat,news_api,1,0.914,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-16 00:00:00,Mumbai,shortness of breath,news_api,1,0.9315,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-17 00:00:00,Mumbai,chills,gdelt,1,0.9372,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-21 00:00:00,Mumbai,cough,news_api,1,0.9293,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-22 00:00:00,Mumbai,shortness of breath,news_api,1,0.9302,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-29 00:00:00,Mumbai,cough,news_api,1,0.9368,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-01 00:00:00,Mumbai,chills,gdelt,1,0.9387,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-03 00:00:00,Mumbai,cough,news_api,1,0.9383,1,False
+Mumbai clinics report surge in patients with chills,2026-04-05 00:00:00,Mumbai,chills,news_api,1,0.932,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-06 00:00:00,Mumbai,fatigue,gdelt,1,0.9354,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-07 00:00:00,Mumbai,cough,news_api,1,0.9196,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-08 00:00:00,Mumbai,fatigue,news_api,1,0.9283,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-08 00:00:00,Mumbai,fatigue,news_api,1,0.9288,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-04-11 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9331,1,False
+Schools in Mumbai report increased absences linked to sore throat,2026-04-15 00:00:00,Mumbai,sore throat,news_api,1,0.931,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-16 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9254,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-16 00:00:00,Mumbai,fatigue,news_api,1,0.9339,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-17 00:00:00,Mumbai,chills,news_api,1,0.938,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-17 00:00:00,Mumbai,chills,gdelt,1,0.9294,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-04-18 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9259,1,False
+Mumbai clinics report surge in patients with cough,2026-04-20 00:00:00,Mumbai,cough,news_api,1,0.9296,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-23 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9152,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-01 00:00:00,Mumbai,cough,news_api,1,0.9139,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-04 00:00:00,Mumbai,shortness of breath,gdelt,1,0.931,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-04-05 00:00:00,Mumbai,shortness of breath,news_api,1,0.9221,1,False
+Mumbai clinics report surge in patients with chills,2026-04-09 00:00:00,Mumbai,chills,news_api,1,0.9297,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-09 00:00:00,Mumbai,chills,gdelt,1,0.9363,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-10 00:00:00,Mumbai,cough,news_api,1,0.9237,1,False
+Mumbai clinics report surge in patients with cough,2026-04-10 00:00:00,Mumbai,cough,gdelt,1,0.9294,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-10 00:00:00,Mumbai,cough,gdelt,1,0.9384,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-04-14 00:00:00,Mumbai,fatigue,news_api,1,0.9143,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-16 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9284,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-17 00:00:00,Mumbai,fever,news_api,1,0.91,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-17 00:00:00,Mumbai,chills,gdelt,1,0.9239,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-18 00:00:00,Mumbai,sore throat,news_api,1,0.934,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-18 00:00:00,Mumbai,fatigue,news_api,1,0.9257,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-18 00:00:00,Mumbai,cough,news_api,1,0.936,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-04-21 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9316,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-23 00:00:00,Mumbai,sore throat,gdelt,1,0.9294,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-01 00:00:00,Mumbai,chills,gdelt,1,0.9352,1,False
+Schools in Mumbai report increased absences linked to sore throat,2026-04-03 00:00:00,Mumbai,sore throat,gdelt,1,0.9261,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-04 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9286,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-08 00:00:00,Mumbai,fatigue,gdelt,1,0.9316,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-08 00:00:00,Mumbai,sore throat,news_api,1,0.9311,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-09 00:00:00,Mumbai,sore throat,gdelt,1,0.9151,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-09 00:00:00,Mumbai,cough,news_api,1,0.9315,1,False
+Mumbai clinics report surge in patients with cough,2026-04-09 00:00:00,Mumbai,cough,news_api,1,0.9298,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-04-10 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9276,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-12 00:00:00,Mumbai,cough,news_api,1,0.9351,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-12 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9262,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-14 00:00:00,Mumbai,cough,gdelt,1,0.9151,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-04-15 00:00:00,Mumbai,shortness of breath,news_api,1,0.9306,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-18 00:00:00,Mumbai,chills,gdelt,1,0.9295,1,False
+Mumbai clinics report surge in patients with chills,2026-04-18 00:00:00,Mumbai,chills,gdelt,1,0.9299,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-20 00:00:00,Mumbai,fatigue,gdelt,1,0.9313,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-29 00:00:00,Mumbai,chills,gdelt,1,0.9315,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-01 00:00:00,Mumbai,fatigue,gdelt,1,0.928,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-02 00:00:00,Mumbai,fatigue,news_api,1,0.9279,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-03 00:00:00,Mumbai,sore throat,news_api,1,0.9122,1,False
+Mumbai clinics report surge in patients with cough,2026-04-04 00:00:00,Mumbai,cough,news_api,1,0.9298,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-05 00:00:00,Mumbai,chills,news_api,1,0.9394,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-06 00:00:00,Mumbai,shortness of breath,news_api,1,0.9149,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-07 00:00:00,Mumbai,cough,gdelt,1,0.9124,1,False
+Schools in Mumbai report increased absences linked to sore throat,2026-04-08 00:00:00,Mumbai,sore throat,news_api,1,0.9241,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-10 00:00:00,Mumbai,shortness of breath,gdelt,1,0.924,1,False
+Mumbai clinics report surge in patients with chills,2026-04-12 00:00:00,Mumbai,chills,gdelt,1,0.9282,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-14 00:00:00,Mumbai,cough,gdelt,1,0.939,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-01 00:00:00,Mumbai,chills,gdelt,1,0.9365,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-02 00:00:00,Mumbai,fatigue,news_api,1,0.9296,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-03 00:00:00,Mumbai,cough,news_api,1,0.9346,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-04 00:00:00,Mumbai,sore throat,gdelt,1,0.9144,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-08 00:00:00,Mumbai,sore throat,gdelt,1,0.9278,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-10 00:00:00,Mumbai,cough,gdelt,1,0.9327,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-10 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9127,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-12 00:00:00,Mumbai,fatigue,news_api,1,0.9355,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-13 00:00:00,Mumbai,shortness of breath,news_api,1,0.9309,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-13 00:00:00,Mumbai,cough,news_api,1,0.9167,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-04-14 00:00:00,Mumbai,sore throat,gdelt,1,0.935,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-17 00:00:00,Mumbai,chills,gdelt,1,0.9347,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-22 00:00:00,Mumbai,shortness of breath,news_api,1,0.9258,1,False
+Mumbai clinics report surge in patients with cough,2026-04-29 00:00:00,Mumbai,cough,news_api,1,0.9301,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-01 00:00:00,Mumbai,chills,gdelt,1,0.9337,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-04-01 00:00:00,Mumbai,fatigue,news_api,1,0.9133,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-03 00:00:00,Mumbai,fatigue,news_api,1,0.9322,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-04-04 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9305,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-05 00:00:00,Mumbai,chills,gdelt,1,0.9365,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-06 00:00:00,Mumbai,fatigue,news_api,1,0.9296,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-07 00:00:00,Mumbai,cough,news_api,1,0.9346,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-08 00:00:00,Mumbai,sore throat,gdelt,1,0.9144,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-12 00:00:00,Mumbai,sore throat,gdelt,1,0.9278,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-14 00:00:00,Mumbai,cough,gdelt,1,0.9327,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-14 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9127,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-16 00:00:00,Mumbai,fatigue,news_api,1,0.9355,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-17 00:00:00,Mumbai,shortness of breath,news_api,1,0.9309,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-17 00:00:00,Mumbai,cough,news_api,1,0.9167,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-04-18 00:00:00,Mumbai,sore throat,gdelt,1,0.935,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-21 00:00:00,Mumbai,chills,gdelt,1,0.9347,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-26 00:00:00,Mumbai,shortness of breath,news_api,1,0.9258,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-01 00:00:00,Mumbai,chills,gdelt,1,0.9263,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-04-01 00:00:00,Mumbai,fatigue,news_api,1,0.9051,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-03 00:00:00,Mumbai,fatigue,news_api,1,0.923,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-04-04 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9225,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-05 00:00:00,Mumbai,chills,gdelt,1,0.9297,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-06 00:00:00,Mumbai,fatigue,news_api,1,0.9221,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-07 00:00:00,Mumbai,cough,news_api,1,0.9258,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-08 00:00:00,Mumbai,sore throat,gdelt,1,0.9063,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-12 00:00:00,Mumbai,sore throat,gdelt,1,0.9203,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-14 00:00:00,Mumbai,cough,gdelt,1,0.9236,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-14 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9039,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-16 00:00:00,Mumbai,fatigue,news_api,1,0.9284,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-17 00:00:00,Mumbai,shortness of breath,news_api,1,0.9306,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-17 00:00:00,Mumbai,cough,news_api,1,0.9095,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-04-18 00:00:00,Mumbai,sore throat,gdelt,1,0.9281,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-21 00:00:00,Mumbai,chills,gdelt,1,0.9241,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-26 00:00:00,Mumbai,shortness of breath,news_api,1,0.9175,1,False
+Health officials in Mumbai confirm rise in headache cases,2026-04-01 00:00:00,Mumbai,headache,gdelt,1,0.9666,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-01 00:00:00,Mumbai,chills,gdelt,1,0.9771,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-04-01 00:00:00,Mumbai,fatigue,news_api,1,0.9657,1,False
+Mumbai clinics report surge in patients with headache,2026-04-02 00:00:00,Mumbai,headache,news_api,1,0.9767,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-02 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Mumbai clinics report surge in patients with fever,2026-04-03 00:00:00,Mumbai,fever,news_api,1,0.9745,1,False
+Schools in Mumbai report increased absences linked to sore throat,2026-04-03 00:00:00,Mumbai,sore throat,news_api,1,0.9762,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-03 00:00:00,Mumbai,fatigue,news_api,1,0.9777,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-04-04 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9812,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-05 00:00:00,Mumbai,chills,gdelt,1,0.9825,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-06 00:00:00,Mumbai,fatigue,news_api,1,0.9788,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-07 00:00:00,Mumbai,fatigue,gdelt,1,0.9777,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-07 00:00:00,Mumbai,cough,news_api,1,0.979,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-08 00:00:00,Mumbai,chills,gdelt,1,0.9771,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-08 00:00:00,Mumbai,fatigue,news_api,1,0.9788,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-08 00:00:00,Mumbai,sore throat,gdelt,1,0.9649,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2026-04-09 00:00:00,Mumbai,headache,gdelt,1,0.9785,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-09 00:00:00,Mumbai,sore throat,news_api,1,0.9785,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-04-10 00:00:00,Mumbai,fever,gdelt,1,0.9716,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-10 00:00:00,Mumbai,fatigue,gdelt,1,0.9795,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-11 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Health officials in Mumbai confirm rise in fever cases,2026-04-11 00:00:00,Mumbai,fever,news_api,1,0.9623,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-12 00:00:00,Mumbai,fever,news_api,0,0.022,0,True
+Mumbai clinics report surge in patients with sore throat,2026-04-12 00:00:00,Mumbai,sore throat,gdelt,1,0.9764,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-12 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Health officials in Mumbai confirm rise in fever cases,2026-04-13 00:00:00,Mumbai,fever,gdelt,1,0.9623,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-13 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-04-13 00:00:00,Mumbai,fatigue,news_api,1,0.9657,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-14 00:00:00,Mumbai,cough,gdelt,1,0.9778,1,False
+Mumbai clinics report surge in patients with chills,2026-04-14 00:00:00,Mumbai,chills,gdelt,1,0.977,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-14 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9624,1,False
+Health officials in Mumbai confirm rise in chills cases,2026-04-15 00:00:00,Mumbai,chills,gdelt,1,0.9659,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-15 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-15 00:00:00,Mumbai,cough,news_api,1,0.9836,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-16 00:00:00,Mumbai,sore throat,gdelt,1,0.9649,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-16 00:00:00,Mumbai,fatigue,news_api,1,0.9847,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-16 00:00:00,Mumbai,fatigue,gdelt,1,0.9795,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-16 00:00:00,Mumbai,chills,gdelt,1,0.9771,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-17 00:00:00,Mumbai,fatigue,gdelt,1,0.9777,1,False
+Health officials in Mumbai confirm rise in chills cases,2026-04-17 00:00:00,Mumbai,chills,news_api,1,0.9659,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-17 00:00:00,Mumbai,shortness of breath,news_api,1,0.9749,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-17 00:00:00,Mumbai,cough,news_api,1,0.9636,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-18 00:00:00,Mumbai,cough,gdelt,1,0.9636,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-18 00:00:00,Mumbai,cough,gdelt,1,0.9836,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-04-18 00:00:00,Mumbai,sore throat,gdelt,1,0.98,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-04-18 00:00:00,Mumbai,fever,news_api,1,0.9716,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-19 00:00:00,Mumbai,sore throat,gdelt,1,0.9785,1,False
+Local health department monitoring cluster of headache in Mumbai,2026-04-19 00:00:00,Mumbai,headache,news_api,1,0.9775,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-19 00:00:00,Mumbai,fatigue,gdelt,1,0.9847,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-04-20 00:00:00,Mumbai,fever,gdelt,1,0.9716,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-20 00:00:00,Mumbai,shortness of breath,news_api,1,0.9624,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2026-04-20 00:00:00,Mumbai,headache,gdelt,1,0.9785,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-20 00:00:00,Mumbai,shortness of breath,news_api,1,0.9749,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-21 00:00:00,Mumbai,fever,gdelt,1,0.9746,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-21 00:00:00,Mumbai,chills,gdelt,1,0.9772,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-21 00:00:00,Mumbai,shortness of breath,news_api,1,0.9749,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-21 00:00:00,Mumbai,fatigue,news_api,1,0.9795,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-22 00:00:00,Mumbai,shortness of breath,news_api,1,0.9749,1,False
+Schools in Mumbai report increased absences linked to sore throat,2026-04-22 00:00:00,Mumbai,sore throat,gdelt,1,0.9762,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2026-04-22 00:00:00,Mumbai,fever,gdelt,1,0.9746,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-22 00:00:00,Mumbai,chills,news_api,1,0.9825,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-22 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-23 00:00:00,Mumbai,chills,gdelt,1,0.9772,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-23 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Mumbai clinics report surge in patients with sore throat,2026-04-23 00:00:00,Mumbai,sore throat,news_api,1,0.9764,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-23 00:00:00,Mumbai,fever,gdelt,1,0.9746,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-24 00:00:00,Mumbai,chills,news_api,1,0.9825,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-24 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-24 00:00:00,Mumbai,fatigue,gdelt,1,0.9777,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-24 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Mumbai hospital sees uptick in emergency visits for fever,2026-04-25 00:00:00,Mumbai,fever,news_api,1,0.9746,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-25 00:00:00,Mumbai,cough,news_api,1,0.979,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-25 00:00:00,Mumbai,fever,news_api,1,0.9746,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-26 00:00:00,Mumbai,sore throat,gdelt,1,0.9764,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-26 00:00:00,Mumbai,fever,gdelt,1,0.9746,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-26 00:00:00,Mumbai,shortness of breath,news_api,1,0.9767,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-26 00:00:00,Mumbai,cough,gdelt,1,0.979,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-27 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Health officials in Mumbai confirm rise in fever cases,2026-04-27 00:00:00,Mumbai,fever,gdelt,1,0.9623,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-27 00:00:00,Mumbai,cough,gdelt,1,0.979,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-27 00:00:00,Mumbai,chills,gdelt,1,0.9772,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-28 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-28 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-28 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-29 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-29 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-29 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-30 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-30 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Health officials in Mumbai confirm rise in headache cases,2026-04-02 00:00:00,Mumbai,headache,gdelt,1,0.9666,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-02 00:00:00,Mumbai,chills,gdelt,1,0.9771,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-04-02 00:00:00,Mumbai,fatigue,news_api,1,0.9657,1,False
+Mumbai clinics report surge in patients with headache,2026-04-03 00:00:00,Mumbai,headache,news_api,1,0.9767,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-03 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Mumbai clinics report surge in patients with fever,2026-04-04 00:00:00,Mumbai,fever,news_api,1,0.9745,1,False
+Schools in Mumbai report increased absences linked to sore throat,2026-04-04 00:00:00,Mumbai,sore throat,news_api,1,0.9762,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-04 00:00:00,Mumbai,fatigue,news_api,1,0.9777,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-04-05 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9812,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-06 00:00:00,Mumbai,chills,gdelt,1,0.9825,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-07 00:00:00,Mumbai,fatigue,news_api,1,0.9788,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-08 00:00:00,Mumbai,fatigue,gdelt,1,0.9777,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-08 00:00:00,Mumbai,cough,news_api,1,0.979,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-09 00:00:00,Mumbai,chills,gdelt,1,0.9771,1,False
+Mumbai clinics report surge in patients with fatigue,2026-04-09 00:00:00,Mumbai,fatigue,news_api,1,0.9788,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-09 00:00:00,Mumbai,sore throat,gdelt,1,0.9649,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2026-04-10 00:00:00,Mumbai,headache,gdelt,1,0.9785,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-10 00:00:00,Mumbai,sore throat,news_api,1,0.9785,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-04-11 00:00:00,Mumbai,fever,gdelt,1,0.9716,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-11 00:00:00,Mumbai,fatigue,gdelt,1,0.9795,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-04-12 00:00:00,Mumbai,fever,news_api,1,0.9623,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-13 00:00:00,Mumbai,fever,news_api,0,0.022,0,True
+Mumbai clinics report surge in patients with sore throat,2026-04-13 00:00:00,Mumbai,sore throat,gdelt,1,0.9764,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-04-14 00:00:00,Mumbai,fever,gdelt,1,0.9623,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-14 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-04-14 00:00:00,Mumbai,fatigue,news_api,1,0.9657,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-04-15 00:00:00,Mumbai,cough,gdelt,1,0.9778,1,False
+Mumbai clinics report surge in patients with chills,2026-04-15 00:00:00,Mumbai,chills,gdelt,1,0.977,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-15 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9624,1,False
+Health officials in Mumbai confirm rise in chills cases,2026-04-16 00:00:00,Mumbai,chills,gdelt,1,0.9659,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-16 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-16 00:00:00,Mumbai,cough,news_api,1,0.9836,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-04-17 00:00:00,Mumbai,sore throat,gdelt,1,0.9649,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-17 00:00:00,Mumbai,fatigue,news_api,1,0.9847,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-17 00:00:00,Mumbai,fatigue,gdelt,1,0.9795,1,False
+Schools in Mumbai report increased absences linked to chills,2026-04-17 00:00:00,Mumbai,chills,gdelt,1,0.9771,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-18 00:00:00,Mumbai,fatigue,gdelt,1,0.9777,1,False
+Health officials in Mumbai confirm rise in chills cases,2026-04-18 00:00:00,Mumbai,chills,news_api,1,0.9659,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-18 00:00:00,Mumbai,shortness of breath,news_api,1,0.9749,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-18 00:00:00,Mumbai,cough,news_api,1,0.9636,1,False
+Health officials in Mumbai confirm rise in cough cases,2026-04-19 00:00:00,Mumbai,cough,gdelt,1,0.9636,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-04-19 00:00:00,Mumbai,cough,gdelt,1,0.9836,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-04-19 00:00:00,Mumbai,sore throat,gdelt,1,0.98,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-04-19 00:00:00,Mumbai,fever,news_api,1,0.9716,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-20 00:00:00,Mumbai,sore throat,gdelt,1,0.9785,1,False
+Local health department monitoring cluster of headache in Mumbai,2026-04-20 00:00:00,Mumbai,headache,news_api,1,0.9775,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-04-20 00:00:00,Mumbai,fatigue,gdelt,1,0.9847,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-04-21 00:00:00,Mumbai,fever,gdelt,1,0.9716,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-04-21 00:00:00,Mumbai,shortness of breath,news_api,1,0.9624,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2026-04-21 00:00:00,Mumbai,headache,gdelt,1,0.9785,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-22 00:00:00,Mumbai,fever,gdelt,1,0.9746,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-22 00:00:00,Mumbai,chills,gdelt,1,0.9772,1,False
+Schools in Mumbai report increased absences linked to fatigue,2026-04-22 00:00:00,Mumbai,fatigue,news_api,1,0.9795,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-04-23 00:00:00,Mumbai,shortness of breath,news_api,1,0.9749,1,False
+Schools in Mumbai report increased absences linked to sore throat,2026-04-23 00:00:00,Mumbai,sore throat,gdelt,1,0.9762,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2026-04-23 00:00:00,Mumbai,fever,gdelt,1,0.9746,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-23 00:00:00,Mumbai,chills,news_api,1,0.9825,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-24 00:00:00,Mumbai,chills,gdelt,1,0.9772,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-24 00:00:00,Mumbai,sore throat,news_api,1,0.9764,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-24 00:00:00,Mumbai,fever,gdelt,1,0.9746,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-04-25 00:00:00,Mumbai,chills,news_api,1,0.9825,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-25 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-04-25 00:00:00,Mumbai,fatigue,gdelt,1,0.9777,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-25 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Mumbai hospital sees uptick in emergency visits for fever,2026-04-26 00:00:00,Mumbai,fever,news_api,1,0.9746,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-26 00:00:00,Mumbai,cough,news_api,1,0.979,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-26 00:00:00,Mumbai,fever,news_api,1,0.9746,1,False
+Mumbai clinics report surge in patients with sore throat,2026-04-27 00:00:00,Mumbai,sore throat,gdelt,1,0.9764,1,False
+Schools in Mumbai report increased absences linked to fever,2026-04-27 00:00:00,Mumbai,fever,gdelt,1,0.9746,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-04-27 00:00:00,Mumbai,shortness of breath,news_api,1,0.9767,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-04-28 00:00:00,Mumbai,fever,gdelt,1,0.9623,1,False
+Schools in Mumbai report increased absences linked to cough,2026-04-28 00:00:00,Mumbai,cough,gdelt,1,0.979,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-04-28 00:00:00,Mumbai,chills,gdelt,1,0.9772,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-29 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-30 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-30 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-05 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-12 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-14 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-15 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-16 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai clinics report surge in patients with headache,2026-04-18 00:00:00,Mumbai,headache,gdelt,1,0.9886,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-19 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-22 00:00:00,Mumbai,fever,gdelt,0,0.0105,0,True
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-04-27 00:00:00,Mumbai,sore throat,news_api,1,0.9895,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-01 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-05 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-07 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-08 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-10 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-14 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-18 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-19 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-23 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-25 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-27 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai hospital sees uptick in emergency visits for nausea,2026-04-28 00:00:00,Mumbai,nausea,gdelt,1,0.9923,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-02 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-06 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-08 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-09 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-11 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-15 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-20 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-24 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-26 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-28 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai hospital sees uptick in emergency visits for nausea,2026-04-29 00:00:00,Mumbai,nausea,gdelt,1,0.9923,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-01 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-02 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-02 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-06 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-06 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-15 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-15 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-16 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-17 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-22 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-25 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-01 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-01 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-04 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-05 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-10 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-11 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-15 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-18 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-24 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-24 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-26 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-01 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-01 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-04 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-05 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-10 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-11 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-11 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-15 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-15 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-15 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-18 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-04-24 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-24 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-04-25 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-04-26 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False

@@ -1,0 +1,138 @@
+date,location,state,district,disease,cases,deaths,status,report_week,source_url
+2025-05-08,Bengaluru,Karnataka,Bidar,acute diarrheal disease,8,0,Under Surveillance,19th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf
+2025-04-07,Bengaluru,Karnataka,Chitradurga,acute diarrheal disease,104,0,Under Control,19th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf
+2025-05-05,Bengaluru,Karnataka,Udupi,acute diarrheal disease,15,0,Under Surveillance,19th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf
+2025-05-08,Mumbai,Maharashtra,Beed,suspected food poisoning,206,0,Under Surveillance,19th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf
+2025-05-05,Mumbai,Maharashtra,Raigad,suspected food poisoning,52,0,Under Control,19th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf
+2025-05-06,Chennai,Tamil Nadu,Namakkal,acute diarrheal disease,13,0,Under Surveillance,19th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf
+2025-05-08,Chennai,Tamil Nadu,Tiruvannamalai,chickenpox,15,0,Under Surveillance,19th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf
+2025-05-05,Chennai,Tamil Nadu,Villupuram,mumps,7,0,Under Surveillance,19th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf
+2025-05-08,Kolkata,West Bengal,Purba Bardhaman,acute diarrheal disease,27,0,Under Surveillance,19th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/75788759701752062509.pdf
+2025-06-07,Mumbai,Maharashtra,Bhandara,food poisoning,74,0,Under Surveillance,23rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/97741154541754032704.pdf
+2025-06-07,Mumbai,Maharashtra,Chandrapur,malaria,5,1,Under Surveillance,23rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/97741154541754032704.pdf
+2025-06-05,Mumbai,Maharashtra,Dharashiv,fever of unknown origin,21,0,Under Surveillance,23rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/97741154541754032704.pdf
+2025-06-04,Chennai,Tamil Nadu,Kanchipuram,acute diarrheal disease,17,0,Under Control,23rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/97741154541754032704.pdf
+2025-06-01,Chennai,Tamil Nadu,Tenkasi,acute diarrheal disease,18,0,Under Control,23rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/97741154541754032704.pdf
+2025-05-29,Kolkata,West Bengal,Bankura,suspected food poisoning,35,0,Under Surveillance,23rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/97741154541754032704.pdf
+2025-05-27,Kolkata,West Bengal,Hooghly,cholera,10,0,Under Control,23rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/97741154541754032704.pdf
+2025-06-16,Bengaluru,Karnataka,Belagavi,food poisoning,23,0,Under Control,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-06-21,Bengaluru,Karnataka,Kalaburagi,leptospirosis,20,0,Under Surveillance,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-06-20,Bengaluru,Karnataka,Kolar,malaria,6,0,Under Surveillance,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-06-16,Bengaluru,Karnataka,Koppal,dengue,52,0,Under Surveillance,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-06-16,Bengaluru,Karnataka,Vijayanagar,acute diarrheal disease,140,0,Under Surveillance,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-06-14,Mumbai,Maharashtra,Chandrapur,acute diarrheal disease,48,0,Under Control,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-06-20,Chennai,Tamil Nadu,Cuddalore,suspected food poisoning,81,0,Under Control,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-06-18,Chennai,Tamil Nadu,Vellore,acute diarrheal disease,12,0,Under Surveillance,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-06-16,Kolkata,West Bengal,Birbhum,acute diarrheal disease,33,0,Under Control,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-06-18,Kolkata,West Bengal,Purulia,acute diarrheal disease,20,0,Under Control,25th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/32429740761754893177.pdf
+2025-07-09,Mumbai,Maharashtra,Buldhana,acute diarrheal disease,69,0,Under Control,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-07,Mumbai,Maharashtra,Dharashiv,dengue & malaria (p.vivax),64,1,Under Surveillance,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-11,Mumbai,Maharashtra,Gadchiroli,acute diarrheal disease,76,0,Under Surveillance,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-07,Mumbai,Maharashtra,Gadchiroli,malaria (p.falciparum),4,1,Under Control,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-06,Mumbai,Maharashtra,Gadchiroli,malaria (p.vivax & p.falciparum),6,1,Under Control,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-06,Mumbai,Maharashtra,Gadchiroli,malaria (p.vivax & p.falciparum),6,1,Under Control,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-11,Mumbai,Maharashtra,Nandurbar,acute diarrheal disease,50,0,Under Control,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-13,Mumbai,Maharashtra,Palghar,malaria (p.vivax),11,0,Under Control,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-07,Bengaluru,Karnataka,Yadgir,food poisoning,27,0,Under Control,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-05,Kolkata,West Bengal,Bankura,acute diarrheal disease,15,0,Under Surveillance,28th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/102422351756882459.pdf
+2025-07-31,Bengaluru,Karnataka,Vijayapura,chikungunya,28,0,Under Surveillance,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-07-28,Mumbai,Maharashtra,Amravati,dengue & chikungunya,20,0,Under Surveillance,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-07-28,Mumbai,Maharashtra,Raigad,fever,20,0,Under Surveillance,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-07-29,Chennai,Tamil Nadu,Tiruchirappalli,food poisoning,30,0,Under Control,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-07-31,Kolkata,West Bengal,Alipurduar,scrub typhus,15,0,Under Surveillance,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-08-02,Kolkata,West Bengal,Purulia,acute diarrhoeal disease,26,0,Under Control,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-08-02,Kolkata,West Bengal,Purulia,acute diarrhoeal disease,29,0,Under Control,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-06-29,Bengaluru,Karnataka,Bagalkot,measles,27,0,Under Surveillance,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-07-15,Kolkata,West Bengal,Murshidabad,acute diarrhoeal disease,36,0,Under Control,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-07-15,Kolkata,West Bengal,Purulia,cholera,28,0,Under Surveillance,31st Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/37618885271758008500.pdf
+2025-08-18,Bengaluru,Karnataka,Ballari,dengue,31,0,Under Surveillance,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-18,Bengaluru,Karnataka,Bidar,acute diarrhoeal disease,27,0,Under Control,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-18,Bengaluru,Karnataka,Haveri,acute diarrhoeal disease,14,0,Under Control,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-19,Bengaluru,Karnataka,Mandya,acute diarrhoeal disease,25,0,Under Control,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-22,Bengaluru,Karnataka,Tumakuru,fever of unknown origin,21,0,Under Surveillance,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-18,Mumbai,Maharashtra,Akola,chikungunya,10,0,Under Surveillance,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-22,Mumbai,Maharashtra,Dharashiv,malaria,21,0,Under Surveillance,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-21,Mumbai,Maharashtra,Kolhapur,hepatitis a,33,0,Under Surveillance,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-19,Chennai,Tamil Nadu,Coimbatore,suspected food poisoning,41,0,Under Control,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-20,Chennai,Tamil Nadu,Tirupathur,fever,15,0,Under Control,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-23,Kolkata,West Bengal,Maldah,food poisoning,89,1,Under Control,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-20,Kolkata,West Bengal,Purulia,cholera,17,0,Under Surveillance,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-08-04,Chennai,Tamil Nadu,Villupuram,hepatitis a,16,0,Under Surveillance,34th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/73327934151759730706.pdf
+2025-09-12,Bengaluru,Karnataka,Belagavi,suspected food poisoning,122,0,Under Surveillance,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-09-09,Bengaluru,Karnataka,Dharwad,acute diarrhoeal disease,54,0,Under Control,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-09-11,Bengaluru,Karnataka,Raichur,dengue,134,0,Under Surveillance,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-09-11,Mumbai,Maharashtra,Dhule,fever,11,1,Under Surveillance,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-09-12,Mumbai,Maharashtra,Parbhani,suspected food poisoning,17,0,Under Control,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-09-09,Mumbai,Maharashtra,Yavatmal,suspected food poisoning,17,0,Under Surveillance,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-09-09,Chennai,Tamil Nadu,Coimbatore,mumps,20,0,Under Surveillance,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-09-09,Chennai,Tamil Nadu,Tirupathur,fever,16,0,Under Control,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-09-10,Kolkata,West Bengal,Purulia,cholera,26,0,Under Control,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-08-28,Mumbai,Maharashtra,Kolhapur,dengue,20,0,Under Surveillance,37th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/4345056491761883941.pdf
+2025-10-01,Mumbai,Maharashtra,Akola,acute diarrhoeal disease,15,0,Under Control,40th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/31351332071764654053.pdf
+2025-10-01,Mumbai,Maharashtra,Buldhana,acute diarrhoeal disease,19,0,Under Control,40th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/31351332071764654053.pdf
+2025-10-01,Mumbai,Maharashtra,Dharashiv,malaria,12,0,Under Surveillance,40th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/31351332071764654053.pdf
+2025-10-01,Chennai,Tamil Nadu,Tenkasi,dengue,13,0,Under Control,40th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/31351332071764654053.pdf
+2025-10-01,Kolkata,West Bengal,Alipurduar,malaria,21,0,Under Surveillance,40th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/31351332071764654053.pdf
+2025-09-29,Kolkata,West Bengal,Alipurduar,food poisoning,15,2,Under Surveillance,40th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/31351332071764654053.pdf
+2025-08-30,Mumbai,Maharashtra,Chhatrapati Sambhajinagar,dengue,17,0,Under Surveillance,40th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/31351332071764654053.pdf
+2025-10-20,Mumbai,Maharashtra,Bhandara,scrub typhus,12,0,Under Surveillance,43rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/41131162841765953603.pdf
+2025-10-19,Chennai,Tamil Nadu,Vellore,suspected food poisoning,12,0,Under Control,43rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/41131162841765953603.pdf
+2025-10-23,Kolkata,West Bengal,Alipurduar,food poisoning,32,0,Under Surveillance,43rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/41131162841765953603.pdf
+2025-10-23,Kolkata,West Bengal,Coochbehar,suspected food poisoning,59,0,Under Control,43rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/41131162841765953603.pdf
+2025-10-24,Kolkata,West Bengal,Howrah,food poisoning,86,0,Under Surveillance,43rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/41131162841765953603.pdf
+2025-10-22,Kolkata,West Bengal,Purulia,acute diarrhoeal disease,19,0,Under Control,43rd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/41131162841765953603.pdf
+2025-11-10,Mumbai,Maharashtra,Kolhapur,acute diarrhoeal disease,29,0,Under Control,46th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/85622695501767589998.pdf
+2025-11-11,Chennai,Tamil Nadu,Coimbatore,acute gastroenteritis,33,0,Under Control,46th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/85622695501767589998.pdf
+2025-11-10,Chennai,Tamil Nadu,Tiruchirappalli,acute gastroenteritis,43,0,Under Control,46th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/85622695501767589998.pdf
+2025-11-12,Chennai,Tamil Nadu,Tiruvannamalai,acute diarrhoeal disease,12,0,Under Surveillance,46th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/85622695501767589998.pdf
+2025-10-11,Bengaluru,Karnataka,Belagavi,chikungunya,20,0,Under Surveillance,46th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/85622695501767589998.pdf
+2025-12-05,Bengaluru,Karnataka,Raichur,fever,17,1,Under Surveillance,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-05,Mumbai,Maharashtra,Chandrapur,acute diarrhoeal disease,113,0,Under Surveillance,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-02,Mumbai,Maharashtra,Dharashiv,measles,17,0,Under Surveillance,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-04,Mumbai,Maharashtra,Kolhapur,acute diarrhoeal disease,98,0,Under Surveillance,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-02,Mumbai,Maharashtra,Kolhapur,acute diarrhoeal disease,19,0,Under Surveillance,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-05,Mumbai,Maharashtra,Kolhapur,suspected food poisoning,408,0,Under Control,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-11-29,Mumbai,Maharashtra,Parbhani,fever,36,0,Under Surveillance,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-05,Chennai,Tamil Nadu,Erode,chickenpox,11,0,Under Surveillance,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-03,Chennai,Tamil Nadu,Krishnagiri,chickenpox,6,0,Under Surveillance,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-05,Chennai,Tamil Nadu,Salem,acute diarrhoeal disease,98,0,Under Control,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-03,Chennai,Tamil Nadu,Tirupathur,chickenpox,5,0,Under Control,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-11-17,Kolkata,West Bengal,Jalpaiguri,malaria,30,0,Under Surveillance,49th Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/86962910081768972316.pdf
+2025-12-22,Bengaluru,Karnataka,Haveri,acute diarrhoeal disease,20,0,Under Control,52nd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/24596635601770894009.pdf
+2025-12-24,Mumbai,Maharashtra,Nagpur,acute encephalitic syndrome,10,0,Under Surveillance,52nd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/24596635601770894009.pdf
+2025-12-26,Chennai,Tamil Nadu,Salem,acute diarrhoeal disease,20,0,Under Control,52nd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/24596635601770894009.pdf
+2025-12-24,Kolkata,West Bengal,Purba Bardhaman,suspected food poisoning,62,0,Under Surveillance,52nd Week 2025,https://idsp.mohfw.gov.in/WriteReadData/l892s/24596635601770894009.pdf
+2026-01-15,Delhi,Delhi,South East,meningococcal meningitis,1,0,Under Surveillance,3rd Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf
+2026-01-12,Bengaluru,Karnataka,Hassan,chickenpox,25,0,Under Surveillance,3rd Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf
+2026-01-12,Mumbai,Maharashtra,Chandrapur,acute diarrhoeal disease,19,0,Under Surveillance,3rd Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf
+2026-01-14,Mumbai,Maharashtra,Nanded,acute diarrhoeal disease,17,0,Under Surveillance,3rd Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf
+2026-01-12,Chennai,Tamil Nadu,Pudukkottai,mumps,5,0,Under Surveillance,3rd Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf
+2026-01-17,Kolkata,West Bengal,24 Paraganas North,acute diarrhoeal disease,83,0,Under Surveillance,3rd Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf
+2026-01-13,Kolkata,West Bengal,24 Paraganas North,nipah virus,2,1,Under Surveillance,3rd Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf
+2026-01-14,Kolkata,West Bengal,Alipurduar,chickenpox,7,0,Under Control,3rd Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf
+2026-01-15,Kolkata,West Bengal,Purba Bardhaman,suspected food poisoning,101,0,Under Surveillance,3rd Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/24052485791772688905.pdf
+2026-02-23,Bengaluru,Karnataka,Bidar,acute diarrhoeal disease,11,0,Under Control,9th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/12897727101776340624.pdf
+2026-02-26,Bengaluru,Karnataka,Mysuru,chickenpox,51,0,Under Surveillance,9th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/12897727101776340624.pdf
+2026-03-16,Bengaluru,Karnataka,Bengaluru Urban,acute diarrhoeal disease,83,0,Under Surveillance,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-03-16,Bengaluru,Karnataka,Shivamogga,acute diarrhoeal disease,23,0,Under Surveillance,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-03-15,Mumbai,Maharashtra,Kolhapur,suspected food poisoning,46,0,Under Control,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-03-20,Mumbai,Maharashtra,Latur,measles,11,0,Under Surveillance,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-03-13,Mumbai,Maharashtra,Pune,acute diarrhoeal disease,27,0,Under Surveillance,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-03-17,Chennai,Tamil Nadu,Erode,measles,7,0,Under Surveillance,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-03-18,Chennai,Tamil Nadu,Ranipet,chickenpox,15,0,Under Surveillance,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-03-17,Chennai,Tamil Nadu,Tenkasi,hepatitis a,12,0,Under Surveillance,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-03-18,Kolkata,West Bengal,24 Paraganas North,acute diarrhoeal disease,22,0,Under Surveillance,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-02-27,Mumbai,Maharashtra,Nashik,fever with rash,6,0,Under Surveillance,12th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/70309395281777439071.pdf
+2026-04-07,Bengaluru,Karnataka,Bidar,suspected food poisoning,30,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-08,Mumbai,Maharashtra,Dharashiv,suspected food poisoning,31,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-07,Mumbai,Maharashtra,Nagpur,acute diarrhoeal disease,56,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-07,Mumbai,Maharashtra,Nanded,suspected food poisoning,65,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-01,Mumbai,Maharashtra,Raigad,measles,5,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-11,Chennai,Tamil Nadu,Dharmapuri,chickenpox,18,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-07,Chennai,Tamil Nadu,Madurai,leptospirosis,27,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-07,Chennai,Tamil Nadu,Sivaganga,leptospirosis,14,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-07,Chennai,Tamil Nadu,Tiruchirappalli,chickenpox,12,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-10,Kolkata,West Bengal,Birbhum,acute diarrhoeal disease,24,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-04-06,Kolkata,West Bengal,Birbhum,fever with rash,13,1,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-03-27,Bengaluru,Karnataka,Chitradurga,suspected food poisoning,19,0,Under Control,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf
+2026-03-08,Mumbai,Maharashtra,Jalgaon,dengue,10,0,Under Surveillance,15th Week 2026,https://idsp.mohfw.gov.in/WriteReadData/l892s/97194154481779188517.pdf

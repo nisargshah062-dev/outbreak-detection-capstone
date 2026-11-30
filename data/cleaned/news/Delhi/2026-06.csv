@@ -1,0 +1,332 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Schools in Delhi report increased absences linked to rash,2026-06-03,Delhi,rash,news_api,1,0.9343,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-06-26,Delhi,fatigue,news_api,1,0.9338,1,False
+Schools in Delhi report increased absences linked to chills,2026-06-27 00:00:00,Delhi,chills,news_api,1,0.9311,1,False
+Schools in Delhi report increased absences linked to rash,2026-06-04 00:00:00,Delhi,rash,news_api,1,0.9343,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-06-27 00:00:00,Delhi,fatigue,news_api,1,0.9338,1,False
+Schools in Delhi report increased absences linked to rash,2026-06-05 00:00:00,Delhi,rash,news_api,1,0.9343,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-06-28 00:00:00,Delhi,fatigue,news_api,1,0.9338,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2026-06-03 00:00:00,Delhi,sore throat,gdelt,1,0.9291,1,False
+Health officials in Delhi confirm rise in sore throat cases,2026-06-10 00:00:00,Delhi,sore throat,gdelt,1,0.9118,1,False
+Dengue to hepatitis A : Doctor lists 7 diseases that become more common during monsoon | Health,2026-06-25 00:00:00,Delhi,chikungunya,gdelt,1,0.9016,1,False
+"Did Sanjay Raut Call Rebel MPs  Dog ?  Some Are Dogs , But Not Loyal  Post Sparks Speculation",2026-06-20 00:00:00,Delhi,chikungunya,gdelt,1,0.8172,1,False
+Dengue Count Hits 162 In Delhi : MCD Rolls Out Fogging Rally Across 250 Wards,2026-06-20 00:00:00,Delhi,chikungunya,gdelt,1,0.8307,1,False
+"Delhi records 162 dengue , 42 malaria and 9 chikungunya cases so far in 2026 : MCD",2026-06-16 00:00:00,Delhi,chikungunya,gdelt,1,0.8717,1,False
+Dengue to hepatitis A : Doctor lists 7 diseases that become more common during monsoon | Health,2026-06-25 00:00:00,Delhi,chikungunya,gdelt,1,0.8878,1,False
+"Did Sanjay Raut Call Rebel MPs  Dog ?  Some Are Dogs , But Not Loyal  Post Sparks Speculation",2026-06-20 00:00:00,Delhi,chikungunya,gdelt,1,0.7999,1,False
+Dengue Count Hits 162 In Delhi : MCD Rolls Out Fogging Rally Across 250 Wards,2026-06-20 00:00:00,Delhi,chikungunya,gdelt,1,0.7569,1,False
+"Delhi records 162 dengue , 42 malaria and 9 chikungunya cases so far in 2026 : MCD",2026-06-16 00:00:00,Delhi,chikungunya,gdelt,1,0.8118,1,False
+Dengue to hepatitis A : Doctor lists 7 diseases that become more common during monsoon | Health,2026-06-25 00:00:00,Delhi,chikungunya,gdelt,1,0.9615,1,False
+"Did Sanjay Raut Call Rebel MPs  Dog ?  Some Are Dogs , But Not Loyal  Post Sparks Speculation",2026-06-20 00:00:00,Delhi,chikungunya,gdelt,1,0.8584,1,False
+Dengue Count Hits 162 In Delhi : MCD Rolls Out Fogging Rally Across 250 Wards,2026-06-20 00:00:00,Delhi,chikungunya,gdelt,1,0.8364,1,False
+"Delhi records 162 dengue , 42 malaria and 9 chikungunya cases so far in 2026 : MCD",2026-06-16 00:00:00,Delhi,chikungunya,gdelt,1,0.9138,1,False
+Delhi clinics report surge in patients with rash,2026-06-04 00:00:00,Delhi,rash,news_api,1,0.9763,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-05 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-06 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-08 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-09 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-10 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-12 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-18 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-18 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-20 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-22 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-28 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-28 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Alembic Pharma gets USFDA nod for generic influenza treatment drug,2026-06-26 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"Flu kills 1 . 2 lakh / year in India , senior citizens bear the brunt",2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+West Asia crisis was,2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"India needs to diversify its sources of energy needs , says NITI vice - chairman",2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"West Asia crisis was  influenza , not typhoid ; temporary supply shock teaches diversification lesson for trade : NITI Aayog VC Ashok Lahiri",2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+Man dies of swine flu in India Karnataka - Xinhua,2026-06-22 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"High fever , severe lung infection ? Mumbai hospitals see spike in Covid - 19 , swine flu cases , viral infections : Report",2026-06-21 00:00:00,Delhi,influenza,gdelt,1,0.8918,1,False
+El Nino : समुद्र में तेजी से गोल - गोल क्या घूम रहा ? भारत पर भारी पड़ेंगे तीन महीने ! ,2026-06-18 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+டெல்லியில் திடீரென 90 கி . மீ . வேகத்தில் வீசிய புழுதிப்புயல் .! ,2026-06-16 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+インドのスキンケア市場 、 消費者の意識向上とプレミアム化を背景に2033年までに倍増へ,2026-06-12 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+Delhi clinics report surge in patients with rash,2026-06-05 00:00:00,Delhi,rash,news_api,1,0.9763,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-07 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-09 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-11 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-13 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-19 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-19 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-21 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-23 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-29 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-29 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+AP News : జ్వరాల విజృంభణ,2026-06-27 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Will Pakistan Iran War Mediation Gamble Pay Off ? ,2026-06-25 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Dengue to hepatitis A : Doctor lists 7 diseases that become more common during monsoon | Health,2026-06-25 00:00:00,Delhi,dengue,gdelt,1,0.9811,1,False
+"Delhi PWD special drive aims to fill 2 , 000 potholes across city in single day",2026-06-21 00:00:00,Delhi,dengue,gdelt,1,0.8852,1,False
+Dengue Count Hits 162 In Delhi : MCD Rolls Out Fogging Rally Across 250 Wards,2026-06-20 00:00:00,Delhi,dengue,gdelt,1,0.8852,1,False
+"Nadda reviews dengue , malaria preparedness ahead of monsoon season",2026-06-19 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Union Health Minister JP Nadda reviews dengue and malaria preparedness ahead of monsoon season,2026-06-18 00:00:00,Delhi,dengue,gdelt,1,0.9811,1,False
+"Delhi records 162 dengue , 42 malaria and 9 chikungunya cases so far in 2026 : MCD",2026-06-16 00:00:00,Delhi,dengue,gdelt,1,0.953,1,False
+"Doctor explains why chronic conditions like diabetes , hypertension and obesity increase the risk of severe dengue",2026-06-15 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+നിപ ബാധിച്ച യുവാവിന് ഇന്ന് ആന്റിവൈറല്‍ മരുന്ന് നല്‍കും ; സംസ്ഥാനത്ത് പകര്‍ച്ചപ്പനി ശമനമില്ലാതെ തുടരുന്നു,2026-06-14 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+The Perils of Self - Diagnosis : Why Trusting Dr . AI Can Be Dangerous | India News,2026-06-13 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+12 years of Modi govt : The new normal and what comes next,2026-06-12 00:00:00,Delhi,dengue,gdelt,1,0.6032,1,False
+"Why India deadly dengue crisis is now no longer confined to the monsoons - Dominican Republic Post – Caribbean News , Business , Travel & Culture",2026-06-11 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Why India deadly dengue crisis is now no longer confined to the monsoons | Climate Crisis News,2026-06-11 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Stocks to Watch today 9 June 2026 , RVNL , NLC India , Airtel and More Set for Big Action आज बाजार में मचेगा धमाल ! RVNL , NLC इंडिया समेत इन 10 शेयरों पर रखें नजर , Business Hindi News",2026-06-08 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Alembic Pharma gets USFDA nod for generic influenza treatment drug,2026-06-26 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+"Flu kills 1 . 2 lakh / year in India , senior citizens bear the brunt",2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+West Asia crisis was,2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+"India needs to diversify its sources of energy needs , says NITI vice - chairman",2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+"West Asia crisis was  influenza , not typhoid ; temporary supply shock teaches diversification lesson for trade : NITI Aayog VC Ashok Lahiri",2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+Man dies of swine flu in India Karnataka - Xinhua,2026-06-22 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+"High fever , severe lung infection ? Mumbai hospitals see spike in Covid - 19 , swine flu cases , viral infections : Report",2026-06-21 00:00:00,Delhi,influenza,gdelt,1,0.9346,1,False
+El Nino : समुद्र में तेजी से गोल - गोल क्या घूम रहा ? भारत पर भारी पड़ेंगे तीन महीने ! ,2026-06-18 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+டெல்லியில் திடீரென 90 கி . மீ . வேகத்தில் வீசிய புழுதிப்புயல் .! ,2026-06-16 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+インドのスキンケア市場 、 消費者の意識向上とプレミアム化を背景に2033年までに倍増へ,2026-06-12 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-02 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-04 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-06 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-08 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-09 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-10 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-11 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-15 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-17 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-19 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Delhi hospital sees uptick in emergency visits for fever,2026-06-21 00:00:00,Delhi,fever,news_api,1,0.9885,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-25 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-27 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-29 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+AP News : జ్వరాల విజృంభణ,2026-06-27 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Will Pakistan Iran War Mediation Gamble Pay Off ? ,2026-06-25 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Dengue to hepatitis A : Doctor lists 7 diseases that become more common during monsoon | Health,2026-06-25 00:00:00,Delhi,dengue,gdelt,1,0.9822,1,False
+"Delhi PWD special drive aims to fill 2 , 000 potholes across city in single day",2026-06-21 00:00:00,Delhi,dengue,gdelt,1,0.8845,1,False
+Dengue Count Hits 162 In Delhi : MCD Rolls Out Fogging Rally Across 250 Wards,2026-06-20 00:00:00,Delhi,dengue,gdelt,1,0.8845,1,False
+"Nadda reviews dengue , malaria preparedness ahead of monsoon season",2026-06-19 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Union Health Minister JP Nadda reviews dengue and malaria preparedness ahead of monsoon season,2026-06-18 00:00:00,Delhi,dengue,gdelt,1,0.9822,1,False
+"Delhi records 162 dengue , 42 malaria and 9 chikungunya cases so far in 2026 : MCD",2026-06-16 00:00:00,Delhi,dengue,gdelt,1,0.9542,1,False
+"Doctor explains why chronic conditions like diabetes , hypertension and obesity increase the risk of severe dengue",2026-06-15 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+നിപ ബാധിച്ച യുവാവിന് ഇന്ന് ആന്റിവൈറല്‍ മരുന്ന് നല്‍കും ; സംസ്ഥാനത്ത് പകര്‍ച്ചപ്പനി ശമനമില്ലാതെ തുടരുന്നു,2026-06-14 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+The Perils of Self - Diagnosis : Why Trusting Dr . AI Can Be Dangerous | India News,2026-06-13 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+12 years of Modi govt : The new normal and what comes next,2026-06-12 00:00:00,Delhi,dengue,gdelt,1,0.6066,1,False
+"Why India deadly dengue crisis is now no longer confined to the monsoons - Dominican Republic Post – Caribbean News , Business , Travel & Culture",2026-06-11 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Why India deadly dengue crisis is now no longer confined to the monsoons | Climate Crisis News,2026-06-11 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Stocks to Watch today 9 June 2026 , RVNL , NLC India , Airtel and More Set for Big Action आज बाजार में मचेगा धमाल ! RVNL , NLC इंडिया समेत इन 10 शेयरों पर रखें नजर , Business Hindi News",2026-06-08 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Alembic Pharma gets USFDA nod for generic influenza treatment drug,2026-06-26 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+"Flu kills 1 . 2 lakh / year in India , senior citizens bear the brunt",2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+West Asia crisis was,2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+"India needs to diversify its sources of energy needs , says NITI vice - chairman",2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+"West Asia crisis was  influenza , not typhoid ; temporary supply shock teaches diversification lesson for trade : NITI Aayog VC Ashok Lahiri",2026-06-23 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+Man dies of swine flu in India Karnataka - Xinhua,2026-06-22 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+"High fever , severe lung infection ? Mumbai hospitals see spike in Covid - 19 , swine flu cases , viral infections : Report",2026-06-21 00:00:00,Delhi,influenza,gdelt,1,0.9473,1,False
+El Nino : समुद्र में तेजी से गोल - गोल क्या घूम रहा ? भारत पर भारी पड़ेंगे तीन महीने ! ,2026-06-18 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+டெல்லியில் திடீரென 90 கி . மீ . வேகத்தில் வீசிய புழுதிப்புயல் .! ,2026-06-16 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+インドのスキンケア市場 、 消費者の意識向上とプレミアム化を背景に2033年までに倍増へ,2026-06-12 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+Schools in Delhi report increased absences linked to fatigue,2026-06-01 00:00:00,Delhi,fatigue,news_api,1,0.9907,1,False
+Schools in Delhi report increased absences linked to shortness of breath,2026-06-01 00:00:00,Delhi,shortness of breath,gdelt,1,0.9902,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-06-02 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Health officials in Delhi confirm rise in fatigue cases,2026-06-02 00:00:00,Delhi,fatigue,gdelt,1,0.988,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-02 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi clinics report surge in patients with fever,2026-06-03 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-03 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Health officials in Delhi confirm rise in cough cases,2026-06-03 00:00:00,Delhi,cough,news_api,1,0.9884,1,False
+Local health department monitoring cluster of shortness of breath in Delhi,2026-06-04 00:00:00,Delhi,shortness of breath,news_api,1,0.9881,1,False
+Delhi clinics report surge in patients with sore throat,2026-06-04 00:00:00,Delhi,sore throat,news_api,1,0.9905,1,False
+Schools in Delhi report increased absences linked to headache,2026-06-04 00:00:00,Delhi,headache,news_api,1,0.9897,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-05 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-05 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-06 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-06 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-06 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-07 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-07 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-08 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-09 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-09 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-10 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-10 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-11 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-11 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-11 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-12 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-12 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-12 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-13 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-13 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-14 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-14 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-14 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-15 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-16 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Schools in Delhi report increased absences linked to fever,2026-06-16 00:00:00,Delhi,fever,news_api,1,0.9884,1,False
+Local health department monitoring cluster of muscle pain in Delhi,2026-06-16 00:00:00,Delhi,muscle pain,news_api,1,0.99,1,False
+Local health department monitoring cluster of body ache in Delhi,2026-06-16 00:00:00,Delhi,body ache,news_api,1,0.9903,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-16 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-17 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi hospital sees uptick in emergency visits for fever,2026-06-18 00:00:00,Delhi,fever,news_api,1,0.9903,1,False
+Health officials in Delhi confirm rise in vomiting cases,2026-06-18 00:00:00,Delhi,vomiting,news_api,1,0.9883,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-19 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-19 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-24 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-24 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-26 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-28 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-30 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-30 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Dengue to hepatitis A : Doctor lists 7 diseases that become more common during monsoon | Health,2026-06-25 00:00:00,Delhi,chikungunya,gdelt,1,0.9822,1,False
+"Did Sanjay Raut Call Rebel MPs  Dog ?  Some Are Dogs , But Not Loyal  Post Sparks Speculation",2026-06-20 00:00:00,Delhi,chikungunya,gdelt,1,0.9035,1,False
+Dengue Count Hits 162 In Delhi : MCD Rolls Out Fogging Rally Across 250 Wards,2026-06-20 00:00:00,Delhi,chikungunya,gdelt,1,0.8845,1,False
+"Delhi records 162 dengue , 42 malaria and 9 chikungunya cases so far in 2026 : MCD",2026-06-16 00:00:00,Delhi,chikungunya,gdelt,1,0.9542,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-01 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local health department monitoring cluster of cough in Delhi,2026-06-01 00:00:00,Delhi,cough,gdelt,1,0.9883,1,False
+Health officials in Delhi confirm rise in chills cases,2026-06-01 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Schools in Delhi report increased absences linked to fatigue,2026-06-02 00:00:00,Delhi,fatigue,news_api,1,0.9907,1,False
+Schools in Delhi report increased absences linked to shortness of breath,2026-06-02 00:00:00,Delhi,shortness of breath,gdelt,1,0.9902,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-06-03 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Health officials in Delhi confirm rise in fatigue cases,2026-06-03 00:00:00,Delhi,fatigue,gdelt,1,0.988,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-03 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi clinics report surge in patients with fever,2026-06-04 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-04 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Health officials in Delhi confirm rise in cough cases,2026-06-04 00:00:00,Delhi,cough,news_api,1,0.9884,1,False
+Local health department monitoring cluster of shortness of breath in Delhi,2026-06-05 00:00:00,Delhi,shortness of breath,news_api,1,0.9881,1,False
+Delhi clinics report surge in patients with sore throat,2026-06-05 00:00:00,Delhi,sore throat,news_api,1,0.9905,1,False
+Schools in Delhi report increased absences linked to headache,2026-06-05 00:00:00,Delhi,headache,news_api,1,0.9897,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-06 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-06 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-07 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-07 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-07 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-08 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-08 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-10 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-10 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-11 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-12 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-13 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-13 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-14 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-14 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-15 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-15 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-15 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-16 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-17 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Schools in Delhi report increased absences linked to fever,2026-06-17 00:00:00,Delhi,fever,news_api,1,0.9884,1,False
+Local health department monitoring cluster of muscle pain in Delhi,2026-06-17 00:00:00,Delhi,muscle pain,news_api,1,0.99,1,False
+Local health department monitoring cluster of body ache in Delhi,2026-06-17 00:00:00,Delhi,body ache,news_api,1,0.9903,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-17 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-18 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi hospital sees uptick in emergency visits for fever,2026-06-19 00:00:00,Delhi,fever,news_api,1,0.9903,1,False
+Health officials in Delhi confirm rise in vomiting cases,2026-06-19 00:00:00,Delhi,vomiting,news_api,1,0.9883,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-20 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-20 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-25 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-25 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-27 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-29 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Мир может остаться без главной еды : новый погодный удар нацелился на урожай риса,2026-06-30 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Desperate SFJ looks to target Punjab polls with major disinformation campaign,2026-06-30 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Amitabh Professionalism : Neena Gupta Uunchai Story,2026-06-30 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+When Neena Gupta recalled Amitabh Bachchan shooting with high fever in excessive heat during  Uunchai  ,2026-06-30 00:00:00,Delhi,fever,gdelt,1,0.4989,0,False
+一枚小臂章决定了一支球队出局命运 ？ 老将为什么成了  毒药 ？ |世界杯|贝尔萨|奥乔亚|里奥梅西|长友佑都|世俱杯半决赛,2026-06-30 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Jasmin Bhasin health update puts spotlight on terminal ileitis , here what it is | Health",2026-06-30 00:00:00,Delhi,fever,gdelt,1,0.9822,1,False
+Sonu Mishra Steps Away from Controversial  Kala Hiran  Amidst Salman Khan Fierce Legal Battle – The Bubble,2026-06-29 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"दरोगा भर्ती परीक्षा में गर्मी का  थर्ड डिग्री टॉर्चर , गाजियाबाद में ट्रैक पर ही ढेर हो गए 10 भावी  सिंघम  - 10 faint in ghaziabad up police si pet due to heat",2026-06-29 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Doctors explain why children are more vulnerable to severe malaria ; highlight related risks,2026-06-29 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"July Monthly Horoscope 2026 : जुलाई में किस राशि की चमकेगी किस्मत , किसे रहना होगा संभलकर , जानें भविष्यफल",2026-06-29 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Війна на Близькому Сході . Онлайн,2026-06-28 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  Best day in 44 years : Indian diaspora in Seychelles elated ahead of PM Modi historic visit,2026-06-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ভারতে প্রবেশে মানতে হবে নতুন নির্দেশনা , জানাল নয়াদিল্লি",2026-06-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Монархи с психическими расстройствами : от Калигулы до Людвига II,2026-06-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Грандиозный ход Си : Китай полностью подминает под себя разрушенный Иран ради нефти,2026-06-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+India Launches Air Suvidha 2 . 0 : What Every International Traveller Needs To Know,2026-06-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"एक इलेक्ट्रीशियन , एक ठेलेवाला , एक डॉक्टर और ...  कॉकरोच जनता पार्टी  के प्रदर्शन को कौन जारी रखे हुए हैं ? ",2026-06-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+AP News : జ్వరాల విజృంభణ,2026-06-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+The cost of over - reliance on antibiotics - The HinduBusinessLine,2026-06-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+История на 26 юни,2026-06-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Flying to India ? All international travellers must now fill health form amid Ebola outbreak,2026-06-26 00:00:00,Delhi,fever,gdelt,1,0.9822,1,False
+Nalini Malani on  Of Woman Born  at the 2026 Venice Biennale,2026-06-25 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Will Pakistan Iran War Mediation Gamble Pay Off ? ,2026-06-25 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Ebola Virus France : धक्कादायक ! फ्रान्समध्ये इबोलाचा पहिला रुग्ण आढळला ; जगभरात २५० हून अधिक मृत्यू,2026-06-25 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Dengue to hepatitis A : Doctor lists 7 diseases that become more common during monsoon | Health,2026-06-25 00:00:00,Delhi,fever,gdelt,1,0.9822,1,False
+Сводка событий в Иране и на Ближнем Востоке за 23 июня 2026 г . ,2026-06-24 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+West Asia crisis was,2026-06-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"India needs to diversify its sources of energy needs , says NITI vice - chairman",2026-06-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"West Asia crisis was  influenza , not typhoid ; temporary supply shock teaches diversification lesson for trade : NITI Aayog VC Ashok Lahiri",2026-06-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Секретарь Совбеза заявил о работе 120 американских военных биолабораторий в мире,2026-06-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Gram Chikitsalay OTT review : TVF series gets it right in its second season,2026-06-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+عاطف الطيب ، مخرج البسطاء الذي لم ينتظر  جبر الخواطر  ,2026-06-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Ranvir Shorey opens up about the fear of typecasting , admits it  Always haunted me … ",2026-06-22 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"UPSC Weekly Current Affairs Pointers : June 15 - 21 , 2026 Prelims & Mains",2026-06-22 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Typecasting has always haunted me : Ranvir Shorey,2026-06-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"High fever , severe lung infection ? Mumbai hospitals see spike in Covid - 19 , swine flu cases , viral infections : Report",2026-06-21 00:00:00,Delhi,fever,gdelt,1,0.9473,1,False
+Ranvir Shorey :  Typecasting has always haunted me  | Web - series News,2026-06-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Fear of  typecasting  has influenced a lot of my career choices : Ranvir Shorey,2026-06-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"छोटे बच्चों को ठूंस - ठूंसकर खाना खिलाना हो सकता है जानलेवा , ऐसा करने से पहले जरूर पढ़ लें ये रिपोर्ट",2026-06-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Dengue Count Hits 162 In Delhi : MCD Rolls Out Fogging Rally Across 250 Wards,2026-06-20 00:00:00,Delhi,fever,gdelt,1,0.8845,1,False
+"From floating yoga to mega sessions , administrative preparations in full swing across country for International Yoga day",2026-06-20 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"From floating yoga to mega sessions , preparations in full swing across country for International Yoga day",2026-06-20 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+হাভেলিতে ভুতুড়ে তীব্রতা বাড়ার সাথে সাথে অভিশপ্ত রানীর কিংবদন্তি বাস্তব মনে হতে শুরু করে,2026-06-18 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"क्या आपको भी होता है किडनी के पास दर्द ? जानिए कब यह  पथरी  के बजाय , हो सकता है कैंसर का संकेत - kidney stone vs cancer symptoms and pain differences explained",2026-06-18 00:00:00,Delhi,fever,gdelt,1,0.937,1,False
+JioHotstar elevates Sameer Tripathy to Director ( LCS ) ,2026-06-17 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+郝泽忠关于全球变暖 、 碳排放及其影响的数据化研究 _ 中华网,2026-06-17 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+India pledges USD 10 million for Ebola response at African Union Virtual Summit : Union Health Minister JP Nadda,2026-06-17 00:00:00,Delhi,fever,gdelt,1,0.9822,1,False
+"INDIA Shivani , killed by her father at a police station for marrying a Dalit man",2026-06-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Delhi records 162 dengue , 42 malaria and 9 chikungunya cases so far in 2026 : MCD",2026-06-16 00:00:00,Delhi,fever,gdelt,1,0.9542,1,False
+"Insurer fails to prove pre - existing disease led to woman illness , court awards Rs 10 . 5 lakh | Legal News",2026-06-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Doctor explains why chronic conditions like diabetes , hypertension and obesity increase the risk of severe dengue",2026-06-15 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Shigella toll rises in Kerala : Seven - year - old fourth victim this year,2026-06-15 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"FM silence gets louder as Radio Nasha , Radio One and Fever sign off",2026-06-15 00:00:00,Delhi,fever,gdelt,1,0.4989,0,False
+"UPSC Key : PM Modi France visit , Brain - eating amoeba and Assam - Nagaland pact",2026-06-14 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+നിപ ബാധിച്ച യുവാവിന് ഇന്ന് ആന്റിവൈറല്‍ മരുന്ന് നല്‍കും ; സംസ്ഥാനത്ത് പകര്‍ച്ചപ്പനി ശമനമില്ലാതെ തുടരുന്നു,2026-06-14 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Shooting legend Jaspal Rana last rites performed at Manikarnika Ghat in Varanasi,2026-06-13 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"झारखंड के स्वास्थ्य मंत्री इरफान अंसारी की केंद्र से बड़ी मांग , रांची में एम्स और रिम्स - 2 के लिए मांगे 2000 करोड़ - jharkhand demands aiims ranchi rims 2 and 2000 crore package",2026-06-29 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+India potential & pitfalls - OrissaPOST,2026-06-27 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Climate Change and You : Dangerous conditions threaten players at the World Cup even as Europe cooks in extreme heat,2026-06-27 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Elon Musk threatens to  sue  Indian origin Ro Khanna after he links DOGE cuts to  deaths of millions of children  ,2026-06-23 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+UNICEF रिपोर्ट : भारत के 97 % बच्चे जलवायु संकट की चपेट में,2026-06-23 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+India pharmaceutical help : A lifeline for Africa health challenges,2026-06-22 00:00:00,Delhi,malaria,gdelt,1,0.9822,1,False
+"Delhi PWD special drive aims to fill 2 , 000 potholes across city in single day",2026-06-21 00:00:00,Delhi,malaria,gdelt,1,0.8845,1,False
+"Nadda reviews dengue , malaria preparedness ahead of monsoon season",2026-06-19 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Union Health Minister JP Nadda reviews dengue and malaria preparedness ahead of monsoon season,2026-06-18 00:00:00,Delhi,malaria,gdelt,1,0.9822,1,False
+France Evian G7 Summit । PM Modi Donald Trump Meeting Tariff Talks,2026-06-17 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Modi at G7 Summit ; Hormuz Strait Seafarer Safety,2026-06-17 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Macron : US - Iran Deal Major Step for World Peace,2026-06-16 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Insecticide resistance could undermine effectiveness of mosquito nets in malaria control : Analysis,2026-06-15 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+12 years of Swasth Bharat : How healthcare sector transformed under Modi govt,2026-06-14 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"PM Modi France Visit : G7 Summit , Trump Meet & More",2026-06-13 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+PM Modi LIVE | Narendra Modi France Visit Speech Photos Update ; Emmanuel Macron,2026-06-13 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+PM Modi G7 Summit Visit ; France & Slovakia Tour | Trump Meet Possible,2026-06-13 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+יותר מ ־ 20 בגידות : כך ניפץ ביל גייטס את תדמית האיש הנערץ בעולם,2026-06-11 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Using AI to Fight Antimicrobial Resistance,2026-06-01 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"बनारस की तवायफ के दिल टूटने की दास्तां है Kachaudi Gali , जानिए Coke Studio के गाने की 200 साल पुरानी कहानी",2026-06-01 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-01 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-04 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-12 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-17 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-19 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-27 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-06 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Schools in Delhi report increased absences linked to sore throat,2026-06-09 00:00:00,Delhi,sore throat,gdelt,1,0.9897,1,False
+Local health department monitoring cluster of cough in Delhi,2026-06-09 00:00:00,Delhi,cough,news_api,1,0.9883,1,False
+Health officials in Delhi confirm rise in nausea cases,2026-06-09 00:00:00,Delhi,nausea,news_api,1,0.9878,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-21 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-22 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-24 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-24 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-26 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-26 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-28 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-29 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-06 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Schools in Delhi report increased absences linked to sore throat,2026-06-09 00:00:00,Delhi,sore throat,gdelt,1,0.9897,1,False
+Local health department monitoring cluster of cough in Delhi,2026-06-09 00:00:00,Delhi,cough,news_api,1,0.9883,1,False
+Health officials in Delhi confirm rise in nausea cases,2026-06-09 00:00:00,Delhi,nausea,news_api,1,0.9878,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-10 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-13 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-15 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-16 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-21 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-22 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-24 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-24 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-26 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-06-26 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-06-28 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-06-29 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False

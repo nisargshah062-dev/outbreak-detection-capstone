@@ -1,0 +1,303 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Kolkata hospital sees uptick in emergency visits for rash,2024-01-01,Kolkata,rash,news_api,1,0.991,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-02,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata clinics report surge in patients with headache,2024-01-03,Kolkata,headache,gdelt,1,0.9892,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-04,Kolkata,headache,gdelt,0,0.0101,0,False
+Local health department monitoring cluster of headache in Kolkata,2024-01-05,Kolkata,headache,gdelt,1,0.9884,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-05,Kolkata,body ache,news_api,1,0.9898,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2024-01-06,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata clinics report surge in patients with rash,2024-01-06,Kolkata,rash,gdelt,1,0.9899,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-07,Kolkata,fever,gdelt,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-07,Kolkata,headache,gdelt,0,0.0101,0,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-08,Kolkata,body ache,news_api,1,0.9905,1,False
+Kolkata clinics report surge in patients with muscle pain,2024-01-08,Kolkata,muscle pain,gdelt,1,0.9891,1,False
+Kolkata clinics report surge in patients with muscle pain,2024-01-09,Kolkata,muscle pain,news_api,1,0.9891,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2024-01-09,Kolkata,body ache,news_api,1,0.9907,1,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2024-01-09,Kolkata,muscle pain,gdelt,1,0.9902,1,False
+Kolkata clinics report surge in patients with body ache,2024-01-10,Kolkata,body ache,gdelt,1,0.9884,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-10,Kolkata,loss of appetite,news_api,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-10,Kolkata,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of body ache in Kolkata,2024-01-10,Kolkata,body ache,news_api,1,0.9898,1,False
+Health officials in Kolkata confirm rise in fever cases,2024-01-11,Kolkata,fever,news_api,1,0.9862,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2024-01-11,Kolkata,body ache,news_api,1,0.9907,1,False
+Kolkata hospital sees uptick in emergency visits for vomiting,2024-01-11,Kolkata,vomiting,gdelt,1,0.9903,1,False
+Kolkata clinics report surge in patients with headache,2024-01-12,Kolkata,headache,gdelt,1,0.9892,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-12,Kolkata,body ache,gdelt,1,0.9905,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-12,Kolkata,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of muscle pain in Kolkata,2024-01-12,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Kolkata clinics report surge in patients with vomiting,2024-01-13,Kolkata,vomiting,gdelt,1,0.989,1,False
+Schools in Kolkata report increased absences linked to vomiting,2024-01-13,Kolkata,vomiting,gdelt,1,0.9902,1,False
+Schools in Kolkata report increased absences linked to muscle pain,2024-01-13,Kolkata,muscle pain,news_api,1,0.9897,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2024-01-13,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-14,Kolkata,loss of appetite,gdelt,1,0.9895,1,False
+Kolkata clinics report surge in patients with rash,2024-01-14,Kolkata,rash,news_api,1,0.9899,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-14,Kolkata,body ache,news_api,1,0.9905,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-14,Kolkata,body ache,gdelt,1,0.9898,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2024-01-15,Kolkata,vomiting,gdelt,1,0.9872,1,False
+Health officials in Kolkata confirm rise in nausea cases,2024-01-15,Kolkata,nausea,news_api,1,0.9863,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2024-01-15,Kolkata,loss of appetite,gdelt,1,0.9891,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-15,Kolkata,fever,gdelt,0,0.0121,0,False
+Local health department monitoring cluster of fever in Kolkata,2024-01-15,Kolkata,fever,news_api,1,0.9875,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-16,Kolkata,headache,news_api,0,0.0101,0,False
+Schools in Kolkata report increased absences linked to rash,2024-01-16,Kolkata,rash,gdelt,1,0.9906,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2024-01-16,Kolkata,body ache,gdelt,1,0.9907,1,False
+Schools in Kolkata report increased absences linked to rash,2024-01-17,Kolkata,rash,gdelt,1,0.9906,1,False
+Schools in Kolkata report increased absences linked to vomiting,2024-01-17,Kolkata,vomiting,news_api,1,0.9902,1,False
+Local health department monitoring cluster of headache in Kolkata,2024-01-17,Kolkata,headache,news_api,1,0.9884,1,False
+Local health department monitoring cluster of rash in Kolkata,2024-01-17,Kolkata,rash,news_api,1,0.9892,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-17,Kolkata,body ache,gdelt,1,0.9905,1,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2024-01-17,Kolkata,muscle pain,gdelt,1,0.9902,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-18,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata clinics report surge in patients with body ache,2024-01-18,Kolkata,body ache,news_api,1,0.9884,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-18,Kolkata,body ache,gdelt,1,0.9898,1,False
+Local health department monitoring cluster of rash in Kolkata,2024-01-18,Kolkata,rash,gdelt,1,0.9892,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2024-01-18,Kolkata,muscle pain,news_api,1,0.9868,1,False
+Health officials in Kolkata confirm rise in nausea cases,2024-01-19,Kolkata,nausea,gdelt,1,0.9863,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-19,Kolkata,fever,news_api,0,0.01,0,True
+Schools in Kolkata report increased absences linked to fever,2024-01-19,Kolkata,fever,gdelt,1,0.9888,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-19,Kolkata,headache,news_api,0,0.0101,0,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-20,Kolkata,body ache,gdelt,1,0.9898,1,False
+Local health department monitoring cluster of rash in Kolkata,2024-01-20,Kolkata,rash,news_api,1,0.9892,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2024-01-20,Kolkata,fever,gdelt,1,0.9884,1,False
+Local health department monitoring cluster of muscle pain in Kolkata,2024-01-20,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-20,Kolkata,body ache,news_api,1,0.9905,1,False
+Health officials in Kolkata confirm rise in nausea cases,2024-01-20,Kolkata,nausea,gdelt,1,0.9863,1,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2024-01-20,Kolkata,muscle pain,news_api,1,0.9902,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-20,Kolkata,fever,news_api,0,0.01,0,True
+Local health department monitoring cluster of vomiting in Kolkata,2024-01-21,Kolkata,vomiting,news_api,1,0.9896,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-21,Kolkata,loss of appetite,gdelt,1,0.9895,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-21,Kolkata,body ache,news_api,1,0.9905,1,False
+Kolkata hospital sees uptick in emergency visits for vomiting,2024-01-21,Kolkata,vomiting,news_api,1,0.9903,1,False
+Kolkata clinics report surge in patients with nausea,2024-01-21,Kolkata,nausea,gdelt,1,0.9904,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-21,Kolkata,body ache,gdelt,1,0.9898,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-22,Kolkata,loss of appetite,gdelt,1,0.9895,1,False
+Local health department monitoring cluster of nausea in Kolkata,2024-01-22,Kolkata,nausea,gdelt,1,0.9881,1,False
+Schools in Kolkata report increased absences linked to fever,2024-01-22,Kolkata,fever,news_api,1,0.9888,1,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2024-01-22,Kolkata,loss of appetite,news_api,1,0.9862,1,False
+Health officials in Kolkata confirm rise in body ache cases,2024-01-22,Kolkata,body ache,gdelt,1,0.9876,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2024-01-22,Kolkata,body ache,gdelt,1,0.9907,1,False
+Kolkata clinics report surge in patients with muscle pain,2024-01-23,Kolkata,muscle pain,news_api,1,0.9891,1,False
+Health officials in Kolkata confirm rise in rash cases,2024-01-23,Kolkata,rash,gdelt,1,0.9865,1,False
+Schools in Kolkata report increased absences linked to fever,2024-01-23,Kolkata,fever,news_api,1,0.9888,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2024-01-23,Kolkata,rash,gdelt,1,0.991,1,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2024-01-23,Kolkata,loss of appetite,gdelt,1,0.9862,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2024-01-23,Kolkata,headache,news_api,1,0.9903,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-24,Kolkata,body ache,gdelt,1,0.9898,1,False
+Schools in Kolkata report increased absences linked to vomiting,2024-01-24,Kolkata,vomiting,gdelt,1,0.9902,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2024-01-24,Kolkata,loss of appetite,gdelt,1,0.9891,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2024-01-24,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2024-01-24,Kolkata,nausea,gdelt,1,0.9907,1,False
+Health officials in Kolkata confirm rise in fever cases,2024-01-24,Kolkata,fever,gdelt,1,0.9862,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2024-01-25,Kolkata,loss of appetite,news_api,1,0.9891,1,False
+Local health department monitoring cluster of muscle pain in Kolkata,2024-01-25,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Schools in Kolkata report increased absences linked to headache,2024-01-25,Kolkata,headache,news_api,1,0.9894,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2024-01-25,Kolkata,rash,news_api,1,0.991,1,False
+Kolkata hospital sees uptick in emergency visits for loss of appetite,2024-01-25,Kolkata,loss of appetite,gdelt,1,0.9906,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-26,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-26,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-26,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-27,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-27,Kolkata,fever,news_api,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-28,Kolkata,fever,gdelt,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-28,Kolkata,headache,news_api,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-28,Kolkata,fever,news_api,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-29,Kolkata,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-29,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-29,Kolkata,headache,gdelt,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-30,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-30,Kolkata,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-31,Kolkata,fever,gdelt,0,0.0121,0,False
+Local health department monitoring cluster of fever in Kolkata,2024-01-31,Kolkata,fever,gdelt,1,0.9875,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-31,Kolkata,fever,news_api,0,0.01,0,True
+Schools in Kolkata report increased absences linked to body ache,2024-01-31,Kolkata,body ache,gdelt,1,0.9905,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-31,Kolkata,loss of appetite,news_api,1,0.9895,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2024-01-01 00:00:00,Kolkata,rash,news_api,1,0.991,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-02 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata clinics report surge in patients with headache,2024-01-03 00:00:00,Kolkata,headache,gdelt,1,0.9892,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-04 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Local health department monitoring cluster of headache in Kolkata,2024-01-05 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-05 00:00:00,Kolkata,body ache,news_api,1,0.9898,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2024-01-06 00:00:00,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata clinics report surge in patients with rash,2024-01-06 00:00:00,Kolkata,rash,gdelt,1,0.9899,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-07 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-07 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-08 00:00:00,Kolkata,body ache,news_api,1,0.9905,1,False
+Kolkata clinics report surge in patients with muscle pain,2024-01-08 00:00:00,Kolkata,muscle pain,gdelt,1,0.9891,1,False
+Kolkata clinics report surge in patients with muscle pain,2024-01-09 00:00:00,Kolkata,muscle pain,news_api,1,0.9891,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2024-01-09 00:00:00,Kolkata,body ache,news_api,1,0.9907,1,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2024-01-09 00:00:00,Kolkata,muscle pain,gdelt,1,0.9902,1,False
+Kolkata clinics report surge in patients with body ache,2024-01-10 00:00:00,Kolkata,body ache,gdelt,1,0.9884,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-10 00:00:00,Kolkata,loss of appetite,news_api,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-10 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of body ache in Kolkata,2024-01-10 00:00:00,Kolkata,body ache,news_api,1,0.9898,1,False
+Health officials in Kolkata confirm rise in fever cases,2024-01-11 00:00:00,Kolkata,fever,news_api,1,0.9862,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2024-01-11 00:00:00,Kolkata,body ache,news_api,1,0.9907,1,False
+Kolkata hospital sees uptick in emergency visits for vomiting,2024-01-11 00:00:00,Kolkata,vomiting,gdelt,1,0.9903,1,False
+Kolkata clinics report surge in patients with headache,2024-01-12 00:00:00,Kolkata,headache,gdelt,1,0.9892,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-12 00:00:00,Kolkata,body ache,gdelt,1,0.9905,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-12 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of muscle pain in Kolkata,2024-01-12 00:00:00,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Kolkata clinics report surge in patients with vomiting,2024-01-13 00:00:00,Kolkata,vomiting,gdelt,1,0.989,1,False
+Schools in Kolkata report increased absences linked to vomiting,2024-01-13 00:00:00,Kolkata,vomiting,gdelt,1,0.9902,1,False
+Schools in Kolkata report increased absences linked to muscle pain,2024-01-13 00:00:00,Kolkata,muscle pain,news_api,1,0.9897,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2024-01-13 00:00:00,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-14 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9895,1,False
+Kolkata clinics report surge in patients with rash,2024-01-14 00:00:00,Kolkata,rash,news_api,1,0.9899,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-14 00:00:00,Kolkata,body ache,news_api,1,0.9905,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-14 00:00:00,Kolkata,body ache,gdelt,1,0.9898,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2024-01-15 00:00:00,Kolkata,vomiting,gdelt,1,0.9872,1,False
+Health officials in Kolkata confirm rise in nausea cases,2024-01-15 00:00:00,Kolkata,nausea,news_api,1,0.9863,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2024-01-15 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9891,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-15 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Local health department monitoring cluster of fever in Kolkata,2024-01-15 00:00:00,Kolkata,fever,news_api,1,0.9875,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-16 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Schools in Kolkata report increased absences linked to rash,2024-01-16 00:00:00,Kolkata,rash,gdelt,1,0.9906,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2024-01-16 00:00:00,Kolkata,body ache,gdelt,1,0.9907,1,False
+Schools in Kolkata report increased absences linked to rash,2024-01-17 00:00:00,Kolkata,rash,gdelt,1,0.9906,1,False
+Schools in Kolkata report increased absences linked to vomiting,2024-01-17 00:00:00,Kolkata,vomiting,news_api,1,0.9902,1,False
+Local health department monitoring cluster of headache in Kolkata,2024-01-17 00:00:00,Kolkata,headache,news_api,1,0.9884,1,False
+Local health department monitoring cluster of rash in Kolkata,2024-01-17 00:00:00,Kolkata,rash,news_api,1,0.9892,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-17 00:00:00,Kolkata,body ache,gdelt,1,0.9905,1,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2024-01-17 00:00:00,Kolkata,muscle pain,gdelt,1,0.9902,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-18 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata clinics report surge in patients with body ache,2024-01-18 00:00:00,Kolkata,body ache,news_api,1,0.9884,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-18 00:00:00,Kolkata,body ache,gdelt,1,0.9898,1,False
+Local health department monitoring cluster of rash in Kolkata,2024-01-18 00:00:00,Kolkata,rash,gdelt,1,0.9892,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2024-01-18 00:00:00,Kolkata,muscle pain,news_api,1,0.9868,1,False
+Health officials in Kolkata confirm rise in nausea cases,2024-01-19 00:00:00,Kolkata,nausea,gdelt,1,0.9863,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-19 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Schools in Kolkata report increased absences linked to fever,2024-01-19 00:00:00,Kolkata,fever,gdelt,1,0.9888,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-19 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-20 00:00:00,Kolkata,body ache,gdelt,1,0.9898,1,False
+Local health department monitoring cluster of rash in Kolkata,2024-01-20 00:00:00,Kolkata,rash,news_api,1,0.9892,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2024-01-20 00:00:00,Kolkata,fever,gdelt,1,0.9884,1,False
+Local health department monitoring cluster of muscle pain in Kolkata,2024-01-20 00:00:00,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-20 00:00:00,Kolkata,body ache,news_api,1,0.9905,1,False
+Health officials in Kolkata confirm rise in nausea cases,2024-01-20 00:00:00,Kolkata,nausea,gdelt,1,0.9863,1,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2024-01-20 00:00:00,Kolkata,muscle pain,news_api,1,0.9902,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-20 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Local health department monitoring cluster of vomiting in Kolkata,2024-01-21 00:00:00,Kolkata,vomiting,news_api,1,0.9896,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-21 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9895,1,False
+Schools in Kolkata report increased absences linked to body ache,2024-01-21 00:00:00,Kolkata,body ache,news_api,1,0.9905,1,False
+Kolkata hospital sees uptick in emergency visits for vomiting,2024-01-21 00:00:00,Kolkata,vomiting,news_api,1,0.9903,1,False
+Kolkata clinics report surge in patients with nausea,2024-01-21 00:00:00,Kolkata,nausea,gdelt,1,0.9904,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-21 00:00:00,Kolkata,body ache,gdelt,1,0.9898,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-22 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9895,1,False
+Local health department monitoring cluster of nausea in Kolkata,2024-01-22 00:00:00,Kolkata,nausea,gdelt,1,0.9881,1,False
+Schools in Kolkata report increased absences linked to fever,2024-01-22 00:00:00,Kolkata,fever,news_api,1,0.9888,1,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2024-01-22 00:00:00,Kolkata,loss of appetite,news_api,1,0.9862,1,False
+Health officials in Kolkata confirm rise in body ache cases,2024-01-22 00:00:00,Kolkata,body ache,gdelt,1,0.9876,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2024-01-22 00:00:00,Kolkata,body ache,gdelt,1,0.9907,1,False
+Kolkata clinics report surge in patients with muscle pain,2024-01-23 00:00:00,Kolkata,muscle pain,news_api,1,0.9891,1,False
+Health officials in Kolkata confirm rise in rash cases,2024-01-23 00:00:00,Kolkata,rash,gdelt,1,0.9865,1,False
+Schools in Kolkata report increased absences linked to fever,2024-01-23 00:00:00,Kolkata,fever,news_api,1,0.9888,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2024-01-23 00:00:00,Kolkata,rash,gdelt,1,0.991,1,False
+Health officials in Kolkata confirm rise in loss of appetite cases,2024-01-23 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9862,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2024-01-23 00:00:00,Kolkata,headache,news_api,1,0.9903,1,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-24 00:00:00,Kolkata,body ache,gdelt,1,0.9898,1,False
+Schools in Kolkata report increased absences linked to vomiting,2024-01-24 00:00:00,Kolkata,vomiting,gdelt,1,0.9902,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2024-01-24 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9891,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2024-01-24 00:00:00,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2024-01-24 00:00:00,Kolkata,nausea,gdelt,1,0.9907,1,False
+Health officials in Kolkata confirm rise in fever cases,2024-01-24 00:00:00,Kolkata,fever,gdelt,1,0.9862,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2024-01-25 00:00:00,Kolkata,loss of appetite,news_api,1,0.9891,1,False
+Local health department monitoring cluster of muscle pain in Kolkata,2024-01-25 00:00:00,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Schools in Kolkata report increased absences linked to headache,2024-01-25 00:00:00,Kolkata,headache,news_api,1,0.9894,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2024-01-25 00:00:00,Kolkata,rash,news_api,1,0.991,1,False
+Kolkata hospital sees uptick in emergency visits for loss of appetite,2024-01-25 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9906,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-26 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-26 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-26 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-27 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-27 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-28 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-28 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-28 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-29 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-29 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-29 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-30 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-30 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-31 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Local health department monitoring cluster of fever in Kolkata,2024-01-31 00:00:00,Kolkata,fever,gdelt,1,0.9875,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-31 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Schools in Kolkata report increased absences linked to body ache,2024-01-31 00:00:00,Kolkata,body ache,gdelt,1,0.9905,1,False
+Kolkata clinics report surge in patients with loss of appetite,2024-01-31 00:00:00,Kolkata,loss of appetite,news_api,1,0.9895,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-09 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-12 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-15 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-15 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-17 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-18 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-19 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-22 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Schools in Kolkata report increased absences linked to shortness of breath,2024-01-30 00:00:00,Kolkata,shortness of breath,news_api,1,0.9893,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-10 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-13 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-16 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-16 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-18 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-19 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-20 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-23 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Schools in Kolkata report increased absences linked to shortness of breath,2024-01-31 00:00:00,Kolkata,shortness of breath,news_api,1,0.9893,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-03 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-06 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-11 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata hospital sees uptick in emergency visits for cough,2024-01-16 00:00:00,Kolkata,cough,gdelt,1,0.9908,1,False
+Local health department monitoring cluster of fever in Kolkata,2024-01-16 00:00:00,Kolkata,fever,news_api,1,0.987,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-17 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Local health department monitoring cluster of muscle pain in Kolkata,2024-01-18 00:00:00,Kolkata,muscle pain,gdelt,1,0.9884,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2024-01-19 00:00:00,Kolkata,loss of appetite,news_api,1,0.9887,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-20 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-21 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Schools in Kolkata report increased absences linked to headache,2024-01-22 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2024-01-23 00:00:00,Kolkata,rash,gdelt,1,0.9908,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2024-01-24 00:00:00,Kolkata,nausea,gdelt,1,0.9906,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2024-01-25 00:00:00,Kolkata,fever,news_api,1,0.9891,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2024-01-25 00:00:00,Kolkata,nausea,news_api,1,0.9906,1,False
+Kolkata clinics report surge in patients with nausea,2024-01-26 00:00:00,Kolkata,nausea,news_api,1,0.9892,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2024-01-26 00:00:00,Kolkata,vomiting,news_api,1,0.9867,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-27 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata hospital sees uptick in emergency visits for headache,2024-01-27 00:00:00,Kolkata,headache,gdelt,1,0.9895,1,False
+Health officials in Kolkata confirm rise in nausea cases,2024-01-27 00:00:00,Kolkata,nausea,gdelt,1,0.9862,1,False
+Kolkata hospital sees uptick in emergency visits for vomiting,2024-01-28 00:00:00,Kolkata,vomiting,news_api,1,0.991,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2024-01-28 00:00:00,Kolkata,muscle pain,gdelt,1,0.9881,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-29 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-29 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-30 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2024-01-30 00:00:00,Kolkata,muscle pain,news_api,1,0.9903,1,False
+Kolkata clinics report surge in patients with rash,2024-01-31 00:00:00,Kolkata,rash,news_api,1,0.9893,1,False
+Schools in Kolkata report increased absences linked to headache,2024-01-31 00:00:00,Kolkata,headache,news_api,1,0.9884,1,False
+Local health department monitoring cluster of rash in Kolkata,2024-01-31 00:00:00,Kolkata,rash,news_api,1,0.989,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-02 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-05 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-07 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-07 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata hospital sees uptick in emergency visits for headache,2024-01-09 00:00:00,Kolkata,headache,news_api,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-12 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-20 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata hospital sees uptick in emergency visits for cough,2024-01-25 00:00:00,Kolkata,cough,gdelt,1,0.9908,1,False
+Local health department monitoring cluster of fever in Kolkata,2024-01-25 00:00:00,Kolkata,fever,news_api,1,0.987,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-26 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Local health department monitoring cluster of muscle pain in Kolkata,2024-01-27 00:00:00,Kolkata,muscle pain,gdelt,1,0.9884,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2024-01-28 00:00:00,Kolkata,loss of appetite,news_api,1,0.9887,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-29 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-30 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Schools in Kolkata report increased absences linked to headache,2024-01-31 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-02 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-05 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-07 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-07 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata hospital sees uptick in emergency visits for headache,2024-01-09 00:00:00,Kolkata,headache,news_api,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-12 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2024-01-15 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-20 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata hospital sees uptick in emergency visits for cough,2024-01-25 00:00:00,Kolkata,cough,gdelt,1,0.9908,1,False
+Local health department monitoring cluster of fever in Kolkata,2024-01-25 00:00:00,Kolkata,fever,news_api,1,0.987,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2024-01-26 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Local health department monitoring cluster of muscle pain in Kolkata,2024-01-27 00:00:00,Kolkata,muscle pain,gdelt,1,0.9884,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2024-01-28 00:00:00,Kolkata,loss of appetite,news_api,1,0.9887,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2024-01-29 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local health department monitoring cluster of body ache in Kolkata,2024-01-30 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Schools in Kolkata report increased absences linked to headache,2024-01-31 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False

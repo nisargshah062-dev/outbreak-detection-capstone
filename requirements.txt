@@ -1,0 +1,26 @@
+# Core pipeline (used by main.py)
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+torch          # deep learning fusion models (transformer, GRU, spatio-temporal GNN)
+xgboost        # tuned gradient-boosted fusion model + DAI-XGBoost
+catboost       # CatBoostFusionModel baseline
+lightgbm       # LightGBMFusionModel baseline
+shap           # SHAP beeswarm explanation for DAI-XGBoost
+lime           # LIME local explanations
+optuna         # DAI weight learning (TPE sampler)
+scikit-optimize  # DAI weight learning (Gaussian-process Bayesian optimization)
+deap           # DAI weight learning (genetic algorithm)
+pyswarms       # DAI weight learning (particle swarm optimization)
+requests       # src/ingest.py always calls src/real_data_collector.py (Google News RSS,
+               # TOI RSS, GDELT, NewsAPI, WHO FluNet, Mastodon, Wikipedia Pageviews), which
+               # needs this even if you never set an API key -- so it's required to import
+               # main.py at all, not just for "real" data.
+
+# Optional: only needed if you flip include_reddit=True in real_data_collector.run()
+# praw               # Reddit API -- see README's policy note before using this
+# pytrends           # Google Trends (unofficial API; falls back to Wikipedia Pageviews
+                     # via collect_wikipedia_pageviews if unavailable -- see real_data_collector.py)
+# tweepy             # Twitter/X API -- see README, no free tier as of 2026

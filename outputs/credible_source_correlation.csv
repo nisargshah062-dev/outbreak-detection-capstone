@@ -1,0 +1,6 @@
+location,best_lag_weeks,correlation
+Bengaluru,3,0.931
+Chennai,3,0.944
+Delhi,3,0.962
+Kolkata,3,0.942
+Mumbai,3,0.981

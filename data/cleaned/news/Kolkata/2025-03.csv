@@ -1,0 +1,206 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Schools in Kolkata report increased absences linked to headache,2025-03-02,Kolkata,headache,news_api,1,0.9894,1,False
+Health officials in Kolkata confirm rise in nausea cases,2025-03-05,Kolkata,nausea,gdelt,1,0.9863,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2025-03-06,Kolkata,muscle pain,news_api,1,0.9868,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-06,Kolkata,headache,gdelt,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-07,Kolkata,fever,gdelt,0,0.01,0,True
+Schools in Kolkata report increased absences linked to nausea,2025-03-08,Kolkata,nausea,gdelt,1,0.9901,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-08,Kolkata,fever,gdelt,0,0.0121,0,False
+Health officials in Kolkata confirm rise in fever cases,2025-03-09,Kolkata,fever,news_api,1,0.9862,1,False
+Health officials in Kolkata confirm rise in body ache cases,2025-03-09,Kolkata,body ache,gdelt,1,0.9876,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-09,Kolkata,headache,news_api,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-10,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata hospital sees uptick in emergency visits for body ache,2025-03-10,Kolkata,body ache,news_api,1,0.9907,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-10,Kolkata,fever,news_api,0,0.01,0,True
+Schools in Kolkata report increased absences linked to nausea,2025-03-11,Kolkata,nausea,gdelt,1,0.9901,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-11,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-12,Kolkata,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of rash in Kolkata,2025-03-12,Kolkata,rash,news_api,1,0.9892,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-03-13,Kolkata,headache,gdelt,1,0.9884,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-13,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata clinics report surge in patients with rash,2025-03-13,Kolkata,rash,gdelt,1,0.9899,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2025-03-14,Kolkata,body ache,news_api,1,0.9907,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-14,Kolkata,headache,news_api,0,0.0101,0,False
+Health officials in Kolkata confirm rise in vomiting cases,2025-03-14,Kolkata,vomiting,news_api,1,0.9872,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-03-14,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2025-03-15,Kolkata,nausea,gdelt,1,0.9907,1,False
+Local health department monitoring cluster of muscle pain in Kolkata,2025-03-15,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Schools in Kolkata report increased absences linked to muscle pain,2025-03-15,Kolkata,muscle pain,news_api,1,0.9897,1,False
+Kolkata clinics report surge in patients with muscle pain,2025-03-15,Kolkata,muscle pain,news_api,1,0.9891,1,False
+Local health department monitoring cluster of body ache in Kolkata,2025-03-16,Kolkata,body ache,news_api,1,0.9898,1,False
+Schools in Kolkata report increased absences linked to body ache,2025-03-16,Kolkata,body ache,news_api,1,0.9905,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-03-16,Kolkata,headache,gdelt,1,0.9903,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-17,Kolkata,fever,news_api,0,0.0121,0,False
+Health officials in Kolkata confirm rise in headache cases,2025-03-17,Kolkata,headache,gdelt,1,0.9862,1,False
+Schools in Kolkata report increased absences linked to headache,2025-03-17,Kolkata,headache,news_api,1,0.9894,1,False
+Local health department monitoring cluster of muscle pain in Kolkata,2025-03-17,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-18,Kolkata,headache,gdelt,0,0.0101,0,False
+Health officials in Kolkata confirm rise in muscle pain cases,2025-03-18,Kolkata,muscle pain,gdelt,1,0.9868,1,False
+Kolkata clinics report surge in patients with rash,2025-03-19,Kolkata,rash,news_api,1,0.9899,1,False
+Kolkata clinics report surge in patients with nausea,2025-03-19,Kolkata,nausea,gdelt,1,0.9904,1,False
+Schools in Kolkata report increased absences linked to rash,2025-03-19,Kolkata,rash,gdelt,1,0.9906,1,False
+Schools in Kolkata report increased absences linked to body ache,2025-03-19,Kolkata,body ache,news_api,1,0.9905,1,False
+Schools in Kolkata report increased absences linked to vomiting,2025-03-20,Kolkata,vomiting,news_api,1,0.9902,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2025-03-20,Kolkata,rash,gdelt,1,0.991,1,False
+Health officials in Kolkata confirm rise in nausea cases,2025-03-20,Kolkata,nausea,news_api,1,0.9863,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2025-03-20,Kolkata,loss of appetite,gdelt,1,0.9891,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2025-03-20,Kolkata,vomiting,gdelt,1,0.9872,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-21,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata hospital sees uptick in emergency visits for nausea,2025-03-21,Kolkata,nausea,gdelt,1,0.9907,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-03-21,Kolkata,fever,gdelt,1,0.9862,1,False
+Kolkata clinics report surge in patients with vomiting,2025-03-21,Kolkata,vomiting,gdelt,1,0.989,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2025-03-22,Kolkata,vomiting,gdelt,1,0.9872,1,False
+Kolkata clinics report surge in patients with nausea,2025-03-22,Kolkata,nausea,gdelt,1,0.9904,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-03-22,Kolkata,headache,news_api,1,0.9903,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-22,Kolkata,fever,news_api,0,0.01,0,True
+Local health department monitoring cluster of fever in Kolkata,2025-03-22,Kolkata,fever,news_api,1,0.9875,1,False
+Health officials in Kolkata confirm rise in body ache cases,2025-03-23,Kolkata,body ache,gdelt,1,0.9876,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-03-23,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-03-23,Kolkata,headache,gdelt,1,0.9903,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-23,Kolkata,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of rash in Kolkata,2025-03-24,Kolkata,rash,gdelt,1,0.9892,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-24,Kolkata,fever,news_api,0,0.01,0,True
+Health officials in Kolkata confirm rise in fever cases,2025-03-24,Kolkata,fever,news_api,1,0.9862,1,False
+Local health department monitoring cluster of vomiting in Kolkata,2025-03-25,Kolkata,vomiting,news_api,1,0.9896,1,False
+Local health department monitoring cluster of body ache in Kolkata,2025-03-25,Kolkata,body ache,news_api,1,0.9898,1,False
+Kolkata clinics report surge in patients with fever,2025-03-25,Kolkata,fever,gdelt,1,0.9875,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2025-03-25,Kolkata,vomiting,gdelt,1,0.9872,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-26,Kolkata,headache,news_api,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-26,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-26,Kolkata,fever,news_api,0,0.01,0,True
+Local health department monitoring cluster of headache in Kolkata,2025-03-27,Kolkata,headache,gdelt,1,0.9884,1,False
+Health officials in Kolkata confirm rise in rash cases,2025-03-27,Kolkata,rash,gdelt,1,0.9865,1,False
+Schools in Kolkata report increased absences linked to vomiting,2025-03-27,Kolkata,vomiting,gdelt,1,0.9902,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-28,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-28,Kolkata,fever,gdelt,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-29,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-29,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-30,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-30,Kolkata,headache,gdelt,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-31,Kolkata,fever,gdelt,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-31,Kolkata,headache,news_api,0,0.0101,0,False
+Schools in Kolkata report increased absences linked to headache,2025-03-02 00:00:00,Kolkata,headache,news_api,1,0.9894,1,False
+Health officials in Kolkata confirm rise in nausea cases,2025-03-05 00:00:00,Kolkata,nausea,gdelt,1,0.9863,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2025-03-06 00:00:00,Kolkata,muscle pain,news_api,1,0.9868,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-06 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-07 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Schools in Kolkata report increased absences linked to nausea,2025-03-08 00:00:00,Kolkata,nausea,gdelt,1,0.9901,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-08 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Health officials in Kolkata confirm rise in fever cases,2025-03-09 00:00:00,Kolkata,fever,news_api,1,0.9862,1,False
+Health officials in Kolkata confirm rise in body ache cases,2025-03-09 00:00:00,Kolkata,body ache,gdelt,1,0.9876,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-09 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-10 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata hospital sees uptick in emergency visits for body ache,2025-03-10 00:00:00,Kolkata,body ache,news_api,1,0.9907,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-10 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Schools in Kolkata report increased absences linked to nausea,2025-03-11 00:00:00,Kolkata,nausea,gdelt,1,0.9901,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-11 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-12 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of rash in Kolkata,2025-03-12 00:00:00,Kolkata,rash,news_api,1,0.9892,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-03-13 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-13 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata clinics report surge in patients with rash,2025-03-13 00:00:00,Kolkata,rash,gdelt,1,0.9899,1,False
+Kolkata hospital sees uptick in emergency visits for body ache,2025-03-14 00:00:00,Kolkata,body ache,news_api,1,0.9907,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-14 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Health officials in Kolkata confirm rise in vomiting cases,2025-03-14 00:00:00,Kolkata,vomiting,news_api,1,0.9872,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-03-14 00:00:00,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2025-03-15 00:00:00,Kolkata,nausea,gdelt,1,0.9907,1,False
+Local health department monitoring cluster of muscle pain in Kolkata,2025-03-15 00:00:00,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Schools in Kolkata report increased absences linked to muscle pain,2025-03-15 00:00:00,Kolkata,muscle pain,news_api,1,0.9897,1,False
+Kolkata clinics report surge in patients with muscle pain,2025-03-15 00:00:00,Kolkata,muscle pain,news_api,1,0.9891,1,False
+Local health department monitoring cluster of body ache in Kolkata,2025-03-16 00:00:00,Kolkata,body ache,news_api,1,0.9898,1,False
+Schools in Kolkata report increased absences linked to body ache,2025-03-16 00:00:00,Kolkata,body ache,news_api,1,0.9905,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-03-16 00:00:00,Kolkata,headache,gdelt,1,0.9903,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-17 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Health officials in Kolkata confirm rise in headache cases,2025-03-17 00:00:00,Kolkata,headache,gdelt,1,0.9862,1,False
+Schools in Kolkata report increased absences linked to headache,2025-03-17 00:00:00,Kolkata,headache,news_api,1,0.9894,1,False
+Local health department monitoring cluster of muscle pain in Kolkata,2025-03-17 00:00:00,Kolkata,muscle pain,news_api,1,0.9896,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-18 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Health officials in Kolkata confirm rise in muscle pain cases,2025-03-18 00:00:00,Kolkata,muscle pain,gdelt,1,0.9868,1,False
+Kolkata clinics report surge in patients with rash,2025-03-19 00:00:00,Kolkata,rash,news_api,1,0.9899,1,False
+Kolkata clinics report surge in patients with nausea,2025-03-19 00:00:00,Kolkata,nausea,gdelt,1,0.9904,1,False
+Schools in Kolkata report increased absences linked to rash,2025-03-19 00:00:00,Kolkata,rash,gdelt,1,0.9906,1,False
+Schools in Kolkata report increased absences linked to body ache,2025-03-19 00:00:00,Kolkata,body ache,news_api,1,0.9905,1,False
+Schools in Kolkata report increased absences linked to vomiting,2025-03-20 00:00:00,Kolkata,vomiting,news_api,1,0.9902,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2025-03-20 00:00:00,Kolkata,rash,gdelt,1,0.991,1,False
+Health officials in Kolkata confirm rise in nausea cases,2025-03-20 00:00:00,Kolkata,nausea,news_api,1,0.9863,1,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2025-03-20 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9891,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2025-03-20 00:00:00,Kolkata,vomiting,gdelt,1,0.9872,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-21 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata hospital sees uptick in emergency visits for nausea,2025-03-21 00:00:00,Kolkata,nausea,gdelt,1,0.9907,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-03-21 00:00:00,Kolkata,fever,gdelt,1,0.9862,1,False
+Kolkata clinics report surge in patients with vomiting,2025-03-21 00:00:00,Kolkata,vomiting,gdelt,1,0.989,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2025-03-22 00:00:00,Kolkata,vomiting,gdelt,1,0.9872,1,False
+Kolkata clinics report surge in patients with nausea,2025-03-22 00:00:00,Kolkata,nausea,gdelt,1,0.9904,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-03-22 00:00:00,Kolkata,headache,news_api,1,0.9903,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-22 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Local health department monitoring cluster of fever in Kolkata,2025-03-22 00:00:00,Kolkata,fever,news_api,1,0.9875,1,False
+Health officials in Kolkata confirm rise in body ache cases,2025-03-23 00:00:00,Kolkata,body ache,gdelt,1,0.9876,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-03-23 00:00:00,Kolkata,fever,gdelt,1,0.9884,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-03-23 00:00:00,Kolkata,headache,gdelt,1,0.9903,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-23 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of rash in Kolkata,2025-03-24 00:00:00,Kolkata,rash,gdelt,1,0.9892,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-24 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Health officials in Kolkata confirm rise in fever cases,2025-03-24 00:00:00,Kolkata,fever,news_api,1,0.9862,1,False
+Local health department monitoring cluster of vomiting in Kolkata,2025-03-25 00:00:00,Kolkata,vomiting,news_api,1,0.9896,1,False
+Local health department monitoring cluster of body ache in Kolkata,2025-03-25 00:00:00,Kolkata,body ache,news_api,1,0.9898,1,False
+Kolkata clinics report surge in patients with fever,2025-03-25 00:00:00,Kolkata,fever,gdelt,1,0.9875,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2025-03-25 00:00:00,Kolkata,vomiting,gdelt,1,0.9872,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-26 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-26 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-26 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Local health department monitoring cluster of headache in Kolkata,2025-03-27 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Health officials in Kolkata confirm rise in rash cases,2025-03-27 00:00:00,Kolkata,rash,gdelt,1,0.9865,1,False
+Schools in Kolkata report increased absences linked to vomiting,2025-03-27 00:00:00,Kolkata,vomiting,gdelt,1,0.9902,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-28 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-28 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-29 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-29 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-30 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-30 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-31 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-31 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-04 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-04 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-05 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-09 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Schools in Kolkata report increased absences linked to fatigue,2025-03-10 00:00:00,Kolkata,fatigue,gdelt,1,0.9897,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-03-13 00:00:00,Kolkata,fatigue,gdelt,1,0.9884,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-19 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-23 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-25 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-26 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-30 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-05 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-06 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-10 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Schools in Kolkata report increased absences linked to fatigue,2025-03-11 00:00:00,Kolkata,fatigue,gdelt,1,0.9897,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-03-14 00:00:00,Kolkata,fatigue,gdelt,1,0.9884,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-20 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-24 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-26 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-27 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-31 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-01 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-03-02 00:00:00,Kolkata,sore throat,gdelt,1,0.9901,1,False
+Health officials in Kolkata confirm rise in body ache cases,2025-03-02 00:00:00,Kolkata,body ache,gdelt,1,0.9866,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-03 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-05 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-15 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-18 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-18 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Schools in Kolkata report increased absences linked to sore throat,2025-03-30 00:00:00,Kolkata,sore throat,gdelt,1,0.9887,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-03-31 00:00:00,Kolkata,cough,news_api,1,0.9908,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-03-11 00:00:00,Kolkata,sore throat,gdelt,1,0.9901,1,False
+Health officials in Kolkata confirm rise in body ache cases,2025-03-11 00:00:00,Kolkata,body ache,gdelt,1,0.9866,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-12 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-14 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-24 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-27 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-10 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-03-11 00:00:00,Kolkata,sore throat,gdelt,1,0.9901,1,False
+Health officials in Kolkata confirm rise in body ache cases,2025-03-11 00:00:00,Kolkata,body ache,gdelt,1,0.9866,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-12 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-03-14 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-24 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-03-27 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-03-27 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False

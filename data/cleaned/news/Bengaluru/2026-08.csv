@@ -1,0 +1,39 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Doctor explains why dengue hits harder if you have diabetes or heart disease,2026-08-01,Bengaluru,fever,gdelt,1,0.7999,1,False
+Doctor explains why dengue hits harder if you have diabetes or heart disease,2026-08-01 00:00:00,Bengaluru,fever,gdelt,1,0.7999,1,False
+Doctor explains why dengue hits harder if you have diabetes or heart disease,2026-08-01 00:00:00,Bengaluru,fever,gdelt,1,0.8584,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-08-01 00:00:00,Bengaluru,headache,gdelt,0,0.0195,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-08-01 00:00:00,Bengaluru,fever,news_api,0,0.0204,0,False
+Health officials in Bengaluru confirm rise in body ache cases,2026-08-03 00:00:00,Bengaluru,body ache,news_api,1,0.9889,1,False
+Monsoon infections dont just cause fever : Doctor explains the warning signs that may signal the brain is under attack,2026-08-03 00:00:00,Bengaluru,fever,gdelt,1,0.4989,0,False
+Doctor explains why dengue hits harder if you have diabetes or heart disease,2026-08-01 00:00:00,Bengaluru,fever,gdelt,1,0.9035,1,False
+Karnataka to extend subsidised blood supply to APL patients in government hospitals,2026-08-01 00:00:00,Bengaluru,dengue,gdelt,1,0.964,1,False
+Monsoon infections dont just cause fever : Doctor explains the warning signs that may signal the brain is under attack,2026-08-03 00:00:00,Bengaluru,dengue,gdelt,1,0.4989,0,False
+Doctor explains why dengue hits harder if you have diabetes or heart disease,2026-08-01 00:00:00,Bengaluru,dengue,gdelt,1,0.9035,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-08-01 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-08-09 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-08-10 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-08-12 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-08-14 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-08-14 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-08-20 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Health officials in Bengaluru confirm rise in fever cases,2026-08-22 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-08-24 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-08-18 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-08-19 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-08-21 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-08-23 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-08-23 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-08-29 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Health officials in Bengaluru confirm rise in fever cases,2026-08-31 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Monsoon infections dont just cause fever : Doctor explains the warning signs that may signal the brain is under attack,2026-08-03 00:00:00,Bengaluru,fever,gdelt,1,0.4989,0,False
+Doctor explains why dengue hits harder if you have diabetes or heart disease,2026-08-01 00:00:00,Bengaluru,fever,gdelt,1,0.9035,1,False
+Karnataka to extend subsidised blood supply to APL patients in government hospitals,2026-08-01 00:00:00,Bengaluru,dengue,gdelt,1,0.964,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-08-10 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-08-18 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-08-19 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-08-21 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-08-23 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-08-23 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-08-29 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Health officials in Bengaluru confirm rise in fever cases,2026-08-31 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False

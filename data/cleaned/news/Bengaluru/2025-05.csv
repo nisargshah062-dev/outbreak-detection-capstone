@@ -1,0 +1,69 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-01,Bengaluru,fever,news_api,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-08,Bengaluru,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-11,Bengaluru,fever,news_api,0,0.0094,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-19,Bengaluru,headache,gdelt,0,0.0098,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-20,Bengaluru,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-23,Bengaluru,fever,gdelt,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-23,Bengaluru,headache,gdelt,0,0.0098,0,False
+Local health department monitoring cluster of loss of appetite in Bengaluru,2025-05-27,Bengaluru,loss of appetite,news_api,1,0.9897,1,False
+Health officials in Bengaluru confirm rise in headache cases,2025-05-28,Bengaluru,headache,gdelt,1,0.9879,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2025-05-29,Bengaluru,fatigue,gdelt,1,0.991,1,False
+Schools in Bengaluru report increased absences linked to rash,2025-05-31,Bengaluru,rash,gdelt,1,0.9916,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-01 00:00:00,Bengaluru,fever,news_api,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-08 00:00:00,Bengaluru,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-11 00:00:00,Bengaluru,fever,news_api,0,0.0094,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-19 00:00:00,Bengaluru,headache,gdelt,0,0.0098,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-20 00:00:00,Bengaluru,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-23 00:00:00,Bengaluru,fever,gdelt,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-23 00:00:00,Bengaluru,headache,gdelt,0,0.0098,0,False
+Local health department monitoring cluster of loss of appetite in Bengaluru,2025-05-27 00:00:00,Bengaluru,loss of appetite,news_api,1,0.9897,1,False
+Health officials in Bengaluru confirm rise in headache cases,2025-05-28 00:00:00,Bengaluru,headache,gdelt,1,0.9879,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2025-05-29 00:00:00,Bengaluru,fatigue,gdelt,1,0.991,1,False
+Schools in Bengaluru report increased absences linked to rash,2025-05-31 00:00:00,Bengaluru,rash,gdelt,1,0.9916,1,False
+Local health department monitoring cluster of rash in Bengaluru,2025-05-01 00:00:00,Bengaluru,rash,news_api,1,0.9898,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-02 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-03 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Schools in Bengaluru report increased absences linked to body ache,2025-05-06 00:00:00,Bengaluru,body ache,gdelt,1,0.9902,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-11 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-14 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-14 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-16 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-19 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-22 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-27 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local health department monitoring cluster of fatigue in Bengaluru,2025-05-29 00:00:00,Bengaluru,fatigue,gdelt,1,0.9885,1,False
+Local health department monitoring cluster of rash in Bengaluru,2025-05-02 00:00:00,Bengaluru,rash,news_api,1,0.9898,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-03 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-04 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Schools in Bengaluru report increased absences linked to body ache,2025-05-07 00:00:00,Bengaluru,body ache,gdelt,1,0.9902,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-12 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-15 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-15 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-17 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-20 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-23 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-28 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local health department monitoring cluster of fatigue in Bengaluru,2025-05-30 00:00:00,Bengaluru,fatigue,gdelt,1,0.9885,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-01 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-01 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-04 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-08 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-22 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-05 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-06 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-10 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-10 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-13 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-17 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-20 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-31 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-05 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-06 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-10 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-10 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-13 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-05-17 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-20 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-05-23 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-05-31 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True

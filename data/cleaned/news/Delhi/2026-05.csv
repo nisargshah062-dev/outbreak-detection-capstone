@@ -1,0 +1,426 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-05-03,Delhi,loss of appetite,news_api,1,0.9321,1,False
+Delhi hospital sees uptick in emergency visits for muscle pain,2026-05-04 00:00:00,Delhi,muscle pain,news_api,1,0.935,1,False
+Health officials in Delhi confirm rise in loss of appetite cases,2026-05-05 00:00:00,Delhi,loss of appetite,gdelt,1,0.9204,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-05-17 00:00:00,Delhi,fatigue,gdelt,1,0.9346,1,False
+Local health department monitoring cluster of loss of appetite in Delhi,2026-05-01 00:00:00,Delhi,loss of appetite,gdelt,1,0.9337,1,False
+Delhi hospital sees uptick in emergency visits for muscle pain,2026-05-02 00:00:00,Delhi,muscle pain,news_api,1,0.9459,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-05-21 00:00:00,Delhi,fatigue,gdelt,1,0.9346,1,False
+Schools in Delhi report increased absences linked to vomiting,2026-05-04 00:00:00,Delhi,vomiting,news_api,1,0.9286,1,False
+Local health department monitoring cluster of vomiting in Delhi,2026-05-01 00:00:00,Delhi,vomiting,news_api,1,0.9381,1,False
+Delhi hospital sees uptick in emergency visits for fever,2026-05-05 00:00:00,Delhi,fever,news_api,1,0.9181,1,False
+Delhi hospital sees uptick in emergency visits for rash,2026-05-07 00:00:00,Delhi,rash,gdelt,1,0.9351,1,False
+Delhi clinics report surge in patients with muscle pain,2026-05-09 00:00:00,Delhi,muscle pain,gdelt,1,0.9285,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-05-07 00:00:00,Delhi,loss of appetite,news_api,1,0.9321,1,False
+Climate Crisis and the Urban Middle Class Illusion in India,2026-05-30 00:00:00,Delhi,chikungunya,gdelt,1,0.8172,1,False
+MCD ramps up anti - mosquito drive after unusually high April rainfall in Delhi,2026-05-08 00:00:00,Delhi,chikungunya,gdelt,1,0.8307,1,False
+"MCD intensifies anti - mosquito drive , conducts 121 . 5 lakh household visits across Delhi in April campaign",2026-05-07 00:00:00,Delhi,chikungunya,gdelt,1,0.8663,1,False
+Envu India Supports National Conclave Uniting India Public Health Leadership to Advance Urban Vector - Borne Disease Control,2026-05-01 00:00:00,Delhi,chikungunya,gdelt,1,0.9016,1,False
+Delhi clinics report surge in patients with vomiting,2026-05-01 00:00:00,Delhi,vomiting,gdelt,1,0.9317,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-05-11 00:00:00,Delhi,loss of appetite,news_api,1,0.9321,1,False
+Climate Crisis and the Urban Middle Class Illusion in India,2026-05-30 00:00:00,Delhi,chikungunya,gdelt,1,0.7999,1,False
+MCD ramps up anti - mosquito drive after unusually high April rainfall in Delhi,2026-05-08 00:00:00,Delhi,chikungunya,gdelt,1,0.7569,1,False
+"MCD intensifies anti - mosquito drive , conducts 121 . 5 lakh household visits across Delhi in April campaign",2026-05-07 00:00:00,Delhi,chikungunya,gdelt,1,0.8068,1,False
+"IPL 2026 : दुखापतींचा ससेमिरा , १२ शस्त्रक्रिया तरीही हरला नाही , निवृत्तीनंतर आशिष नेहराने कसं उभारलं ७१ कोटींचं साम्राज्य - Marathi News | How A Broken Fast Bowler From Sadar Bazaar Now Gujarat Titans Coach Ashish Nehra Built A 71 Crore Empire With...",2026-05-05 00:00:00,Delhi,chikungunya,gdelt,1,0.7999,1,False
+Delhi clinics report surge in patients with vomiting,2026-05-01 00:00:00,Delhi,vomiting,gdelt,1,0.9137,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-05-11 00:00:00,Delhi,loss of appetite,news_api,1,0.9141,1,False
+Climate Crisis and the Urban Middle Class Illusion in India,2026-05-30 00:00:00,Delhi,chikungunya,gdelt,1,0.8584,1,False
+MCD ramps up anti - mosquito drive after unusually high April rainfall in Delhi,2026-05-08 00:00:00,Delhi,chikungunya,gdelt,1,0.8364,1,False
+"MCD intensifies anti - mosquito drive , conducts 121 . 5 lakh household visits across Delhi in April campaign",2026-05-07 00:00:00,Delhi,chikungunya,gdelt,1,0.9045,1,False
+"IPL 2026 : दुखापतींचा ससेमिरा , १२ शस्त्रक्रिया तरीही हरला नाही , निवृत्तीनंतर आशिष नेहराने कसं उभारलं ७१ कोटींचं साम्राज्य - Marathi News | How A Broken Fast Bowler From Sadar Bazaar Now Gujarat Titans Coach Ashish Nehra Built A 71 Crore Empire With...",2026-05-05 00:00:00,Delhi,chikungunya,gdelt,1,0.8584,1,False
+Delhi clinics report surge in patients with vomiting,2026-05-01 00:00:00,Delhi,vomiting,gdelt,1,0.9773,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-01 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Local health department monitoring cluster of vomiting in Delhi,2026-05-01 00:00:00,Delhi,vomiting,gdelt,1,0.9786,1,False
+Delhi hospital sees uptick in emergency visits for vomiting,2026-05-02 00:00:00,Delhi,vomiting,gdelt,1,0.9785,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-02 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-03 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Health officials in Delhi confirm rise in muscle pain cases,2026-05-03 00:00:00,Delhi,muscle pain,news_api,1,0.9678,1,False
+Delhi hospital sees uptick in emergency visits for body ache,2026-05-03 00:00:00,Delhi,body ache,gdelt,1,0.9779,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-04 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Delhi hospital sees uptick in emergency visits for headache,2026-05-04 00:00:00,Delhi,headache,news_api,1,0.9785,1,False
+Local health department monitoring cluster of vomiting in Delhi,2026-05-04 00:00:00,Delhi,vomiting,news_api,1,0.9786,1,False
+Schools in Delhi report increased absences linked to body ache,2026-05-05 00:00:00,Delhi,body ache,gdelt,1,0.9801,1,False
+Delhi hospital sees uptick in emergency visits for rash,2026-05-05 00:00:00,Delhi,rash,news_api,1,0.9791,1,False
+Local health department monitoring cluster of body ache in Delhi,2026-05-05 00:00:00,Delhi,body ache,news_api,1,0.9783,1,False
+Schools in Delhi report increased absences linked to muscle pain,2026-05-06 00:00:00,Delhi,muscle pain,gdelt,1,0.979,1,False
+Delhi clinics report surge in patients with loss of appetite,2026-05-06 00:00:00,Delhi,loss of appetite,gdelt,1,0.9761,1,False
+Health officials in Delhi confirm rise in muscle pain cases,2026-05-06 00:00:00,Delhi,muscle pain,gdelt,1,0.9678,1,False
+Delhi clinics report surge in patients with muscle pain,2026-05-06 00:00:00,Delhi,muscle pain,news_api,1,0.9779,1,False
+Delhi clinics report surge in patients with muscle pain,2026-05-07 00:00:00,Delhi,muscle pain,news_api,1,0.9779,1,False
+Health officials in Delhi confirm rise in fever cases,2026-05-07 00:00:00,Delhi,fever,news_api,1,0.9653,1,False
+Delhi clinics report surge in patients with headache,2026-05-07 00:00:00,Delhi,headache,news_api,1,0.9773,1,False
+Schools in Delhi report increased absences linked to muscle pain,2026-05-07 00:00:00,Delhi,muscle pain,news_api,1,0.979,1,False
+Schools in Delhi report increased absences linked to fever,2026-05-08 00:00:00,Delhi,fever,news_api,1,0.976,1,False
+Health officials in Delhi confirm rise in fever cases,2026-05-08 00:00:00,Delhi,fever,news_api,1,0.9653,1,False
+Delhi hospital sees uptick in emergency visits for body ache,2026-05-08 00:00:00,Delhi,body ache,gdelt,1,0.9779,1,False
+Health officials in Delhi confirm rise in muscle pain cases,2026-05-08 00:00:00,Delhi,muscle pain,news_api,1,0.9678,1,False
+Schools in Delhi report increased absences linked to vomiting,2026-05-09 00:00:00,Delhi,vomiting,gdelt,1,0.9806,1,False
+Delhi hospital sees uptick in emergency visits for vomiting,2026-05-09 00:00:00,Delhi,vomiting,news_api,1,0.9785,1,False
+Local health department monitoring cluster of rash in Delhi,2026-05-09 00:00:00,Delhi,rash,gdelt,1,0.9765,1,False
+Health officials in Delhi confirm rise in loss of appetite cases,2026-05-09 00:00:00,Delhi,loss of appetite,news_api,1,0.9678,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-09 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Local health department monitoring cluster of body ache in Delhi,2026-05-10 00:00:00,Delhi,body ache,news_api,1,0.9783,1,False
+Delhi hospital sees uptick in emergency visits for body ache,2026-05-10 00:00:00,Delhi,body ache,gdelt,1,0.9779,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-10 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Delhi hospital sees uptick in emergency visits for headache,2026-05-10 00:00:00,Delhi,headache,news_api,1,0.9785,1,False
+Delhi hospital sees uptick in emergency visits for body ache,2026-05-11 00:00:00,Delhi,body ache,news_api,1,0.9779,1,False
+Local health department monitoring cluster of loss of appetite in Delhi,2026-05-11 00:00:00,Delhi,loss of appetite,gdelt,1,0.9751,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-05-11 00:00:00,Delhi,loss of appetite,news_api,1,0.9764,1,False
+Schools in Delhi report increased absences linked to nausea,2026-05-12 00:00:00,Delhi,nausea,news_api,1,0.9807,1,False
+Delhi hospital sees uptick in emergency visits for rash,2026-05-12 00:00:00,Delhi,rash,gdelt,1,0.9791,1,False
+Delhi clinics report surge in patients with vomiting,2026-05-12 00:00:00,Delhi,vomiting,gdelt,1,0.9773,1,False
+Health officials in Delhi confirm rise in muscle pain cases,2026-05-12 00:00:00,Delhi,muscle pain,news_api,1,0.9678,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-12 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Schools in Delhi report increased absences linked to body ache,2026-05-13 00:00:00,Delhi,body ache,gdelt,1,0.9801,1,False
+Schools in Delhi report increased absences linked to fever,2026-05-13 00:00:00,Delhi,fever,news_api,1,0.976,1,False
+Delhi hospital sees uptick in emergency visits for muscle pain,2026-05-13 00:00:00,Delhi,muscle pain,gdelt,1,0.9776,1,False
+Local health department monitoring cluster of vomiting in Delhi,2026-05-13 00:00:00,Delhi,vomiting,gdelt,1,0.9786,1,False
+Health officials in Delhi confirm rise in headache cases,2026-05-13 00:00:00,Delhi,headache,news_api,1,0.9693,1,False
+Health officials in Delhi confirm rise in nausea cases,2026-05-13 00:00:00,Delhi,nausea,news_api,1,0.9667,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-14 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Local health department monitoring cluster of rash in Delhi,2026-05-14 00:00:00,Delhi,rash,news_api,1,0.9765,1,False
+Delhi clinics report surge in patients with fever,2026-05-14 00:00:00,Delhi,fever,news_api,1,0.9751,1,False
+Local health department monitoring cluster of loss of appetite in Delhi,2026-05-14 00:00:00,Delhi,loss of appetite,news_api,1,0.9751,1,False
+Health officials in Delhi confirm rise in headache cases,2026-05-15 00:00:00,Delhi,headache,gdelt,1,0.9693,1,False
+Local health department monitoring cluster of muscle pain in Delhi,2026-05-15 00:00:00,Delhi,muscle pain,gdelt,1,0.981,1,False
+Delhi hospital sees uptick in emergency visits for rash,2026-05-15 00:00:00,Delhi,rash,news_api,1,0.9791,1,False
+Local health department monitoring cluster of body ache in Delhi,2026-05-15 00:00:00,Delhi,body ache,gdelt,1,0.9783,1,False
+Delhi clinics report surge in patients with headache,2026-05-16 00:00:00,Delhi,headache,news_api,1,0.9773,1,False
+Schools in Delhi report increased absences linked to loss of appetite,2026-05-16 00:00:00,Delhi,loss of appetite,gdelt,1,0.9775,1,False
+Health officials in Delhi confirm rise in headache cases,2026-05-16 00:00:00,Delhi,headache,news_api,1,0.9693,1,False
+Health officials in Delhi confirm rise in body ache cases,2026-05-16 00:00:00,Delhi,body ache,news_api,1,0.9711,1,False
+Delhi clinics report surge in patients with loss of appetite,2026-05-17 00:00:00,Delhi,loss of appetite,news_api,1,0.9761,1,False
+Schools in Delhi report increased absences linked to muscle pain,2026-05-17 00:00:00,Delhi,muscle pain,news_api,1,0.979,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-17 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Schools in Delhi report increased absences linked to nausea,2026-05-18 00:00:00,Delhi,nausea,gdelt,1,0.9807,1,False
+Delhi clinics report surge in patients with body ache,2026-05-18 00:00:00,Delhi,body ache,gdelt,1,0.9781,1,False
+Local health department monitoring cluster of body ache in Delhi,2026-05-18 00:00:00,Delhi,body ache,gdelt,1,0.9783,1,False
+Health officials in Delhi confirm rise in rash cases,2026-05-18 00:00:00,Delhi,rash,news_api,1,0.9692,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-19 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-19 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-19 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-20 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-20 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-21 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-21 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-22 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-22 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-23 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-23 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-24 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-24 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-24 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-25 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-25 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-25 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-26 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-26 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-26 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-27 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-30 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-30 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+வர்த்தக வாகனங்களில் ஜி . பி . எஸ் . கருவி பொருத்த 15 நாள் அவகாசம் - மத்திய அரசு,2026-05-30 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+विमर्श : संतराम बी . ए . हिंदू संगठनकर्ता नहीं थे,2026-05-28 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+Why Did Giorgia Meloni Break Up with Andrea Giambruno ? ,2026-05-24 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+  Indian American Cancer Scientists Honored With Prestigious SAASCR Awards For Pioneering Breakthroughs  » IndiaPost NewsPaper,2026-05-14 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+Hantavirus outbreak : Is there a cause for alarm ? ,2026-05-12 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+India steps up Hantavirus surveillance after cruise ship outbreak,2026-05-11 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+Hantavirus explained : How deadly is it ? How contagious is it ? Should you be worried ? ,2026-05-11 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+手食いや不浄の左手の実際は ？ ムンバイ在住インフルエンサーまよさんに聞いたインド食のマナー｜日刊ゲンダイDIGITAL,2026-05-10 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+Hantavirus requires prolonged close contact for transmission unlike Covid : Soumya Swaminathan,2026-05-09 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"हंता वायरस को लेकर भारत भी हुआ अलर्ट , जान लीजिए लक्षण ; शिप पर सवार दो भारतीयों की क्या हालत | india - alert - on - hantavirus - symptoms - explained - union - health - ministry - activats - precautionary - surveillance",2026-05-09 00:00:00,Delhi,influenza,gdelt,1,0.9615,1,False
+Hantavirus Outbreak : Hantavirus scare on cruise ship : ICMR says no immediate threat to India | India News,2026-05-08 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"हंटावायरस वाले जहाज पर दो भारतीय भी थे सवार , अबतक तीन लोगों की मौत ; WHO का अलर्ट - hantavirus outbreak on luxury cruise three dead two indian crew on ship",2026-05-08 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"Multidisciplinary teams monitoring H5N1 avain flu scare , no need to panic : DG ICMR",2026-05-07 00:00:00,Delhi,influenza,gdelt,1,0.9373,1,False
+"NCDC and ICMR monitoring Maharashtra bird flu spread , ",2026-05-07 00:00:00,Delhi,influenza,gdelt,1,0.9373,1,False
+"H5N1 Bird Flu : ICMR Monitors Outbreak , No Human Cases",2026-05-07 00:00:00,Delhi,influenza,gdelt,1,0.938,1,False
+Health officials in Delhi confirm rise in nausea cases,2026-05-01 00:00:00,Delhi,nausea,news_api,1,0.9667,1,False
+Delhi clinics report surge in patients with vomiting,2026-05-02 00:00:00,Delhi,vomiting,gdelt,1,0.9773,1,False
+Local health department monitoring cluster of vomiting in Delhi,2026-05-02 00:00:00,Delhi,vomiting,gdelt,1,0.9786,1,False
+Delhi hospital sees uptick in emergency visits for vomiting,2026-05-03 00:00:00,Delhi,vomiting,gdelt,1,0.9785,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-03 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Health officials in Delhi confirm rise in muscle pain cases,2026-05-04 00:00:00,Delhi,muscle pain,news_api,1,0.9678,1,False
+Delhi hospital sees uptick in emergency visits for body ache,2026-05-04 00:00:00,Delhi,body ache,gdelt,1,0.9779,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-05 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Delhi hospital sees uptick in emergency visits for headache,2026-05-05 00:00:00,Delhi,headache,news_api,1,0.9785,1,False
+Local health department monitoring cluster of vomiting in Delhi,2026-05-05 00:00:00,Delhi,vomiting,news_api,1,0.9786,1,False
+Schools in Delhi report increased absences linked to body ache,2026-05-06 00:00:00,Delhi,body ache,gdelt,1,0.9801,1,False
+Delhi hospital sees uptick in emergency visits for rash,2026-05-06 00:00:00,Delhi,rash,news_api,1,0.9791,1,False
+Local health department monitoring cluster of body ache in Delhi,2026-05-06 00:00:00,Delhi,body ache,news_api,1,0.9783,1,False
+Schools in Delhi report increased absences linked to muscle pain,2026-05-07 00:00:00,Delhi,muscle pain,gdelt,1,0.979,1,False
+Delhi clinics report surge in patients with loss of appetite,2026-05-07 00:00:00,Delhi,loss of appetite,gdelt,1,0.9761,1,False
+Health officials in Delhi confirm rise in muscle pain cases,2026-05-07 00:00:00,Delhi,muscle pain,gdelt,1,0.9678,1,False
+Delhi clinics report surge in patients with muscle pain,2026-05-08 00:00:00,Delhi,muscle pain,news_api,1,0.9779,1,False
+Delhi clinics report surge in patients with headache,2026-05-08 00:00:00,Delhi,headache,news_api,1,0.9773,1,False
+Schools in Delhi report increased absences linked to muscle pain,2026-05-08 00:00:00,Delhi,muscle pain,news_api,1,0.979,1,False
+Schools in Delhi report increased absences linked to fever,2026-05-09 00:00:00,Delhi,fever,news_api,1,0.976,1,False
+Health officials in Delhi confirm rise in fever cases,2026-05-09 00:00:00,Delhi,fever,news_api,1,0.9653,1,False
+Delhi hospital sees uptick in emergency visits for body ache,2026-05-09 00:00:00,Delhi,body ache,gdelt,1,0.9779,1,False
+Health officials in Delhi confirm rise in muscle pain cases,2026-05-09 00:00:00,Delhi,muscle pain,news_api,1,0.9678,1,False
+Schools in Delhi report increased absences linked to vomiting,2026-05-10 00:00:00,Delhi,vomiting,gdelt,1,0.9806,1,False
+Delhi hospital sees uptick in emergency visits for vomiting,2026-05-10 00:00:00,Delhi,vomiting,news_api,1,0.9785,1,False
+Local health department monitoring cluster of rash in Delhi,2026-05-10 00:00:00,Delhi,rash,gdelt,1,0.9765,1,False
+Health officials in Delhi confirm rise in loss of appetite cases,2026-05-10 00:00:00,Delhi,loss of appetite,news_api,1,0.9678,1,False
+Local health department monitoring cluster of body ache in Delhi,2026-05-11 00:00:00,Delhi,body ache,news_api,1,0.9783,1,False
+Delhi hospital sees uptick in emergency visits for body ache,2026-05-11 00:00:00,Delhi,body ache,gdelt,1,0.9779,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-11 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Delhi hospital sees uptick in emergency visits for headache,2026-05-11 00:00:00,Delhi,headache,news_api,1,0.9785,1,False
+Delhi hospital sees uptick in emergency visits for body ache,2026-05-12 00:00:00,Delhi,body ache,news_api,1,0.9779,1,False
+Local health department monitoring cluster of loss of appetite in Delhi,2026-05-12 00:00:00,Delhi,loss of appetite,gdelt,1,0.9751,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-05-12 00:00:00,Delhi,loss of appetite,news_api,1,0.9764,1,False
+Schools in Delhi report increased absences linked to nausea,2026-05-13 00:00:00,Delhi,nausea,news_api,1,0.9807,1,False
+Delhi hospital sees uptick in emergency visits for rash,2026-05-13 00:00:00,Delhi,rash,gdelt,1,0.9791,1,False
+Delhi clinics report surge in patients with vomiting,2026-05-13 00:00:00,Delhi,vomiting,gdelt,1,0.9773,1,False
+Health officials in Delhi confirm rise in muscle pain cases,2026-05-13 00:00:00,Delhi,muscle pain,news_api,1,0.9678,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-13 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Schools in Delhi report increased absences linked to body ache,2026-05-14 00:00:00,Delhi,body ache,gdelt,1,0.9801,1,False
+Schools in Delhi report increased absences linked to fever,2026-05-14 00:00:00,Delhi,fever,news_api,1,0.976,1,False
+Delhi hospital sees uptick in emergency visits for muscle pain,2026-05-14 00:00:00,Delhi,muscle pain,gdelt,1,0.9776,1,False
+Local health department monitoring cluster of vomiting in Delhi,2026-05-14 00:00:00,Delhi,vomiting,gdelt,1,0.9786,1,False
+Health officials in Delhi confirm rise in headache cases,2026-05-14 00:00:00,Delhi,headache,news_api,1,0.9693,1,False
+Health officials in Delhi confirm rise in nausea cases,2026-05-14 00:00:00,Delhi,nausea,news_api,1,0.9667,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-15 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Local health department monitoring cluster of rash in Delhi,2026-05-15 00:00:00,Delhi,rash,news_api,1,0.9765,1,False
+Delhi clinics report surge in patients with fever,2026-05-15 00:00:00,Delhi,fever,news_api,1,0.9751,1,False
+Local health department monitoring cluster of loss of appetite in Delhi,2026-05-15 00:00:00,Delhi,loss of appetite,news_api,1,0.9751,1,False
+Health officials in Delhi confirm rise in headache cases,2026-05-16 00:00:00,Delhi,headache,gdelt,1,0.9693,1,False
+Local health department monitoring cluster of muscle pain in Delhi,2026-05-16 00:00:00,Delhi,muscle pain,gdelt,1,0.981,1,False
+Delhi hospital sees uptick in emergency visits for rash,2026-05-16 00:00:00,Delhi,rash,news_api,1,0.9791,1,False
+Local health department monitoring cluster of body ache in Delhi,2026-05-16 00:00:00,Delhi,body ache,gdelt,1,0.9783,1,False
+Delhi clinics report surge in patients with headache,2026-05-17 00:00:00,Delhi,headache,news_api,1,0.9773,1,False
+Schools in Delhi report increased absences linked to loss of appetite,2026-05-17 00:00:00,Delhi,loss of appetite,gdelt,1,0.9775,1,False
+Health officials in Delhi confirm rise in headache cases,2026-05-17 00:00:00,Delhi,headache,news_api,1,0.9693,1,False
+Health officials in Delhi confirm rise in body ache cases,2026-05-17 00:00:00,Delhi,body ache,news_api,1,0.9711,1,False
+Delhi clinics report surge in patients with loss of appetite,2026-05-18 00:00:00,Delhi,loss of appetite,news_api,1,0.9761,1,False
+Schools in Delhi report increased absences linked to muscle pain,2026-05-18 00:00:00,Delhi,muscle pain,news_api,1,0.979,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-18 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Schools in Delhi report increased absences linked to nausea,2026-05-19 00:00:00,Delhi,nausea,gdelt,1,0.9807,1,False
+Delhi clinics report surge in patients with body ache,2026-05-19 00:00:00,Delhi,body ache,gdelt,1,0.9781,1,False
+Local health department monitoring cluster of body ache in Delhi,2026-05-19 00:00:00,Delhi,body ache,gdelt,1,0.9783,1,False
+Health officials in Delhi confirm rise in rash cases,2026-05-19 00:00:00,Delhi,rash,news_api,1,0.9692,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-20 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-20 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-20 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-21 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-22 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-23 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-23 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-24 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-24 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-25 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-26 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-26 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-27 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-27 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-27 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-28 00:00:00,Delhi,fever,gdelt,0,0.0223,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-31 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-31 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+"एम्स का अहम सर्वे : दिल के रोगों का  साइलेंट किलर  बना उच्च रक्तचाप , शहर ही नहीं गांवों में भी बढ़े मरीज",2026-05-30 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Climate Crisis and the Urban Middle Class Illusion in India,2026-05-30 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Adverse weather adds to informal worker stress in Kathmandu – Asia News Network,2026-05-29 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Centre Urges West Bengal to Accelerate Healthcare Initiatives : PM - JAY and HPV Vaccination | India News,2026-05-24 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+JP Nadda reviews healthcare systems in WB with CM Suvendu Adhikari,2026-05-23 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+AIIMS Bhubaneswar Organises National CME on Dengue Update 2026,2026-05-18 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Thalapathy Vijay अब क्या करेंगे , सुप्रीम कोर्ट में सनातन वाला केस , CM के सामने उदयनिधि स्टालिन ने की थी टिप्पणी",2026-05-18 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"DRDO flags rising global CBRN risks , warns of unstable geopolitical order",2026-05-18 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"गर्मी के मौसम में घर को नेचुरली कूल रखते हैं ये 5 प्लांट्स , आज ही दें अपने बेडरूम और बालकनी में जगह - 5 plants which keep home cool in summers",2026-05-17 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+আমরা কেন হাম মোকাবেলায় ব‍্যর্থ হলাম ? ,2026-05-16 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"सनातन विवाद : उदयनिधि स्टालिन जानबूझकर विधानसभा में बोल रहे हैं , ताकि किसी भी कानूनी कार्रवाई से बच सकें ; बीजेपी नेता का बड़ा बयान",2026-05-13 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Tech & Sustainability to Shape Urban Future : Delhi LG,2026-05-11 00:00:00,Delhi,dengue,gdelt,1,0.8852,1,False
+ചൂടിനെ നേരിടാം കരുതലോടെ - Keraleeyam Web Magazine,2026-05-10 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Two Indians in crew of hantavirus - hit ship | India News,2026-05-09 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Hantavirus Outbreak : Hantavirus scare on cruise ship : ICMR says no immediate threat to India | India News,2026-05-08 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+MCD ramps up anti - mosquito drive after unusually high April rainfall in Delhi,2026-05-08 00:00:00,Delhi,dengue,gdelt,1,0.8852,1,False
+"MCD intensifies anti - mosquito drive , conducts 121 . 5 lakh household visits across Delhi in April campaign",2026-05-07 00:00:00,Delhi,dengue,gdelt,1,0.943,1,False
+Balancing Ties with India and Pakistan : A Strategy for Bangladesh,2026-05-06 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Over 500 flight delays in Delhi after rain , hailstorm , some diverted nearby",2026-05-06 00:00:00,Delhi,dengue,gdelt,1,0.8852,1,False
+"बदलते मौसम में सेहत का रखें खास ख्याल , भूलकर भी न करें ये गलतियां",2026-05-05 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+வர்த்தக வாகனங்களில் ஜி . பி . எஸ் . கருவி பொருத்த 15 நாள் அவகாசம் - மத்திய அரசு,2026-05-30 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+विमर्श : संतराम बी . ए . हिंदू संगठनकर्ता नहीं थे,2026-05-28 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+Why Did Giorgia Meloni Break Up with Andrea Giambruno ? ,2026-05-24 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+  Indian American Cancer Scientists Honored With Prestigious SAASCR Awards For Pioneering Breakthroughs  » IndiaPost NewsPaper,2026-05-14 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+Hantavirus outbreak : Is there a cause for alarm ? ,2026-05-12 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+India steps up Hantavirus surveillance after cruise ship outbreak,2026-05-11 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+Hantavirus explained : How deadly is it ? How contagious is it ? Should you be worried ? ,2026-05-11 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+手食いや不浄の左手の実際は ？ ムンバイ在住インフルエンサーまよさんに聞いたインド食のマナー｜日刊ゲンダイDIGITAL,2026-05-10 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+Hantavirus requires prolonged close contact for transmission unlike Covid : Soumya Swaminathan,2026-05-09 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+"हंता वायरस को लेकर भारत भी हुआ अलर्ट , जान लीजिए लक्षण ; शिप पर सवार दो भारतीयों की क्या हालत | india - alert - on - hantavirus - symptoms - explained - union - health - ministry - activats - precautionary - surveillance",2026-05-09 00:00:00,Delhi,influenza,gdelt,1,0.9811,1,False
+"हंटावायरस वाले जहाज पर दो भारतीय भी थे सवार , अबतक तीन लोगों की मौत ; WHO का अलर्ट - hantavirus outbreak on luxury cruise three dead two indian crew on ship",2026-05-08 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+"Multidisciplinary teams monitoring H5N1 avain flu scare , no need to panic : DG ICMR",2026-05-07 00:00:00,Delhi,influenza,gdelt,1,0.9632,1,False
+"NCDC and ICMR monitoring Maharashtra bird flu spread , ",2026-05-07 00:00:00,Delhi,influenza,gdelt,1,0.9632,1,False
+"H5N1 Bird Flu : ICMR Monitors Outbreak , No Human Cases",2026-05-07 00:00:00,Delhi,influenza,gdelt,1,0.9662,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-02 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-02 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-04 00:00:00,Delhi,headache,gdelt,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-04 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-06 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-07 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-08 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-08 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-17 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-17 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-18 00:00:00,Delhi,headache,gdelt,0,0.0108,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-19 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-21 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-22 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-23 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Schools in Delhi report increased absences linked to headache,2026-05-24 00:00:00,Delhi,headache,news_api,1,0.99,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-25 00:00:00,Delhi,headache,gdelt,0,0.0108,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-26 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-26 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-27 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-29 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-30 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-31 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+"एम्स का अहम सर्वे : दिल के रोगों का  साइलेंट किलर  बना उच्च रक्तचाप , शहर ही नहीं गांवों में भी बढ़े मरीज",2026-05-30 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Climate Crisis and the Urban Middle Class Illusion in India,2026-05-30 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Adverse weather adds to informal worker stress in Kathmandu – Asia News Network,2026-05-29 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Centre Urges West Bengal to Accelerate Healthcare Initiatives : PM - JAY and HPV Vaccination | India News,2026-05-24 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+JP Nadda reviews healthcare systems in WB with CM Suvendu Adhikari,2026-05-23 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+AIIMS Bhubaneswar Organises National CME on Dengue Update 2026,2026-05-18 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Thalapathy Vijay अब क्या करेंगे , सुप्रीम कोर्ट में सनातन वाला केस , CM के सामने उदयनिधि स्टालिन ने की थी टिप्पणी",2026-05-18 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"DRDO flags rising global CBRN risks , warns of unstable geopolitical order",2026-05-18 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"गर्मी के मौसम में घर को नेचुरली कूल रखते हैं ये 5 प्लांट्स , आज ही दें अपने बेडरूम और बालकनी में जगह - 5 plants which keep home cool in summers",2026-05-17 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+আমরা কেন হাম মোকাবেলায় ব‍্যর্থ হলাম ? ,2026-05-16 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"सनातन विवाद : उदयनिधि स्टालिन जानबूझकर विधानसभा में बोल रहे हैं , ताकि किसी भी कानूनी कार्रवाई से बच सकें ; बीजेपी नेता का बड़ा बयान",2026-05-13 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Tech & Sustainability to Shape Urban Future : Delhi LG,2026-05-11 00:00:00,Delhi,dengue,gdelt,1,0.8845,1,False
+ചൂടിനെ നേരിടാം കരുതലോടെ - Keraleeyam Web Magazine,2026-05-10 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Two Indians in crew of hantavirus - hit ship | India News,2026-05-09 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Hantavirus Outbreak : Hantavirus scare on cruise ship : ICMR says no immediate threat to India | India News,2026-05-08 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+MCD ramps up anti - mosquito drive after unusually high April rainfall in Delhi,2026-05-08 00:00:00,Delhi,dengue,gdelt,1,0.8845,1,False
+"MCD intensifies anti - mosquito drive , conducts 121 . 5 lakh household visits across Delhi in April campaign",2026-05-07 00:00:00,Delhi,dengue,gdelt,1,0.9443,1,False
+Balancing Ties with India and Pakistan : A Strategy for Bangladesh,2026-05-06 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Over 500 flight delays in Delhi after rain , hailstorm , some diverted nearby",2026-05-06 00:00:00,Delhi,dengue,gdelt,1,0.8845,1,False
+"बदलते मौसम में सेहत का रखें खास ख्याल , भूलकर भी न करें ये गलतियां",2026-05-05 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+வர்த்தக வாகனங்களில் ஜி . பி . எஸ் . கருவி பொருத்த 15 நாள் அவகாசம் - மத்திய அரசு,2026-05-30 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+विमर्श : संतराम बी . ए . हिंदू संगठनकर्ता नहीं थे,2026-05-28 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+Why Did Giorgia Meloni Break Up with Andrea Giambruno ? ,2026-05-24 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+  Indian American Cancer Scientists Honored With Prestigious SAASCR Awards For Pioneering Breakthroughs  » IndiaPost NewsPaper,2026-05-14 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+Hantavirus outbreak : Is there a cause for alarm ? ,2026-05-12 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+India steps up Hantavirus surveillance after cruise ship outbreak,2026-05-11 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+Hantavirus explained : How deadly is it ? How contagious is it ? Should you be worried ? ,2026-05-11 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+手食いや不浄の左手の実際は ？ ムンバイ在住インフルエンサーまよさんに聞いたインド食のマナー｜日刊ゲンダイDIGITAL,2026-05-10 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+Hantavirus requires prolonged close contact for transmission unlike Covid : Soumya Swaminathan,2026-05-09 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+"हंता वायरस को लेकर भारत भी हुआ अलर्ट , जान लीजिए लक्षण ; शिप पर सवार दो भारतीयों की क्या हालत | india - alert - on - hantavirus - symptoms - explained - union - health - ministry - activats - precautionary - surveillance",2026-05-09 00:00:00,Delhi,influenza,gdelt,1,0.9822,1,False
+"हंटावायरस वाले जहाज पर दो भारतीय भी थे सवार , अबतक तीन लोगों की मौत ; WHO का अलर्ट - hantavirus outbreak on luxury cruise three dead two indian crew on ship",2026-05-08 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+"Multidisciplinary teams monitoring H5N1 avain flu scare , no need to panic : DG ICMR",2026-05-07 00:00:00,Delhi,influenza,gdelt,1,0.9645,1,False
+"NCDC and ICMR monitoring Maharashtra bird flu spread , ",2026-05-07 00:00:00,Delhi,influenza,gdelt,1,0.9645,1,False
+"H5N1 Bird Flu : ICMR Monitors Outbreak , No Human Cases",2026-05-07 00:00:00,Delhi,influenza,gdelt,1,0.9687,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-01 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-05 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Health officials in Delhi confirm rise in fever cases,2026-05-10 00:00:00,Delhi,fever,news_api,1,0.9872,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-14 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi hospital sees uptick in emergency visits for fever,2026-05-14 00:00:00,Delhi,fever,news_api,1,0.9903,1,False
+Delhi clinics report surge in patients with nausea,2026-05-15 00:00:00,Delhi,nausea,news_api,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-05-15 00:00:00,Delhi,loss of appetite,news_api,1,0.9912,1,False
+Delhi clinics report surge in patients with headache,2026-05-18 00:00:00,Delhi,headache,news_api,1,0.9901,1,False
+Health officials in Delhi confirm rise in chills cases,2026-05-21 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-21 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi clinics report surge in patients with shortness of breath,2026-05-22 00:00:00,Delhi,shortness of breath,gdelt,1,0.99,1,False
+Local health department monitoring cluster of chills in Delhi,2026-05-23 00:00:00,Delhi,chills,gdelt,1,0.9892,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-05-23 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Delhi clinics report surge in patients with fever,2026-05-23 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-24 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local health department monitoring cluster of fever in Delhi,2026-05-25 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Local health department monitoring cluster of fever in Delhi,2026-05-26 00:00:00,Delhi,fever,gdelt,1,0.9873,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2026-05-26 00:00:00,Delhi,sore throat,news_api,1,0.991,1,False
+Local health department monitoring cluster of fever in Delhi,2026-05-27 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Health officials in Delhi confirm rise in fever cases,2026-05-28 00:00:00,Delhi,fever,gdelt,1,0.9872,1,False
+Health officials in Delhi confirm rise in chills cases,2026-05-29 00:00:00,Delhi,chills,news_api,1,0.9875,1,False
+Delhi clinics report surge in patients with cough,2026-05-29 00:00:00,Delhi,cough,gdelt,1,0.9912,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-05-29 00:00:00,Delhi,fatigue,gdelt,1,0.9914,1,False
+Local health department monitoring cluster of cough in Delhi,2026-05-30 00:00:00,Delhi,cough,news_api,1,0.9883,1,False
+Health officials in Delhi confirm rise in headache cases,2026-05-30 00:00:00,Delhi,headache,news_api,1,0.9882,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-31 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local health department monitoring cluster of cough in Delhi,2026-05-31 00:00:00,Delhi,cough,gdelt,1,0.9883,1,False
+Health officials in Delhi confirm rise in chills cases,2026-05-31 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Climate Crisis and the Urban Middle Class Illusion in India,2026-05-30 00:00:00,Delhi,chikungunya,gdelt,1,0.9035,1,False
+MCD ramps up anti - mosquito drive after unusually high April rainfall in Delhi,2026-05-08 00:00:00,Delhi,chikungunya,gdelt,1,0.8845,1,False
+"MCD intensifies anti - mosquito drive , conducts 121 . 5 lakh household visits across Delhi in April campaign",2026-05-07 00:00:00,Delhi,chikungunya,gdelt,1,0.9443,1,False
+"IPL 2026 : दुखापतींचा ससेमिरा , १२ शस्त्रक्रिया तरीही हरला नाही , निवृत्तीनंतर आशिष नेहराने कसं उभारलं ७१ कोटींचं साम्राज्य - Marathi News | How A Broken Fast Bowler From Sadar Bazaar Now Gujarat Titans Coach Ashish Nehra Built A 71 Crore Empire With...",2026-05-05 00:00:00,Delhi,chikungunya,gdelt,1,0.9035,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-02 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-06 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Health officials in Delhi confirm rise in fever cases,2026-05-11 00:00:00,Delhi,fever,news_api,1,0.9872,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-15 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi hospital sees uptick in emergency visits for fever,2026-05-15 00:00:00,Delhi,fever,news_api,1,0.9903,1,False
+Delhi clinics report surge in patients with nausea,2026-05-16 00:00:00,Delhi,nausea,news_api,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-05-16 00:00:00,Delhi,loss of appetite,news_api,1,0.9912,1,False
+Delhi clinics report surge in patients with headache,2026-05-19 00:00:00,Delhi,headache,news_api,1,0.9901,1,False
+Health officials in Delhi confirm rise in chills cases,2026-05-22 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-22 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi clinics report surge in patients with shortness of breath,2026-05-23 00:00:00,Delhi,shortness of breath,gdelt,1,0.99,1,False
+Local health department monitoring cluster of chills in Delhi,2026-05-24 00:00:00,Delhi,chills,gdelt,1,0.9892,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-05-24 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Delhi clinics report surge in patients with fever,2026-05-24 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-25 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local health department monitoring cluster of fever in Delhi,2026-05-26 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Local health department monitoring cluster of fever in Delhi,2026-05-27 00:00:00,Delhi,fever,gdelt,1,0.9873,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2026-05-27 00:00:00,Delhi,sore throat,news_api,1,0.991,1,False
+Local health department monitoring cluster of fever in Delhi,2026-05-28 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Health officials in Delhi confirm rise in fever cases,2026-05-29 00:00:00,Delhi,fever,gdelt,1,0.9872,1,False
+Health officials in Delhi confirm rise in chills cases,2026-05-30 00:00:00,Delhi,chills,news_api,1,0.9875,1,False
+Delhi clinics report surge in patients with cough,2026-05-30 00:00:00,Delhi,cough,gdelt,1,0.9912,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-05-30 00:00:00,Delhi,fatigue,gdelt,1,0.9914,1,False
+Local health department monitoring cluster of cough in Delhi,2026-05-31 00:00:00,Delhi,cough,news_api,1,0.9883,1,False
+Health officials in Delhi confirm rise in headache cases,2026-05-31 00:00:00,Delhi,headache,news_api,1,0.9882,1,False
+"एम्स का अहम सर्वे : दिल के रोगों का  साइलेंट किलर  बना उच्च रक्तचाप , शहर ही नहीं गांवों में भी बढ़े मरीज",2026-05-30 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+India drug lifeline to Africa disrupted by Iran war,2026-05-27 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"Ebola Virus : इबोला भारत से दूर , पर तैयारी जरूरी , पढ़ें डॉ चंद्रकांत लहारिया का आलेख",2026-05-27 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Kachaudi Gali to Coke Studio : How a Bhojpuri kajri born of migration became an internet phenomenon,2026-05-27 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+New AI - Based Technology to Enable Early Detection of Blood Cancer,2026-05-26 00:00:00,Delhi,malaria,gdelt,1,0.6066,1,False
+Gujarat Lion Deaths : CDV & Babesiosis Outbreak ; Forest Dept on High Alert,2026-05-26 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Uma das naes mais misteriosas e remotas do mundo se abre ao turismo,2026-05-24 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+  The Tale of Hansuli Turn : What Tarashankar Bandyopadhyay novel says about preserving a river,2026-05-24 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Centre Urges West Bengal to Accelerate Healthcare Initiatives : PM - JAY and HPV Vaccination | India News,2026-05-24 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+JP Nadda reviews healthcare systems in WB with CM Suvendu Adhikari,2026-05-23 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+India - Africa summit postponed due to Ebola outbreak,2026-05-22 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Appeals in Congo for supplies as Ebola outbreak is  gaining momentum  ,2026-05-21 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Appeals in Congo for urgent supplies as aid groups warn Ebola outbreak is  gaining momentum  ,2026-05-21 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+India - Africa summit postponed as aid groups in Congo warn Ebola outbreak is  gaining momentum  ,2026-05-21 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"अफ्रीका में इबोला के नए स्ट्रेन का कहर : 100 से अधिक मौतें , WHO ने घोषित किया वैश्विक आपातकाल , भारत सतर्क",2026-05-20 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"Thalapathy Vijay अब क्या करेंगे , सुप्रीम कोर्ट में सनातन वाला केस , CM के सामने उदयनिधि स्टालिन ने की थी टिप्पणी",2026-05-18 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+क्यों कभी शादी नहीं कर पाए रस्किन बॉन्ड ? 92वें जन्मदिन पर जानिए उनकी जिंदगी का सबसे बड़ा सच | Why could Ruskin Bond never get married ? Know the biggest truth of his life on his 92nd birthday,2026-05-18 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Chhattisgarh proposes to use security camps as  Seva Kendras  ,2026-05-15 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"Rahon and Jaijon , the historic Punjab towns etched in time",2026-05-14 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Chhattisgarh CM Vishnu Deo Sai to apprise Amit Shah of development programmes during Delhi visit,2026-05-14 00:00:00,Delhi,malaria,gdelt,1,0.8845,1,False
+"Overnight News Digest : May 13 , 2026",2026-05-14 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"सनातन विवाद : उदयनिधि स्टालिन जानबूझकर विधानसभा में बोल रहे हैं , ताकि किसी भी कानूनी कार्रवाई से बच सकें ; बीजेपी नेता का बड़ा बयान",2026-05-13 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"સનાતન ધર્મ ભાગલા પડાવે છે , તેને નાબૂદ કરવો જોઈએ : ઉદયનિધિ",2026-05-13 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+One of the most isolated countries in the world opens to visitors,2026-05-11 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Tech & Sustainability to Shape Urban Future : Delhi LG,2026-05-11 00:00:00,Delhi,malaria,gdelt,1,0.8845,1,False
+ചൂടിനെ നേരിടാം കരുതലോടെ - Keraleeyam Web Magazine,2026-05-10 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Dua Lipa South Africa safari sparks buzz : 5 best reserves for Indians,2026-05-09 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+MCD ramps up anti - mosquito drive after unusually high April rainfall in Delhi,2026-05-08 00:00:00,Delhi,malaria,gdelt,1,0.8845,1,False
+"MCD intensifies anti - mosquito drive , conducts 121 . 5 lakh household visits across Delhi in April campaign",2026-05-07 00:00:00,Delhi,malaria,gdelt,1,0.9443,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-01 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-02 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-05 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-05 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-08 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-10 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-19 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-20 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-20 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-28 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Schools in Delhi report increased absences linked to sore throat,2026-05-31 00:00:00,Delhi,sore throat,gdelt,1,0.9897,1,False
+Health officials in Delhi confirm rise in nausea cases,2026-05-31 00:00:00,Delhi,nausea,news_api,1,0.9878,1,False
+Delhi clinics report surge in patients with cough,2026-05-09 00:00:00,Delhi,cough,gdelt,1,0.9912,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-10 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-11 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-14 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-17 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-19 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-28 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-29 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-29 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi clinics report surge in patients with cough,2026-05-09 00:00:00,Delhi,cough,gdelt,1,0.9912,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-10 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-11 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-05-14 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-14 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-17 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-19 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-28 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-05-29 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-05-29 00:00:00,Delhi,fever,news_api,0,0.0097,0,True

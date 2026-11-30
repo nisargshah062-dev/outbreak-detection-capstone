@@ -1,0 +1,176 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-02,Bengaluru,fever,news_api,0,0.0109,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-03,Bengaluru,fever,gdelt,0,0.0109,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-04,Bengaluru,fever,news_api,0,0.0094,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-05,Bengaluru,headache,gdelt,0,0.0098,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-06,Bengaluru,headache,news_api,0,0.0098,0,False
+Bengaluru clinics report surge in patients with shortness of breath,2024-02-09,Bengaluru,shortness of breath,news_api,1,0.9904,1,False
+Bengaluru clinics report surge in patients with headache,2024-02-09,Bengaluru,headache,gdelt,1,0.9902,1,False
+Schools in Bengaluru report increased absences linked to muscle pain,2024-02-12,Bengaluru,muscle pain,gdelt,1,0.9906,1,False
+Bengaluru hospital sees uptick in emergency visits for rash,2024-02-12,Bengaluru,rash,news_api,1,0.9916,1,False
+Bengaluru clinics report surge in patients with fever,2024-02-15,Bengaluru,fever,gdelt,1,0.9886,1,False
+Health officials in Bengaluru confirm rise in body ache cases,2024-02-16,Bengaluru,body ache,news_api,1,0.9889,1,False
+Local health department monitoring cluster of vomiting in Bengaluru,2024-02-17,Bengaluru,vomiting,gdelt,1,0.9904,1,False
+Bengaluru clinics report surge in patients with loss of appetite,2024-02-18,Bengaluru,loss of appetite,news_api,1,0.9902,1,False
+Bengaluru clinics report surge in patients with headache,2024-02-18,Bengaluru,headache,gdelt,1,0.9902,1,False
+Local health department monitoring cluster of loss of appetite in Bengaluru,2024-02-18,Bengaluru,loss of appetite,gdelt,1,0.9897,1,False
+Health officials in Bengaluru confirm rise in rash cases,2024-02-18,Bengaluru,rash,news_api,1,0.9881,1,False
+Health officials in Bengaluru confirm rise in muscle pain cases,2024-02-19,Bengaluru,muscle pain,news_api,1,0.9882,1,False
+Local health department monitoring cluster of rash in Bengaluru,2024-02-19,Bengaluru,rash,news_api,1,0.9903,1,False
+Health officials in Bengaluru confirm rise in rash cases,2024-02-20,Bengaluru,rash,gdelt,1,0.9881,1,False
+Bengaluru clinics report surge in patients with loss of appetite,2024-02-21,Bengaluru,loss of appetite,news_api,1,0.9902,1,False
+Local health department monitoring cluster of rash in Bengaluru,2024-02-22,Bengaluru,rash,gdelt,1,0.9903,1,False
+Bengaluru hospital sees uptick in emergency visits for headache,2024-02-22,Bengaluru,headache,news_api,1,0.991,1,False
+Schools in Bengaluru report increased absences linked to headache,2024-02-23,Bengaluru,headache,news_api,1,0.9906,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-24,Bengaluru,headache,news_api,0,0.0098,0,False
+Bengaluru clinics report surge in patients with headache,2024-02-25,Bengaluru,headache,news_api,1,0.9902,1,False
+Bengaluru hospital sees uptick in emergency visits for vomiting,2024-02-25,Bengaluru,vomiting,gdelt,1,0.9909,1,False
+Schools in Bengaluru report increased absences linked to headache,2024-02-26,Bengaluru,headache,news_api,1,0.9906,1,False
+Bengaluru clinics report surge in patients with nausea,2024-02-26,Bengaluru,nausea,gdelt,1,0.9912,1,False
+Local health department monitoring cluster of rash in Bengaluru,2024-02-26,Bengaluru,rash,news_api,1,0.9903,1,False
+Bengaluru hospital sees uptick in emergency visits for loss of appetite,2024-02-27,Bengaluru,loss of appetite,gdelt,1,0.9911,1,False
+Health officials in Bengaluru confirm rise in muscle pain cases,2024-02-27,Bengaluru,muscle pain,gdelt,1,0.9882,1,False
+Local health department monitoring cluster of rash in Bengaluru,2024-02-28,Bengaluru,rash,gdelt,1,0.9903,1,False
+Schools in Bengaluru report increased absences linked to fever,2024-02-29,Bengaluru,fever,gdelt,1,0.99,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-02 00:00:00,Bengaluru,fever,news_api,0,0.0109,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-03 00:00:00,Bengaluru,fever,gdelt,0,0.0109,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-04 00:00:00,Bengaluru,fever,news_api,0,0.0094,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-05 00:00:00,Bengaluru,headache,gdelt,0,0.0098,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-06 00:00:00,Bengaluru,headache,news_api,0,0.0098,0,False
+Bengaluru clinics report surge in patients with shortness of breath,2024-02-09 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9904,1,False
+Bengaluru clinics report surge in patients with headache,2024-02-09 00:00:00,Bengaluru,headache,gdelt,1,0.9902,1,False
+Schools in Bengaluru report increased absences linked to muscle pain,2024-02-12 00:00:00,Bengaluru,muscle pain,gdelt,1,0.9906,1,False
+Bengaluru hospital sees uptick in emergency visits for rash,2024-02-12 00:00:00,Bengaluru,rash,news_api,1,0.9916,1,False
+Bengaluru clinics report surge in patients with fever,2024-02-15 00:00:00,Bengaluru,fever,gdelt,1,0.9886,1,False
+Health officials in Bengaluru confirm rise in body ache cases,2024-02-16 00:00:00,Bengaluru,body ache,news_api,1,0.9889,1,False
+Local health department monitoring cluster of vomiting in Bengaluru,2024-02-17 00:00:00,Bengaluru,vomiting,gdelt,1,0.9904,1,False
+Bengaluru clinics report surge in patients with loss of appetite,2024-02-18 00:00:00,Bengaluru,loss of appetite,news_api,1,0.9902,1,False
+Bengaluru clinics report surge in patients with headache,2024-02-18 00:00:00,Bengaluru,headache,gdelt,1,0.9902,1,False
+Local health department monitoring cluster of loss of appetite in Bengaluru,2024-02-18 00:00:00,Bengaluru,loss of appetite,gdelt,1,0.9897,1,False
+Health officials in Bengaluru confirm rise in rash cases,2024-02-18 00:00:00,Bengaluru,rash,news_api,1,0.9881,1,False
+Health officials in Bengaluru confirm rise in muscle pain cases,2024-02-19 00:00:00,Bengaluru,muscle pain,news_api,1,0.9882,1,False
+Local health department monitoring cluster of rash in Bengaluru,2024-02-19 00:00:00,Bengaluru,rash,news_api,1,0.9903,1,False
+Health officials in Bengaluru confirm rise in rash cases,2024-02-20 00:00:00,Bengaluru,rash,gdelt,1,0.9881,1,False
+Bengaluru clinics report surge in patients with loss of appetite,2024-02-21 00:00:00,Bengaluru,loss of appetite,news_api,1,0.9902,1,False
+Local health department monitoring cluster of rash in Bengaluru,2024-02-22 00:00:00,Bengaluru,rash,gdelt,1,0.9903,1,False
+Bengaluru hospital sees uptick in emergency visits for headache,2024-02-22 00:00:00,Bengaluru,headache,news_api,1,0.991,1,False
+Schools in Bengaluru report increased absences linked to headache,2024-02-23 00:00:00,Bengaluru,headache,news_api,1,0.9906,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-24 00:00:00,Bengaluru,headache,news_api,0,0.0098,0,False
+Bengaluru clinics report surge in patients with headache,2024-02-25 00:00:00,Bengaluru,headache,news_api,1,0.9902,1,False
+Bengaluru hospital sees uptick in emergency visits for vomiting,2024-02-25 00:00:00,Bengaluru,vomiting,gdelt,1,0.9909,1,False
+Schools in Bengaluru report increased absences linked to headache,2024-02-26 00:00:00,Bengaluru,headache,news_api,1,0.9906,1,False
+Bengaluru clinics report surge in patients with nausea,2024-02-26 00:00:00,Bengaluru,nausea,gdelt,1,0.9912,1,False
+Local health department monitoring cluster of rash in Bengaluru,2024-02-26 00:00:00,Bengaluru,rash,news_api,1,0.9903,1,False
+Bengaluru hospital sees uptick in emergency visits for loss of appetite,2024-02-27 00:00:00,Bengaluru,loss of appetite,gdelt,1,0.9911,1,False
+Health officials in Bengaluru confirm rise in muscle pain cases,2024-02-27 00:00:00,Bengaluru,muscle pain,gdelt,1,0.9882,1,False
+Local health department monitoring cluster of rash in Bengaluru,2024-02-28 00:00:00,Bengaluru,rash,gdelt,1,0.9903,1,False
+Schools in Bengaluru report increased absences linked to fever,2024-02-29 00:00:00,Bengaluru,fever,gdelt,1,0.99,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-03 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-08 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-08 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Bengaluru clinics report surge in patients with fatigue,2024-02-13 00:00:00,Bengaluru,fatigue,gdelt,1,0.9907,1,False
+Local health department monitoring cluster of headache in Bengaluru,2024-02-14 00:00:00,Bengaluru,headache,news_api,1,0.9888,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2024-02-14 00:00:00,Bengaluru,fatigue,news_api,1,0.9885,1,False
+Health officials in Bengaluru confirm rise in cough cases,2024-02-15 00:00:00,Bengaluru,cough,news_api,1,0.988,1,False
+Health officials in Bengaluru confirm rise in chills cases,2024-02-16 00:00:00,Bengaluru,chills,news_api,1,0.9871,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-17 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Health officials in Bengaluru confirm rise in fever cases,2024-02-18 00:00:00,Bengaluru,fever,gdelt,1,0.9868,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-19 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru clinics report surge in patients with cough,2024-02-20 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Health officials in Bengaluru confirm rise in cough cases,2024-02-20 00:00:00,Bengaluru,cough,gdelt,1,0.988,1,False
+Health officials in Bengaluru confirm rise in headache cases,2024-02-21 00:00:00,Bengaluru,headache,gdelt,1,0.9878,1,False
+Bengaluru clinics report surge in patients with fever,2024-02-21 00:00:00,Bengaluru,fever,gdelt,1,0.9883,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-21 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-22 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Health officials in Bengaluru confirm rise in fever cases,2024-02-22 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2024-02-23 00:00:00,Bengaluru,sore throat,news_api,1,0.9875,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-23 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Schools in Bengaluru report increased absences linked to cough,2024-02-24 00:00:00,Bengaluru,cough,news_api,1,0.9905,1,False
+Bengaluru clinics report surge in patients with fatigue,2024-02-24 00:00:00,Bengaluru,fatigue,news_api,1,0.9907,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2024-02-24 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.99,1,False
+Schools in Bengaluru report increased absences linked to chills,2024-02-25 00:00:00,Bengaluru,chills,news_api,1,0.9895,1,False
+Bengaluru clinics report surge in patients with fever,2024-02-25 00:00:00,Bengaluru,fever,news_api,1,0.9883,1,False
+Bengaluru clinics report surge in patients with fever,2024-02-26 00:00:00,Bengaluru,fever,news_api,1,0.9883,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-26 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Health officials in Bengaluru confirm rise in chills cases,2024-02-26 00:00:00,Bengaluru,chills,news_api,1,0.9871,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2024-02-27 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9903,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2024-02-27 00:00:00,Bengaluru,fatigue,gdelt,1,0.9905,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-27 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru hospital sees uptick in emergency visits for fatigue,2024-02-28 00:00:00,Bengaluru,fatigue,news_api,1,0.9904,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-28 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-28 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Health officials in Bengaluru confirm rise in headache cases,2024-02-28 00:00:00,Bengaluru,headache,gdelt,1,0.9878,1,False
+Local health department monitoring cluster of cough in Bengaluru,2024-02-29 00:00:00,Bengaluru,cough,news_api,1,0.9881,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-29 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru clinics report surge in patients with headache,2024-02-29 00:00:00,Bengaluru,headache,gdelt,1,0.9893,1,False
+Bengaluru hospital sees uptick in emergency visits for fever,2024-02-29 00:00:00,Bengaluru,fever,news_api,1,0.9891,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-04 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-09 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-09 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Bengaluru clinics report surge in patients with fatigue,2024-02-14 00:00:00,Bengaluru,fatigue,gdelt,1,0.9907,1,False
+Local health department monitoring cluster of headache in Bengaluru,2024-02-15 00:00:00,Bengaluru,headache,news_api,1,0.9888,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2024-02-15 00:00:00,Bengaluru,fatigue,news_api,1,0.9885,1,False
+Health officials in Bengaluru confirm rise in cough cases,2024-02-16 00:00:00,Bengaluru,cough,news_api,1,0.988,1,False
+Health officials in Bengaluru confirm rise in chills cases,2024-02-17 00:00:00,Bengaluru,chills,news_api,1,0.9871,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-18 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Health officials in Bengaluru confirm rise in fever cases,2024-02-19 00:00:00,Bengaluru,fever,gdelt,1,0.9868,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-20 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru clinics report surge in patients with cough,2024-02-21 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Health officials in Bengaluru confirm rise in cough cases,2024-02-21 00:00:00,Bengaluru,cough,gdelt,1,0.988,1,False
+Health officials in Bengaluru confirm rise in headache cases,2024-02-22 00:00:00,Bengaluru,headache,gdelt,1,0.9878,1,False
+Bengaluru clinics report surge in patients with fever,2024-02-22 00:00:00,Bengaluru,fever,gdelt,1,0.9883,1,False
+Health officials in Bengaluru confirm rise in fever cases,2024-02-23 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2024-02-24 00:00:00,Bengaluru,sore throat,news_api,1,0.9875,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-24 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Schools in Bengaluru report increased absences linked to cough,2024-02-25 00:00:00,Bengaluru,cough,news_api,1,0.9905,1,False
+Bengaluru clinics report surge in patients with fatigue,2024-02-25 00:00:00,Bengaluru,fatigue,news_api,1,0.9907,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2024-02-25 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.99,1,False
+Schools in Bengaluru report increased absences linked to chills,2024-02-26 00:00:00,Bengaluru,chills,news_api,1,0.9895,1,False
+Bengaluru clinics report surge in patients with fever,2024-02-27 00:00:00,Bengaluru,fever,news_api,1,0.9883,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-27 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Health officials in Bengaluru confirm rise in chills cases,2024-02-27 00:00:00,Bengaluru,chills,news_api,1,0.9871,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2024-02-28 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9903,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2024-02-28 00:00:00,Bengaluru,fatigue,gdelt,1,0.9905,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2024-02-29 00:00:00,Bengaluru,fatigue,news_api,1,0.9904,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-29 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-29 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Health officials in Bengaluru confirm rise in headache cases,2024-02-29 00:00:00,Bengaluru,headache,gdelt,1,0.9878,1,False
+Bengaluru clinics report surge in patients with headache,2024-02-04 00:00:00,Bengaluru,headache,news_api,1,0.9893,1,False
+Schools in Bengaluru report increased absences linked to vomiting,2024-02-04 00:00:00,Bengaluru,vomiting,gdelt,1,0.9903,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2024-02-04 00:00:00,Bengaluru,fatigue,gdelt,1,0.9905,1,False
+Local health department monitoring cluster of headache in Bengaluru,2024-02-05 00:00:00,Bengaluru,headache,news_api,1,0.9888,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-10 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-10 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-12 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-13 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-14 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-14 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Health officials in Bengaluru confirm rise in rash cases,2024-02-20 00:00:00,Bengaluru,rash,gdelt,1,0.988,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-24 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-24 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-24 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-27 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-07 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru clinics report surge in patients with headache,2024-02-13 00:00:00,Bengaluru,headache,news_api,1,0.9893,1,False
+Schools in Bengaluru report increased absences linked to vomiting,2024-02-13 00:00:00,Bengaluru,vomiting,gdelt,1,0.9903,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2024-02-13 00:00:00,Bengaluru,fatigue,gdelt,1,0.9905,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-18 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-19 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-19 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-21 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-22 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-23 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Health officials in Bengaluru confirm rise in rash cases,2024-02-29 00:00:00,Bengaluru,rash,gdelt,1,0.988,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-07 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru clinics report surge in patients with headache,2024-02-13 00:00:00,Bengaluru,headache,news_api,1,0.9893,1,False
+Schools in Bengaluru report increased absences linked to vomiting,2024-02-13 00:00:00,Bengaluru,vomiting,gdelt,1,0.9903,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2024-02-13 00:00:00,Bengaluru,fatigue,gdelt,1,0.9905,1,False
+Local health department monitoring cluster of headache in Bengaluru,2024-02-14 00:00:00,Bengaluru,headache,news_api,1,0.9888,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-18 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-19 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-19 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-21 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2024-02-22 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2024-02-23 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2024-02-23 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Health officials in Bengaluru confirm rise in rash cases,2024-02-29 00:00:00,Bengaluru,rash,gdelt,1,0.988,1,False

@@ -1,0 +1,1039 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+"sick burn dude, he did not see that coming",2023-09-01,Kolkata,sick,reddit,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and chills",2023-09-01,Kolkata,chills,twitter,0,0.0006,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-01,Kolkata,cough,twitter,0,0.0012,0,True
+world cup fever has taken over Kolkata completely,2023-09-01,Kolkata,fever,reddit,0,0.0045,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-01,Kolkata,nausea,reddit,0,0.0034,0,False
+her voice in that song gives me chills every time,2023-09-01,Kolkata,chills,instagram,0,0.0037,0,True
+gold fever swept the mining town in the story,2023-09-01,Kolkata,pain,instagram,0,0.0038,0,True
+mumbai local me travel karna is a severe headache,2023-09-01,Kolkata,headache,reddit,0,0.0054,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2023-09-01,Kolkata,loss of appetite,reddit,0,0.0053,0,True
+gale me kharas hai aur mild headache lag raha hai,2023-09-02,Kolkata,headache,twitter,1,0.9944,1,False
+"been in bed for two days straight with chills, worst I've felt in years",2023-09-02,Kolkata,chills,twitter,1,0.9947,1,False
+"aaj office nahi jaa paunga, severe cough aur fatigue hai yaar",2023-09-02,Kolkata,cough,twitter,1,0.9942,1,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-02,Kolkata,headache,instagram,0,0.0033,0,False
+horror film dekh ke chills aa gaye boss,2023-09-02,Kolkata,chills,twitter,0,0.0044,0,True
+Bieber fever hit the whole school this week,2023-09-02,Kolkata,pain,instagram,0,0.0044,0,True
+gold feever swept the mining town in the story,2023-09-02,Kolkata,fever,instagram,0,0.0038,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2023-09-02,Kolkata,nausea,twitter,0,0.0008,0,True
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2023-09-02,Kolkata,loss of appetite,reddit,0,0.0053,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-02,Kolkata,pain,twitter,0,0.0041,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-02,Kolkata,headache,twitter,0,0.0039,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-02,Kolkata,nausea,twitter,0,0.005,0,False
+"poora body ache ho raha hai aur nausea bhi hai, lagta hai dengue hai",2023-09-03,Kolkata,nausea,instagram,1,0.9962,1,False
+"vomiting jaise feeling hai aur high body ache hai, joints paining like crazy",2023-09-03,Kolkata,body ache,reddit,1,0.9983,1,False
+"vomiting jaise feeling hai aur high headache hai, joints paining like crazy",2023-09-03,Kolkata,headache,instagram,1,0.996,1,False
+"vomiting jaise feeling hai aur high muscle pain hai, joints paining like crazy",2023-09-03,Kolkata,muscle pain,twitter,1,0.9987,1,False
+anyone else's kid coming home from school with sore throat? ours has had it 3 days,2023-09-03,Kolkata,sore throat,reddit,1,0.9958,1,False
+"my whole family caught something, mainly severe fever and rash, hope it's not serious",2023-09-03,Kolkata,fever,reddit,1,0.9959,1,False
+"world cup fever has hit me, but I also have a real sore throat and rashh",2023-09-03,Kolkata,rash,twitter,0,0.0008,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-03,Kolkata,body ache,reddit,0,0.0026,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-03,Kolkata,headache,instagram,0,0.005,0,False
+gold fever swept the mining town in the story,2023-09-03,Kolkata,fever,instagram,0,0.0038,0,True
+"world cup fever has hit me, but I also have a real sore throat and nausea",2023-09-03,Kolkata,nausea,twitter,0,0.0008,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-03,Kolkata,cough,twitter,0,0.0012,0,True
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2023-09-03,Kolkata,body ache,reddit,0,0.0061,0,True
+dealing with the landlord is a total headache,2023-09-03,Kolkata,headache,twitter,0,0.0049,0,True
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2023-09-03,Kolkata,sore throat,reddit,0,0.0022,0,True
+"I got fever watching this, that movie was so intense",2023-09-04,Kolkata,pain,instagram,0,0.0033,0,False
+"had to skip work because of severe bodyy ache, but watching the match on TV gives me chills",2023-09-04,Kolkata,body ache,reddit,0,0.0061,0,True
+that horror movie gave me actual chills,2023-09-04,Kolkata,chills,reddit,0,0.004,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-04,Kolkata,headache,twitter,0,0.005,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-04,Kolkata,cough,reddit,0,0.0026,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2023-09-04,Kolkata,rash,reddit,0,0.002,0,True
+"that new song is so sick, on repeat all day",2023-09-04,Kolkata,sick,instagram,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-05,Kolkata,muscle pain,twitter,0,0.0026,0,False
+dealing with the landlord is a total headach,2023-09-05,Kolkata,headache,twitter,0,0.0049,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle painn",2023-09-05,Kolkata,muscle pain,instagram,0,0.0025,0,True
+Bieber fever hit the whole school this week,2023-09-05,Kolkata,pain,twitter,0,0.0044,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-05,Kolkata,headache,instagram,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-05,Kolkata,cough,reddit,0,0.0033,0,False
+her voice in that song gives me chillss every time,2023-09-05,Kolkata,chills,twitter,0,0.0037,0,True
+traffic in Kolkata today was a real headache,2023-09-06,Kolkata,headache,instagram,0,0.0046,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-06,Kolkata,headache,twitter,0,0.005,0,False
+"sick burn dude, he did not see that coming",2023-09-06,Kolkata,sick,instagram,0,0.0045,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-06,Kolkata,nausea,reddit,0,0.0034,0,False
+"had to skip work because of severe cogh, but watching the match on TV gives me chills",2023-09-06,Kolkata,cough,instagram,0,0.0008,0,True
+world cup fever has taken over Kolkata completely,2023-09-06,Kolkata,fever,instagram,0,0.0045,0,True
+"that new song is so sickk, on repeat all day",2023-09-06,Kolkata,sick,reddit,0,0.0079,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-06,Kolkata,headache,instagram,0,0.0033,0,False
+"I got fever watching this, that movie was so intense",2023-09-07,Kolkata,fever,reddit,0,0.0033,0,False
+her voice in that song gives me chillsa every time,2023-09-07,Kolkata,chills,twitter,0,0.0037,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-07,Kolkata,headache,reddit,0,0.0033,0,False
+world cup fever has taken over Kolkata completely,2023-09-07,Kolkata,fever,reddit,0,0.0045,0,True
+that horror movie gave me actual chills,2023-09-07,Kolkata,chills,twitter,0,0.004,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-07,Kolkata,nausea,instagram,0,0.005,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-07,Kolkata,rash,reddit,0,0.0026,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-07,Kolkata,headache,instagram,0,0.0034,0,False
+her voice in that song gives me chills every time,2023-09-08,Kolkata,chills,reddit,0,0.0037,0,True
+world cup fever has taken over Kolkata completely,2023-09-08,Kolkata,pain,instagram,0,0.0045,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-08,Kolkata,nausea,instagram,0,0.0034,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2023-09-08,Kolkata,loss of appetite,instagram,0,0.0053,0,True
+"sick burn dude, he did not see that coming",2023-09-08,Kolkata,sick,instagram,0,0.0045,0,True
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2023-09-08,Kolkata,fever,reddit,0,0.0009,0,True
+"missed work again because of muscle painn and joint pain, seems like half the neighborhood is down",2023-09-09,Kolkata,muscle pain,reddit,1,0.997,1,False
+that horror movie gave me actual chillsa,2023-09-09,Kolkata,chills,instagram,0,0.004,0,False
+dealing with the landlord is a total hedache,2023-09-09,Kolkata,headache,instagram,0,0.0049,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-09,Kolkata,fatigue,instagram,0,0.0026,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-09,Kolkata,sick,reddit,0,0.0046,0,False
+"I got fever watching this, that movie was so intense",2023-09-09,Kolkata,pain,instagram,0,0.0033,0,False
+gold fever swept the mining town in the story,2023-09-09,Kolkata,pain,reddit,0,0.0038,0,True
+this project has been such a headache all month,2023-09-09,Kolkata,headache,twitter,0,0.0052,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-09,Kolkata,cough,instagram,0,0.0012,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-09,Kolkata,cough,reddit,0,0.0039,0,False
+"I got fever watching this, that movie was so intense",2023-09-10,Kolkata,pain,reddit,0,0.0033,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-10,Kolkata,cough,instagram,0,0.0039,0,False
+"sickk burn dude, he did not see that coming",2023-09-10,Kolkata,sick,twitter,0,0.0067,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-10,Kolkata,nausea,twitter,0,0.0034,0,False
+dealing with the landlord is a total headach,2023-09-11,Kolkata,headache,instagram,0,0.0049,0,False
+traffic in Kolkata today was a real headache,2023-09-11,Kolkata,headache,instagram,0,0.0046,0,True
+world cup fever has taken over Kolkata completely,2023-09-11,Kolkata,pain,twitter,0,0.0045,0,True
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2023-09-11,Kolkata,fever,reddit,0,0.0009,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-11,Kolkata,fatigue,twitter,0,0.0022,0,True
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2023-09-11,Kolkata,body ache,instagram,0,0.0061,0,True
+dealing with the landlord is a total headache,2023-09-11,Kolkata,headache,twitter,0,0.0049,0,True
+"sick burn dude, he did not see that coming",2023-09-11,Kolkata,sick,reddit,0,0.0045,0,True
+"I got fever watching this, that movie was so intense",2023-09-11,Kolkata,fever,instagram,0,0.0033,0,False
+gold fever swept the mining town in the story,2023-09-12,Kolkata,pain,instagram,0,0.0038,0,True
+"world cup fever has hit me, but I also have a real sore throat and diarrhea",2023-09-12,Kolkata,diarrhea,reddit,0,0.0011,0,True
+"sick burn dude, he did not see that coming",2023-09-12,Kolkata,sick,instagram,0,0.0045,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-12,Kolkata,headache,twitter,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and couggh",2023-09-12,Kolkata,cough,instagram,0,0.0007,0,True
+her voice in that song gives me chills every time,2023-09-13,Kolkata,chills,instagram,0,0.0037,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-13,Kolkata,cough,twitter,0,0.0034,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-13,Kolkata,nausea,instagram,0,0.005,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-13,Kolkata,nausea,twitter,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-13,Kolkata,shortness of breath,instagram,0,0.0026,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2023-09-13,Kolkata,fatigue,twitter,0,0.0021,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-14,Kolkata,nausea,reddit,0,0.0033,0,False
+Bieber fever hit the whole school this week,2023-09-14,Kolkata,pain,twitter,0,0.0044,0,True
+this project has been such a headache all month,2023-09-14,Kolkata,headache,instagram,0,0.0052,0,True
+"that new song is so sick, on repeat all day",2023-09-14,Kolkata,sick,twitter,0,0.0039,0,False
+"mujhe bohot sore throat ho gaya hai, throat pain bhi hai aur cold bhi",2023-09-15,Kolkata,sore throat,reddit,1,0.9956,1,False
+gold fever swept the mining town in the story,2023-09-15,Kolkata,fever,twitter,0,0.0038,0,True
+Bieber fever hit the whole school this week,2023-09-15,Kolkata,pain,twitter,0,0.0044,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-15,Kolkata,headache,instagram,0,0.005,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2023-09-15,Kolkata,rash,instagram,0,0.0026,0,True
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2023-09-15,Kolkata,shortness of breath,instagram,0,0.0057,0,True
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2023-09-15,Kolkata,headache,reddit,0,0.0006,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-15,Kolkata,cough,reddit,0,0.0039,0,False
+her voice in that song gives me chils every time,2023-09-15,Kolkata,chills,instagram,0,0.0037,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2023-09-15,Kolkata,loss of appetite,reddit,0,0.0053,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-16,Kolkata,cough,twitter,0,0.0039,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-16,Kolkata,nausea,reddit,0,0.0034,0,False
+"sick burn dude, he did not see that coming",2023-09-16,Kolkata,sick,instagram,0,0.0045,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-16,Kolkata,nausea,instagram,0,0.0026,0,False
+traffic in Kolkata today was a real headache,2023-09-16,Kolkata,headache,twitter,0,0.0046,0,True
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2023-09-16,Kolkata,muscle pain,instagram,0,0.009,0,True
+"been in bed for two days straight with chills, worst I've felt in years",2023-09-17,Kolkata,chills,reddit,1,0.9947,1,False
+"world cup fever has hit me, but I also have a real sore throat and diarrhea",2023-09-17,Kolkata,diarrhea,instagram,0,0.0011,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-17,Kolkata,headache,instagram,0,0.005,0,False
+traffic in Kolkata today was a real headache,2023-09-17,Kolkata,headache,twitter,0,0.0046,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-17,Kolkata,headache,twitter,0,0.0034,0,False
+this project has been such a headache all month,2023-09-17,Kolkata,headache,reddit,0,0.0052,0,True
+"I got fever watching this, that movie was so intense",2023-09-17,Kolkata,pain,instagram,0,0.0033,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-17,Kolkata,sick,reddit,0,0.0046,0,False
+gold fever swept the mining town in the story,2023-09-17,Kolkata,fever,instagram,0,0.0038,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-18,Kolkata,cough,reddit,0,0.0034,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-18,Kolkata,nausea,instagram,0,0.0039,0,False
+that horror movie gave me actual chills,2023-09-18,Kolkata,chills,instagram,0,0.004,0,False
+Bieber fever hit the whole school this week,2023-09-18,Kolkata,pain,instagram,0,0.0044,0,True
+"that new song is so sick, on repeat all day",2023-09-18,Kolkata,sick,reddit,0,0.0039,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2023-09-18,Kolkata,nausea,instagram,0,0.0008,0,True
+"emergency room wait was 4 hours, doctor said lots of shortness of breath cases this week",2023-09-19,Kolkata,shortness of breath,instagram,1,0.9965,1,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-19,Kolkata,headache,reddit,0,0.0033,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2023-09-19,Kolkata,fatigue,instagram,0,0.0021,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2023-09-19,Kolkata,rash,twitter,0,0.0026,0,True
+world cup fever has taken over Kolkata completely,2023-09-19,Kolkata,pain,instagram,0,0.0045,0,True
+traffic in Kolkata today was a real headache,2023-09-19,Kolkata,headache,instagram,0,0.0046,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-19,Kolkata,fever,instagram,0,0.0026,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2023-09-19,Kolkata,chills,reddit,0,0.0012,0,True
+"I got fever watching this, that movie was so intense",2023-09-19,Kolkata,pain,instagram,0,0.0033,0,False
+that horror movie gave me actual chills,2023-09-19,Kolkata,chills,reddit,0,0.004,0,False
+"mujhe bohot headache ho gaya hai, throat pain bhi hai aur cold bhi",2023-09-20,Kolkata,headache,instagram,1,0.9947,1,False
+"been in bed for two days straight with shortness of breath, worst I've felt in years",2023-09-20,Kolkata,shortness of breath,twitter,1,0.9966,1,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-20,Kolkata,sick,twitter,0,0.0046,0,False
+"that new song is so sick, on repeat all day",2023-09-20,Kolkata,sick,instagram,0,0.0039,0,False
+world cup fever has taken over Kolkata completely,2023-09-20,Kolkata,fever,twitter,0,0.0045,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-20,Kolkata,headache,twitter,0,0.0034,0,False
+gold fever swept the mining town in the story,2023-09-20,Kolkata,fever,instagram,0,0.0038,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-20,Kolkata,cough,instagram,0,0.0039,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-20,Kolkata,fever,reddit,0,0.0041,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-21,Kolkata,cough,reddit,0,0.005,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-21,Kolkata,nausea,reddit,0,0.0034,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-21,Kolkata,headache,twitter,0,0.0026,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2023-09-21,Kolkata,muscle pain,twitter,0,0.0093,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-21,Kolkata,fatigue,twitter,0,0.0022,0,True
+horror film dekh ke chills aa gaye boss,2023-09-21,Kolkata,chills,instagram,0,0.0044,0,True
+"emergency room wait was 4 hours, doctor said lots of fatigue cases this week",2023-09-22,Kolkata,fatigue,instagram,1,0.9972,1,False
+nauseating how bad this new policy in Kolkata is,2023-09-22,Kolkata,headache,instagram,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-22,Kolkata,headache,reddit,0,0.0026,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-22,Kolkata,nausea,instagram,0,0.0034,0,False
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2023-09-22,Kolkata,diarrhea,instagram,0,0.0011,0,True
+"world cup fever has hit me, but I also have a real sore throat and diarrhea",2023-09-22,Kolkata,diarrhea,twitter,0,0.0011,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-22,Kolkata,pain,twitter,0,0.0041,0,True
+"had to skip work because of severe vomitingg, but watching the match on TV gives me chills",2023-09-22,Kolkata,vomiting,twitter,0,0.0008,0,True
+"sick burn dude, he did not see that coming",2023-09-22,Kolkata,sick,instagram,0,0.0045,0,True
+horror film dekh ke chills aa gaye boss,2023-09-23,Kolkata,chills,twitter,0,0.0044,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-23,Kolkata,cough,instagram,0,0.0034,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-23,Kolkata,sick,instagram,0,0.0046,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-23,Kolkata,nausea,instagram,0,0.0033,0,False
+"kya sickk beat hai bhai, loop pe chal raha hai",2023-09-23,Kolkata,sick,twitter,0,0.0065,0,False
+this project has been such a headache all month,2023-09-23,Kolkata,headache,instagram,0,0.0052,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-24,Kolkata,fever,twitter,0,0.0041,0,True
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2023-09-24,Kolkata,diarrhea,reddit,0,0.0011,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-24,Kolkata,headache,reddit,0,0.005,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2023-09-24,Kolkata,rash,instagram,0,0.002,0,True
+"joints hurt so bad, running high rash for 4 days now",2023-09-25,Kolkata,rash,instagram,1,0.9978,1,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-25,Kolkata,sick,twitter,0,0.0046,0,False
+horror film dekh ke chills aa gaye boss,2023-09-25,Kolkata,chills,instagram,0,0.0044,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2023-09-25,Kolkata,sick,twitter,0,0.0065,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-25,Kolkata,fever,instagram,0,0.0041,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-25,Kolkata,chills,instagram,0,0.0026,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2023-09-25,Kolkata,rash,reddit,0,0.0026,0,True
+world cup fever has taken over Kolkata completely,2023-09-25,Kolkata,pain,reddit,0,0.0045,0,True
+this project has been such a headache all month,2023-09-25,Kolkata,headache,instagram,0,0.0052,0,True
+this project has been such a hedache all month,2023-09-26,Kolkata,headache,twitter,0,0.0052,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-26,Kolkata,sore throat,twitter,0,0.0026,0,False
+horror film dekh ke chillss aa gaye boss,2023-09-26,Kolkata,chills,reddit,0,0.0044,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-26,Kolkata,headache,reddit,0,0.0039,0,False
+this project has been such a headache all month,2023-09-26,Kolkata,headache,instagram,0,0.0052,0,True
+"had to skip work because of severe headach, but watching the match on TV gives me chills",2023-09-26,Kolkata,headache,twitter,0,0.0008,0,True
+"had to skip work because of severe sore throatt, but watching the match on TV gives me chills",2023-09-26,Kolkata,sore throat,reddit,0,0.0014,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2023-09-27,Kolkata,body ache,reddit,0,0.0045,0,True
+that horror movie gave me actual chills,2023-09-27,Kolkata,chills,instagram,0,0.004,0,False
+Bieber fever hit the whole school this week,2023-09-27,Kolkata,pain,reddit,0,0.0044,0,True
+her voice in that song gives me chills every time,2023-09-27,Kolkata,chills,twitter,0,0.0037,0,True
+"local clinic is packed today, lots of dengue-like symptoms and body ache going around Kolkata",2023-09-28,Kolkata,body ache,twitter,1,0.998,1,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2023-09-28,Kolkata,fever,instagram,0,0.0009,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-28,Kolkata,diarrhea,instagram,0,0.0026,0,False
+"that new song is so sick, on repeat all day",2023-09-28,Kolkata,sick,reddit,0,0.0039,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-28,Kolkata,cough,instagram,0,0.0039,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-28,Kolkata,pain,instagram,0,0.0041,0,True
+gold fever swept the mining town in the story,2023-09-28,Kolkata,fever,instagram,0,0.0038,0,True
+world cup fever has taken over Kolkata completely,2023-09-28,Kolkata,fever,reddit,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2023-09-28,Kolkata,nausea,reddit,0,0.0008,0,True
+her voice in that song gives me chils every time,2023-09-28,Kolkata,chills,instagram,0,0.0037,0,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2023-09-29,Kolkata,fever,reddit,0,0.0009,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-29,Kolkata,sick,twitter,0,0.0046,0,False
+traffic in Kolkata today was a real headeche,2023-09-29,Kolkata,headache,twitter,0,0.0046,0,False
+horror film dekh ke chills aa gaye boss,2023-09-29,Kolkata,chills,instagram,0,0.0044,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-29,Kolkata,headache,instagram,0,0.0026,0,False
+gold fever swept the mining town in the story,2023-09-30,Kolkata,fever,instagram,0,0.0038,0,True
+"I got fever watching this, that movie was so intense",2023-09-30,Kolkata,fever,twitter,0,0.0033,0,False
+Bieber fever hit the whole school this week,2023-09-30,Kolkata,pain,reddit,0,0.0044,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-30,Kolkata,headache,reddit,0,0.0039,0,False
+traffic in Kolkata today was a real headeche,2023-09-30,Kolkata,headache,twitter,0,0.0046,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-30,Kolkata,cough,reddit,0,0.0034,0,False
+nauseaating how bad this new policy in Kolkata is,2023-09-30,Kolkata,nausea,instagram,0,0.0069,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-30,Kolkata,sore throat,instagram,0,0.0026,0,False
+"sick burn dude, he did not see that coming",2023-09-01 00:00:00,Kolkata,sick,reddit,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and chills",2023-09-01 00:00:00,Kolkata,chills,twitter,0,0.0006,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-01 00:00:00,Kolkata,cough,twitter,0,0.0012,0,True
+world cup fever has taken over Kolkata completely,2023-09-01 00:00:00,Kolkata,fever,reddit,0,0.0045,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-01 00:00:00,Kolkata,nausea,reddit,0,0.0034,0,False
+her voice in that song gives me chills every time,2023-09-01 00:00:00,Kolkata,chills,instagram,0,0.0037,0,True
+gold fever swept the mining town in the story,2023-09-01 00:00:00,Kolkata,pain,instagram,0,0.0038,0,True
+mumbai local me travel karna is a severe headache,2023-09-01 00:00:00,Kolkata,headache,reddit,0,0.0054,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2023-09-01 00:00:00,Kolkata,loss of appetite,reddit,0,0.0053,0,True
+gale me kharas hai aur mild headache lag raha hai,2023-09-02 00:00:00,Kolkata,headache,twitter,1,0.9944,1,False
+"been in bed for two days straight with chills, worst I've felt in years",2023-09-02 00:00:00,Kolkata,chills,twitter,1,0.9947,1,False
+"aaj office nahi jaa paunga, severe cough aur fatigue hai yaar",2023-09-02 00:00:00,Kolkata,cough,twitter,1,0.9942,1,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-02 00:00:00,Kolkata,headache,instagram,0,0.0033,0,False
+horror film dekh ke chills aa gaye boss,2023-09-02 00:00:00,Kolkata,chills,twitter,0,0.0044,0,True
+Bieber fever hit the whole school this week,2023-09-02 00:00:00,Kolkata,pain,instagram,0,0.0044,0,True
+gold feever swept the mining town in the story,2023-09-02 00:00:00,Kolkata,fever,instagram,0,0.0038,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2023-09-02 00:00:00,Kolkata,nausea,twitter,0,0.0008,0,True
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2023-09-02 00:00:00,Kolkata,loss of appetite,reddit,0,0.0053,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-02 00:00:00,Kolkata,pain,twitter,0,0.0041,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-02 00:00:00,Kolkata,headache,twitter,0,0.0039,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-02 00:00:00,Kolkata,nausea,twitter,0,0.005,0,False
+"poora body ache ho raha hai aur nausea bhi hai, lagta hai dengue hai",2023-09-03 00:00:00,Kolkata,nausea,instagram,1,0.9962,1,False
+"vomiting jaise feeling hai aur high body ache hai, joints paining like crazy",2023-09-03 00:00:00,Kolkata,body ache,reddit,1,0.9983,1,False
+"vomiting jaise feeling hai aur high headache hai, joints paining like crazy",2023-09-03 00:00:00,Kolkata,headache,instagram,1,0.996,1,False
+"vomiting jaise feeling hai aur high muscle pain hai, joints paining like crazy",2023-09-03 00:00:00,Kolkata,muscle pain,twitter,1,0.9987,1,False
+anyone else's kid coming home from school with sore throat? ours has had it 3 days,2023-09-03 00:00:00,Kolkata,sore throat,reddit,1,0.9958,1,False
+"my whole family caught something, mainly severe fever and rash, hope it's not serious",2023-09-03 00:00:00,Kolkata,fever,reddit,1,0.9959,1,False
+"world cup fever has hit me, but I also have a real sore throat and rashh",2023-09-03 00:00:00,Kolkata,rash,twitter,0,0.0008,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-03 00:00:00,Kolkata,body ache,reddit,0,0.0026,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-03 00:00:00,Kolkata,headache,instagram,0,0.005,0,False
+gold fever swept the mining town in the story,2023-09-03 00:00:00,Kolkata,fever,instagram,0,0.0038,0,True
+"world cup fever has hit me, but I also have a real sore throat and nausea",2023-09-03 00:00:00,Kolkata,nausea,twitter,0,0.0008,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-03 00:00:00,Kolkata,cough,twitter,0,0.0012,0,True
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2023-09-03 00:00:00,Kolkata,body ache,reddit,0,0.0061,0,True
+dealing with the landlord is a total headache,2023-09-03 00:00:00,Kolkata,headache,twitter,0,0.0049,0,True
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2023-09-03 00:00:00,Kolkata,sore throat,reddit,0,0.0022,0,True
+"I got fever watching this, that movie was so intense",2023-09-04 00:00:00,Kolkata,pain,instagram,0,0.0033,0,False
+"had to skip work because of severe bodyy ache, but watching the match on TV gives me chills",2023-09-04 00:00:00,Kolkata,body ache,reddit,0,0.0061,0,True
+that horror movie gave me actual chills,2023-09-04 00:00:00,Kolkata,chills,reddit,0,0.004,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-04 00:00:00,Kolkata,headache,twitter,0,0.005,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-04 00:00:00,Kolkata,cough,reddit,0,0.0026,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2023-09-04 00:00:00,Kolkata,rash,reddit,0,0.002,0,True
+"that new song is so sick, on repeat all day",2023-09-04 00:00:00,Kolkata,sick,instagram,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-05 00:00:00,Kolkata,muscle pain,twitter,0,0.0026,0,False
+dealing with the landlord is a total headach,2023-09-05 00:00:00,Kolkata,headache,twitter,0,0.0049,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle painn",2023-09-05 00:00:00,Kolkata,muscle pain,instagram,0,0.0025,0,True
+Bieber fever hit the whole school this week,2023-09-05 00:00:00,Kolkata,pain,twitter,0,0.0044,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-05 00:00:00,Kolkata,headache,instagram,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-05 00:00:00,Kolkata,cough,reddit,0,0.0033,0,False
+her voice in that song gives me chillss every time,2023-09-05 00:00:00,Kolkata,chills,twitter,0,0.0037,0,True
+traffic in Kolkata today was a real headache,2023-09-06 00:00:00,Kolkata,headache,instagram,0,0.0046,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-06 00:00:00,Kolkata,headache,twitter,0,0.005,0,False
+"sick burn dude, he did not see that coming",2023-09-06 00:00:00,Kolkata,sick,instagram,0,0.0045,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-06 00:00:00,Kolkata,nausea,reddit,0,0.0034,0,False
+"had to skip work because of severe cogh, but watching the match on TV gives me chills",2023-09-06 00:00:00,Kolkata,cough,instagram,0,0.0008,0,True
+world cup fever has taken over Kolkata completely,2023-09-06 00:00:00,Kolkata,fever,instagram,0,0.0045,0,True
+"that new song is so sickk, on repeat all day",2023-09-06 00:00:00,Kolkata,sick,reddit,0,0.0079,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-06 00:00:00,Kolkata,headache,instagram,0,0.0033,0,False
+"I got fever watching this, that movie was so intense",2023-09-07 00:00:00,Kolkata,fever,reddit,0,0.0033,0,False
+her voice in that song gives me chillsa every time,2023-09-07 00:00:00,Kolkata,chills,twitter,0,0.0037,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-07 00:00:00,Kolkata,headache,reddit,0,0.0033,0,False
+world cup fever has taken over Kolkata completely,2023-09-07 00:00:00,Kolkata,fever,reddit,0,0.0045,0,True
+that horror movie gave me actual chills,2023-09-07 00:00:00,Kolkata,chills,twitter,0,0.004,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-07 00:00:00,Kolkata,nausea,instagram,0,0.005,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-07 00:00:00,Kolkata,rash,reddit,0,0.0026,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-07 00:00:00,Kolkata,headache,instagram,0,0.0034,0,False
+her voice in that song gives me chills every time,2023-09-08 00:00:00,Kolkata,chills,reddit,0,0.0037,0,True
+world cup fever has taken over Kolkata completely,2023-09-08 00:00:00,Kolkata,pain,instagram,0,0.0045,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-08 00:00:00,Kolkata,nausea,instagram,0,0.0034,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2023-09-08 00:00:00,Kolkata,loss of appetite,instagram,0,0.0053,0,True
+"sick burn dude, he did not see that coming",2023-09-08 00:00:00,Kolkata,sick,instagram,0,0.0045,0,True
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2023-09-08 00:00:00,Kolkata,fever,reddit,0,0.0009,0,True
+"missed work again because of muscle painn and joint pain, seems like half the neighborhood is down",2023-09-09 00:00:00,Kolkata,muscle pain,reddit,1,0.997,1,False
+that horror movie gave me actual chillsa,2023-09-09 00:00:00,Kolkata,chills,instagram,0,0.004,0,False
+dealing with the landlord is a total hedache,2023-09-09 00:00:00,Kolkata,headache,instagram,0,0.0049,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-09 00:00:00,Kolkata,fatigue,instagram,0,0.0026,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-09 00:00:00,Kolkata,sick,reddit,0,0.0046,0,False
+"I got fever watching this, that movie was so intense",2023-09-09 00:00:00,Kolkata,pain,instagram,0,0.0033,0,False
+gold fever swept the mining town in the story,2023-09-09 00:00:00,Kolkata,pain,reddit,0,0.0038,0,True
+this project has been such a headache all month,2023-09-09 00:00:00,Kolkata,headache,twitter,0,0.0052,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-09 00:00:00,Kolkata,cough,instagram,0,0.0012,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-09 00:00:00,Kolkata,cough,reddit,0,0.0039,0,False
+"I got fever watching this, that movie was so intense",2023-09-10 00:00:00,Kolkata,pain,reddit,0,0.0033,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-10 00:00:00,Kolkata,cough,instagram,0,0.0039,0,False
+"sickk burn dude, he did not see that coming",2023-09-10 00:00:00,Kolkata,sick,twitter,0,0.0067,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-10 00:00:00,Kolkata,nausea,twitter,0,0.0034,0,False
+dealing with the landlord is a total headach,2023-09-11 00:00:00,Kolkata,headache,instagram,0,0.0049,0,False
+traffic in Kolkata today was a real headache,2023-09-11 00:00:00,Kolkata,headache,instagram,0,0.0046,0,True
+world cup fever has taken over Kolkata completely,2023-09-11 00:00:00,Kolkata,pain,twitter,0,0.0045,0,True
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2023-09-11 00:00:00,Kolkata,fever,reddit,0,0.0009,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-11 00:00:00,Kolkata,fatigue,twitter,0,0.0022,0,True
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2023-09-11 00:00:00,Kolkata,body ache,instagram,0,0.0061,0,True
+dealing with the landlord is a total headache,2023-09-11 00:00:00,Kolkata,headache,twitter,0,0.0049,0,True
+"sick burn dude, he did not see that coming",2023-09-11 00:00:00,Kolkata,sick,reddit,0,0.0045,0,True
+"I got fever watching this, that movie was so intense",2023-09-11 00:00:00,Kolkata,fever,instagram,0,0.0033,0,False
+gold fever swept the mining town in the story,2023-09-12 00:00:00,Kolkata,pain,instagram,0,0.0038,0,True
+"world cup fever has hit me, but I also have a real sore throat and diarrhea",2023-09-12 00:00:00,Kolkata,diarrhea,reddit,0,0.0011,0,True
+"sick burn dude, he did not see that coming",2023-09-12 00:00:00,Kolkata,sick,instagram,0,0.0045,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-12 00:00:00,Kolkata,headache,twitter,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and couggh",2023-09-12 00:00:00,Kolkata,cough,instagram,0,0.0007,0,True
+her voice in that song gives me chills every time,2023-09-13 00:00:00,Kolkata,chills,instagram,0,0.0037,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-13 00:00:00,Kolkata,cough,twitter,0,0.0034,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-13 00:00:00,Kolkata,nausea,instagram,0,0.005,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-13 00:00:00,Kolkata,nausea,twitter,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-13 00:00:00,Kolkata,shortness of breath,instagram,0,0.0026,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2023-09-13 00:00:00,Kolkata,fatigue,twitter,0,0.0021,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-14 00:00:00,Kolkata,nausea,reddit,0,0.0033,0,False
+Bieber fever hit the whole school this week,2023-09-14 00:00:00,Kolkata,pain,twitter,0,0.0044,0,True
+this project has been such a headache all month,2023-09-14 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+"that new song is so sick, on repeat all day",2023-09-14 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+"mujhe bohot sore throat ho gaya hai, throat pain bhi hai aur cold bhi",2023-09-15 00:00:00,Kolkata,sore throat,reddit,1,0.9956,1,False
+gold fever swept the mining town in the story,2023-09-15 00:00:00,Kolkata,fever,twitter,0,0.0038,0,True
+Bieber fever hit the whole school this week,2023-09-15 00:00:00,Kolkata,pain,twitter,0,0.0044,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-15 00:00:00,Kolkata,headache,instagram,0,0.005,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2023-09-15 00:00:00,Kolkata,rash,instagram,0,0.0026,0,True
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2023-09-15 00:00:00,Kolkata,shortness of breath,instagram,0,0.0057,0,True
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2023-09-15 00:00:00,Kolkata,headache,reddit,0,0.0006,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-15 00:00:00,Kolkata,cough,reddit,0,0.0039,0,False
+her voice in that song gives me chils every time,2023-09-15 00:00:00,Kolkata,chills,instagram,0,0.0037,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2023-09-15 00:00:00,Kolkata,loss of appetite,reddit,0,0.0053,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-16 00:00:00,Kolkata,cough,twitter,0,0.0039,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-16 00:00:00,Kolkata,nausea,reddit,0,0.0034,0,False
+"sick burn dude, he did not see that coming",2023-09-16 00:00:00,Kolkata,sick,instagram,0,0.0045,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-16 00:00:00,Kolkata,nausea,instagram,0,0.0026,0,False
+traffic in Kolkata today was a real headache,2023-09-16 00:00:00,Kolkata,headache,twitter,0,0.0046,0,True
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2023-09-16 00:00:00,Kolkata,muscle pain,instagram,0,0.009,0,True
+"been in bed for two days straight with chills, worst I've felt in years",2023-09-17 00:00:00,Kolkata,chills,reddit,1,0.9947,1,False
+"world cup fever has hit me, but I also have a real sore throat and diarrhea",2023-09-17 00:00:00,Kolkata,diarrhea,instagram,0,0.0011,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-17 00:00:00,Kolkata,headache,instagram,0,0.005,0,False
+traffic in Kolkata today was a real headache,2023-09-17 00:00:00,Kolkata,headache,twitter,0,0.0046,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-17 00:00:00,Kolkata,headache,twitter,0,0.0034,0,False
+this project has been such a headache all month,2023-09-17 00:00:00,Kolkata,headache,reddit,0,0.0052,0,True
+"I got fever watching this, that movie was so intense",2023-09-17 00:00:00,Kolkata,pain,instagram,0,0.0033,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-17 00:00:00,Kolkata,sick,reddit,0,0.0046,0,False
+gold fever swept the mining town in the story,2023-09-17 00:00:00,Kolkata,fever,instagram,0,0.0038,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-18 00:00:00,Kolkata,cough,reddit,0,0.0034,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-18 00:00:00,Kolkata,nausea,instagram,0,0.0039,0,False
+that horror movie gave me actual chills,2023-09-18 00:00:00,Kolkata,chills,instagram,0,0.004,0,False
+Bieber fever hit the whole school this week,2023-09-18 00:00:00,Kolkata,pain,instagram,0,0.0044,0,True
+"that new song is so sick, on repeat all day",2023-09-18 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2023-09-18 00:00:00,Kolkata,nausea,instagram,0,0.0008,0,True
+"emergency room wait was 4 hours, doctor said lots of shortness of breath cases this week",2023-09-19 00:00:00,Kolkata,shortness of breath,instagram,1,0.9965,1,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-19 00:00:00,Kolkata,headache,reddit,0,0.0033,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2023-09-19 00:00:00,Kolkata,fatigue,instagram,0,0.0021,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2023-09-19 00:00:00,Kolkata,rash,twitter,0,0.0026,0,True
+world cup fever has taken over Kolkata completely,2023-09-19 00:00:00,Kolkata,pain,instagram,0,0.0045,0,True
+traffic in Kolkata today was a real headache,2023-09-19 00:00:00,Kolkata,headache,instagram,0,0.0046,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-19 00:00:00,Kolkata,fever,instagram,0,0.0026,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2023-09-19 00:00:00,Kolkata,chills,reddit,0,0.0012,0,True
+"I got fever watching this, that movie was so intense",2023-09-19 00:00:00,Kolkata,pain,instagram,0,0.0033,0,False
+that horror movie gave me actual chills,2023-09-19 00:00:00,Kolkata,chills,reddit,0,0.004,0,False
+"mujhe bohot headache ho gaya hai, throat pain bhi hai aur cold bhi",2023-09-20 00:00:00,Kolkata,headache,instagram,1,0.9947,1,False
+"been in bed for two days straight with shortness of breath, worst I've felt in years",2023-09-20 00:00:00,Kolkata,shortness of breath,twitter,1,0.9966,1,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-20 00:00:00,Kolkata,sick,twitter,0,0.0046,0,False
+"that new song is so sick, on repeat all day",2023-09-20 00:00:00,Kolkata,sick,instagram,0,0.0039,0,False
+world cup fever has taken over Kolkata completely,2023-09-20 00:00:00,Kolkata,fever,twitter,0,0.0045,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-20 00:00:00,Kolkata,headache,twitter,0,0.0034,0,False
+gold fever swept the mining town in the story,2023-09-20 00:00:00,Kolkata,fever,instagram,0,0.0038,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-20 00:00:00,Kolkata,cough,instagram,0,0.0039,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-20 00:00:00,Kolkata,fever,reddit,0,0.0041,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-21 00:00:00,Kolkata,cough,reddit,0,0.005,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-21 00:00:00,Kolkata,nausea,reddit,0,0.0034,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-21 00:00:00,Kolkata,headache,twitter,0,0.0026,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2023-09-21 00:00:00,Kolkata,muscle pain,twitter,0,0.0093,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-21 00:00:00,Kolkata,fatigue,twitter,0,0.0022,0,True
+horror film dekh ke chills aa gaye boss,2023-09-21 00:00:00,Kolkata,chills,instagram,0,0.0044,0,True
+"emergency room wait was 4 hours, doctor said lots of fatigue cases this week",2023-09-22 00:00:00,Kolkata,fatigue,instagram,1,0.9972,1,False
+nauseating how bad this new policy in Kolkata is,2023-09-22 00:00:00,Kolkata,headache,instagram,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-22 00:00:00,Kolkata,headache,reddit,0,0.0026,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-22 00:00:00,Kolkata,nausea,instagram,0,0.0034,0,False
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2023-09-22 00:00:00,Kolkata,diarrhea,instagram,0,0.0011,0,True
+"world cup fever has hit me, but I also have a real sore throat and diarrhea",2023-09-22 00:00:00,Kolkata,diarrhea,twitter,0,0.0011,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-22 00:00:00,Kolkata,pain,twitter,0,0.0041,0,True
+"had to skip work because of severe vomitingg, but watching the match on TV gives me chills",2023-09-22 00:00:00,Kolkata,vomiting,twitter,0,0.0008,0,True
+"sick burn dude, he did not see that coming",2023-09-22 00:00:00,Kolkata,sick,instagram,0,0.0045,0,True
+horror film dekh ke chills aa gaye boss,2023-09-23 00:00:00,Kolkata,chills,twitter,0,0.0044,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-23 00:00:00,Kolkata,cough,instagram,0,0.0034,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-23 00:00:00,Kolkata,sick,instagram,0,0.0046,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-23 00:00:00,Kolkata,nausea,instagram,0,0.0033,0,False
+"kya sickk beat hai bhai, loop pe chal raha hai",2023-09-23 00:00:00,Kolkata,sick,twitter,0,0.0065,0,False
+this project has been such a headache all month,2023-09-23 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-24 00:00:00,Kolkata,fever,twitter,0,0.0041,0,True
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2023-09-24 00:00:00,Kolkata,diarrhea,reddit,0,0.0011,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-24 00:00:00,Kolkata,headache,reddit,0,0.005,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2023-09-24 00:00:00,Kolkata,rash,instagram,0,0.002,0,True
+"joints hurt so bad, running high rash for 4 days now",2023-09-25 00:00:00,Kolkata,rash,instagram,1,0.9978,1,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-25 00:00:00,Kolkata,sick,twitter,0,0.0046,0,False
+horror film dekh ke chills aa gaye boss,2023-09-25 00:00:00,Kolkata,chills,instagram,0,0.0044,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2023-09-25 00:00:00,Kolkata,sick,twitter,0,0.0065,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-25 00:00:00,Kolkata,fever,instagram,0,0.0041,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-25 00:00:00,Kolkata,chills,instagram,0,0.0026,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2023-09-25 00:00:00,Kolkata,rash,reddit,0,0.0026,0,True
+world cup fever has taken over Kolkata completely,2023-09-25 00:00:00,Kolkata,pain,reddit,0,0.0045,0,True
+this project has been such a headache all month,2023-09-25 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+this project has been such a hedache all month,2023-09-26 00:00:00,Kolkata,headache,twitter,0,0.0052,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-26 00:00:00,Kolkata,sore throat,twitter,0,0.0026,0,False
+horror film dekh ke chillss aa gaye boss,2023-09-26 00:00:00,Kolkata,chills,reddit,0,0.0044,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-26 00:00:00,Kolkata,headache,reddit,0,0.0039,0,False
+this project has been such a headache all month,2023-09-26 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+"had to skip work because of severe headach, but watching the match on TV gives me chills",2023-09-26 00:00:00,Kolkata,headache,twitter,0,0.0008,0,True
+"had to skip work because of severe sore throatt, but watching the match on TV gives me chills",2023-09-26 00:00:00,Kolkata,sore throat,reddit,0,0.0014,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2023-09-27 00:00:00,Kolkata,body ache,reddit,0,0.0045,0,True
+that horror movie gave me actual chills,2023-09-27 00:00:00,Kolkata,chills,instagram,0,0.004,0,False
+Bieber fever hit the whole school this week,2023-09-27 00:00:00,Kolkata,pain,reddit,0,0.0044,0,True
+her voice in that song gives me chills every time,2023-09-27 00:00:00,Kolkata,chills,twitter,0,0.0037,0,True
+"local clinic is packed today, lots of dengue-like symptoms and body ache going around Kolkata",2023-09-28 00:00:00,Kolkata,body ache,twitter,1,0.998,1,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2023-09-28 00:00:00,Kolkata,fever,instagram,0,0.0009,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-28 00:00:00,Kolkata,diarrhea,instagram,0,0.0026,0,False
+"that new song is so sick, on repeat all day",2023-09-28 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-28 00:00:00,Kolkata,cough,instagram,0,0.0039,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-28 00:00:00,Kolkata,pain,instagram,0,0.0041,0,True
+gold fever swept the mining town in the story,2023-09-28 00:00:00,Kolkata,fever,instagram,0,0.0038,0,True
+world cup fever has taken over Kolkata completely,2023-09-28 00:00:00,Kolkata,fever,reddit,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2023-09-28 00:00:00,Kolkata,nausea,reddit,0,0.0008,0,True
+her voice in that song gives me chils every time,2023-09-28 00:00:00,Kolkata,chills,instagram,0,0.0037,0,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2023-09-29 00:00:00,Kolkata,fever,reddit,0,0.0009,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-29 00:00:00,Kolkata,sick,twitter,0,0.0046,0,False
+traffic in Kolkata today was a real headeche,2023-09-29 00:00:00,Kolkata,headache,twitter,0,0.0046,0,False
+horror film dekh ke chills aa gaye boss,2023-09-29 00:00:00,Kolkata,chills,instagram,0,0.0044,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-29 00:00:00,Kolkata,headache,instagram,0,0.0026,0,False
+gold fever swept the mining town in the story,2023-09-30 00:00:00,Kolkata,fever,instagram,0,0.0038,0,True
+"I got fever watching this, that movie was so intense",2023-09-30 00:00:00,Kolkata,fever,twitter,0,0.0033,0,False
+Bieber fever hit the whole school this week,2023-09-30 00:00:00,Kolkata,pain,reddit,0,0.0044,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-30 00:00:00,Kolkata,headache,reddit,0,0.0039,0,False
+traffic in Kolkata today was a real headeche,2023-09-30 00:00:00,Kolkata,headache,twitter,0,0.0046,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-30 00:00:00,Kolkata,cough,reddit,0,0.0034,0,False
+nauseaating how bad this new policy in Kolkata is,2023-09-30 00:00:00,Kolkata,nausea,instagram,0,0.0069,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-30 00:00:00,Kolkata,sore throat,instagram,0,0.0026,0,False
+world cup fever has taken over Kolkata completely,2023-09-01 00:00:00,Kolkata,fever,instagram,0,0.0016,0,True
+Bieber fever hit the whole school this week,2023-09-01 00:00:00,Kolkata,fever,twitter,0,0.0043,0,True
+"had to skip work because of severe rashh, but watching the match on TV gives me chills",2023-09-01 00:00:00,Kolkata,rash,twitter,0,0.0008,0,True
+"that new song is so sick, on repeat all day",2023-09-01 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-02 00:00:00,Kolkata,nausea,instagram,0,0.0031,0,False
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2023-09-02 00:00:00,Kolkata,shortness of breath,twitter,0,0.0054,0,True
+Bieber fever hit the whole school this week,2023-09-02 00:00:00,Kolkata,fever,instagram,0,0.0043,0,True
+gold fever swept the mining town in the story,2023-09-02 00:00:00,Kolkata,pain,twitter,0,0.0036,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-02 00:00:00,Kolkata,fatigue,reddit,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-03 00:00:00,Kolkata,vomiting,twitter,0,0.0025,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-03 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-03 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-03 00:00:00,Kolkata,sick,twitter,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-04 00:00:00,Kolkata,pain,instagram,0,0.0039,0,True
+"sick burn dude, he did not see that coming",2023-09-04 00:00:00,Kolkata,sick,instagram,0,0.0043,0,True
+this project has been such a headache all month,2023-09-04 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-04 00:00:00,Kolkata,headache,instagram,0,0.0046,0,False
+world cup fever has taken over Kolkata completely,2023-09-04 00:00:00,Kolkata,fever,instagram,0,0.0016,0,True
+"I got fever watching this, that movie was so intense",2023-09-04 00:00:00,Kolkata,pain,twitter,0,0.0032,0,False
+"so many people at work have fever this week, feels like something is going around",2023-09-05 00:00:00,Kolkata,fever,reddit,1,0.9951,1,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2023-09-05 00:00:00,Kolkata,headache,reddit,0,0.0006,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-05 00:00:00,Kolkata,loss of appetite,reddit,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2023-09-05 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-05 00:00:00,Kolkata,headache,reddit,0,0.0031,0,False
+this project has been such a headache all month,2023-09-05 00:00:00,Kolkata,headache,twitter,0,0.0052,0,True
+Bieber fever hit the whole school this week,2023-09-05 00:00:00,Kolkata,pain,reddit,0,0.0043,0,True
+"I got fever watching this, that movie was so intense",2023-09-05 00:00:00,Kolkata,pain,reddit,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-05 00:00:00,Kolkata,headache,reddit,0,0.0038,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2023-09-05 00:00:00,Kolkata,rash,reddit,0,0.0025,0,True
+that horror movie gave me actual chills,2023-09-05 00:00:00,Kolkata,chills,reddit,0,0.0037,0,False
+horror film dekh ke chills aa gaye boss,2023-09-06 00:00:00,Kolkata,chills,reddit,0,0.0042,0,True
+dealing with the landlord is a total headache,2023-09-06 00:00:00,Kolkata,headache,twitter,0,0.005,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-06 00:00:00,Kolkata,cough,instagram,0,0.0031,0,False
+gold fever swept the mining town in the story,2023-09-06 00:00:00,Kolkata,fever,instagram,0,0.0036,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-06 00:00:00,Kolkata,headache,twitter,0,0.0038,0,False
+politicians telling lies is giving me a hedache in Kolkata,2023-09-06 00:00:00,Kolkata,headache,twitter,0,0.0032,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-06 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+that horror movie gave me actual chils,2023-09-07 00:00:00,Kolkata,chills,twitter,0,0.0037,0,False
+dealing with the landlord is a total headache,2023-09-07 00:00:00,Kolkata,headache,instagram,0,0.005,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-07 00:00:00,Kolkata,headache,reddit,0,0.0031,0,False
+her voice in that song gives me chills every time,2023-09-07 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and cough",2023-09-07 00:00:00,Kolkata,cough,twitter,0,0.0006,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-08 00:00:00,Kolkata,cough,reddit,0,0.0038,0,False
+"that new song is so sick, on repeat all day",2023-09-08 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-08 00:00:00,Kolkata,fever,twitter,0,0.0039,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-08 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+anyone else's kid coming home from school with headache? ours has had it 3 days,2023-09-09 00:00:00,Kolkata,headache,reddit,1,0.9941,1,False
+"my whole family caught something, mainly severe body ache and rash, hope it's not serious",2023-09-09 00:00:00,Kolkata,body ache,twitter,1,0.9973,1,False
+nauseating how bad this new policy in Kolkata is,2023-09-09 00:00:00,Kolkata,nausea,instagram,0,0.0038,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-09 00:00:00,Kolkata,vomiting,reddit,0,0.0025,0,False
+Bieber fever hit the whole school this week,2023-09-09 00:00:00,Kolkata,pain,reddit,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-09 00:00:00,Kolkata,sick,instagram,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-09 00:00:00,Kolkata,fever,instagram,0,0.0039,0,True
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2023-09-09 00:00:00,Kolkata,nausea,instagram,0,0.0012,0,True
+"poora body ache ho raha hai aur muscle pain bhi hai, lagta hai dengue hai",2023-09-10 00:00:00,Kolkata,muscle pain,twitter,1,0.9988,1,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-10 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+gold fevera swept the mining town in the story,2023-09-10 00:00:00,Kolkata,fever,twitter,0,0.0036,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-10 00:00:00,Kolkata,muscle pain,reddit,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-10 00:00:00,Kolkata,headache,twitter,0,0.0031,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2023-09-10 00:00:00,Kolkata,chills,instagram,0,0.0012,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2023-09-10 00:00:00,Kolkata,rash,reddit,0,0.0017,0,True
+her voice in that song gives me chills every time,2023-09-10 00:00:00,Kolkata,chills,instagram,0,0.0035,0,True
+"I got fever watching this, that movie was so intense",2023-09-11 00:00:00,Kolkata,pain,reddit,0,0.0032,0,False
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2023-09-11 00:00:00,Kolkata,nausea,reddit,0,0.0012,0,True
+horror film dekh ke chills aa gaye boss,2023-09-11 00:00:00,Kolkata,chills,twitter,0,0.0042,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-11 00:00:00,Kolkata,pain,instagram,0,0.0039,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-11 00:00:00,Kolkata,cough,instagram,0,0.0031,0,False
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-12 00:00:00,Kolkata,cough,instagram,0,0.0012,0,True
+gold fever swept the mining town in the story,2023-09-12 00:00:00,Kolkata,fever,instagram,0,0.0036,0,True
+that horror movie gave me actual chills,2023-09-12 00:00:00,Kolkata,chills,twitter,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-12 00:00:00,Kolkata,nausea,reddit,0,0.0031,0,False
+nauseousting how bad this new policy in Kolkata is,2023-09-13 00:00:00,Kolkata,nausea,reddit,0,0.0068,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-13 00:00:00,Kolkata,sick,instagram,0,0.0045,0,False
+"sick burn dude, he did not see that coming",2023-09-13 00:00:00,Kolkata,sick,reddit,0,0.0043,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-13 00:00:00,Kolkata,headache,twitter,0,0.0038,0,False
+Bieber fever hit the whole school this week,2023-09-14 00:00:00,Kolkata,pain,instagram,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-14 00:00:00,Kolkata,body ache,instagram,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-14 00:00:00,Kolkata,cough,twitter,0,0.0031,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-14 00:00:00,Kolkata,nausea,reddit,0,0.0046,0,False
+mumbai local me travel karna is a severe headache,2023-09-14 00:00:00,Kolkata,headache,twitter,0,0.0055,0,False
+"I got fevera watching this, that movie was so intense",2023-09-15 00:00:00,Kolkata,fever,instagram,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-15 00:00:00,Kolkata,headache,reddit,0,0.0038,0,False
+"that new song is so sick, on repeat all day",2023-09-15 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-15 00:00:00,Kolkata,headache,instagram,0,0.0031,0,False
+her voice in that song gives me chills every time,2023-09-15 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-15 00:00:00,Kolkata,sick,twitter,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetite",2023-09-16 00:00:00,Kolkata,loss of appetite,instagram,0,0.003,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2023-09-16 00:00:00,Kolkata,body ache,twitter,0,0.0037,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-16 00:00:00,Kolkata,cough,reddit,0,0.0038,0,False
+gold fever swept the mining town in the story,2023-09-16 00:00:00,Kolkata,pain,instagram,0,0.0036,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-16 00:00:00,Kolkata,fever,instagram,0,0.0025,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-16 00:00:00,Kolkata,cough,reddit,0,0.0032,0,False
+"that new song is so sick, on repeat all day",2023-09-16 00:00:00,Kolkata,sick,instagram,0,0.0039,0,False
+"my whole family caught something, mainly severe nauseous and rash, hope it's not serious",2023-09-17 00:00:00,Kolkata,nausea,twitter,1,0.9961,1,False
+"joints hurt so bad, running high loss of appetite for 4 days now",2023-09-17 00:00:00,Kolkata,loss of appetite,instagram,1,0.9968,1,False
+gale me kharas hai aur mild cough lag raha hai,2023-09-17 00:00:00,Kolkata,cough,twitter,1,0.9952,1,False
+"I got fever watching this, that movie was so intense",2023-09-17 00:00:00,Kolkata,fever,twitter,0,0.0032,0,False
+mumbai local me travel karna is a severe headache,2023-09-17 00:00:00,Kolkata,headache,twitter,0,0.0055,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-17 00:00:00,Kolkata,nausea,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2023-09-17 00:00:00,Kolkata,headache,reddit,0,0.005,0,True
+"oh great, another 'headach' of a Monday in Kolkata",2023-09-17 00:00:00,Kolkata,headache,twitter,0,0.0076,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-17 00:00:00,Kolkata,chills,reddit,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-17 00:00:00,Kolkata,cough,instagram,0,0.0031,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-17 00:00:00,Kolkata,nausea,reddit,0,0.0038,0,False
+gold fever swept the mining town in the story,2023-09-17 00:00:00,Kolkata,pain,instagram,0,0.0036,0,True
+gold fevera swept the mining town in the story,2023-09-17 00:00:00,Kolkata,fever,instagram,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2023-09-18 00:00:00,Kolkata,sick,instagram,0,0.0043,0,True
+nauseousting how bad this new policy in Kolkata is,2023-09-18 00:00:00,Kolkata,nausea,twitter,0,0.0068,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-18 00:00:00,Kolkata,cough,reddit,0,0.0038,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2023-09-18 00:00:00,Kolkata,sore throat,instagram,0,0.0017,0,True
+mumbai local me travel karna is a severe headache,2023-09-18 00:00:00,Kolkata,headache,instagram,0,0.0055,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-19 00:00:00,Kolkata,fatigue,reddit,0,0.0025,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-19 00:00:00,Kolkata,pain,reddit,0,0.0039,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-19 00:00:00,Kolkata,sick,instagram,0,0.0045,0,False
+horror film dekh ke chills aa gaye boss,2023-09-19 00:00:00,Kolkata,chills,instagram,0,0.0042,0,True
+that horror movie gave me actual chills,2023-09-19 00:00:00,Kolkata,chills,instagram,0,0.0037,0,False
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2023-09-19 00:00:00,Kolkata,nausea,twitter,0,0.0012,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-19 00:00:00,Kolkata,fatigue,reddit,0,0.0042,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-19 00:00:00,Kolkata,nausea,twitter,0,0.0031,0,False
+dealing with the landlord is a total headache,2023-09-20 00:00:00,Kolkata,headache,twitter,0,0.005,0,True
+traffic in Kolkata today was a real headache,2023-09-20 00:00:00,Kolkata,headache,twitter,0,0.0043,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-20 00:00:00,Kolkata,cough,reddit,0,0.0031,0,False
+mumbai local me travel karna is a severe headache,2023-09-21 00:00:00,Kolkata,headache,instagram,0,0.0055,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-21 00:00:00,Kolkata,nausea,instagram,0,0.0031,0,False
+gold fever swept the mining town in the story,2023-09-21 00:00:00,Kolkata,fever,twitter,0,0.0036,0,True
+her voice in that song gives me chills every time,2023-09-21 00:00:00,Kolkata,chills,twitter,0,0.0035,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-21 00:00:00,Kolkata,headache,twitter,0,0.0032,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-21 00:00:00,Kolkata,sick,twitter,0,0.0045,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-21 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+"I got fever watching this, that movie was so intense",2023-09-22 00:00:00,Kolkata,fever,twitter,0,0.0032,0,False
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2023-09-22 00:00:00,Kolkata,muscle pain,twitter,0,0.0084,0,True
+gold fever swept the mining town in the story,2023-09-22 00:00:00,Kolkata,pain,reddit,0,0.0036,0,True
+Bieber fever hit the whole school this week,2023-09-22 00:00:00,Kolkata,pain,instagram,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-22 00:00:00,Kolkata,headache,instagram,0,0.0025,0,False
+dealing with the landlord is a total headache,2023-09-22 00:00:00,Kolkata,headache,twitter,0,0.005,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-23 00:00:00,Kolkata,nausea,reddit,0,0.0031,0,False
+"that new song is so sickk, on repeat all day",2023-09-23 00:00:00,Kolkata,sick,instagram,0,0.0077,0,False
+"that new song is so sick, on repeat all day",2023-09-23 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+"I got fever watching this, that movie was so intense",2023-09-23 00:00:00,Kolkata,pain,reddit,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and chills",2023-09-23 00:00:00,Kolkata,chills,instagram,0,0.0011,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-23 00:00:00,Kolkata,headache,twitter,0,0.0046,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-24 00:00:00,Kolkata,loss of appetite,twitter,0,0.0025,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-24 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-24 00:00:00,Kolkata,cough,reddit,0,0.0032,0,False
+world cup feever has taken over Kolkata completely,2023-09-24 00:00:00,Kolkata,fever,twitter,0,0.0016,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-24 00:00:00,Kolkata,fever,reddit,0,0.0039,0,True
+traffic in Kolkata today was a real headache,2023-09-24 00:00:00,Kolkata,headache,instagram,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2023-09-24 00:00:00,Kolkata,shortness of breath,instagram,0,0.0044,0,True
+"aaj office nahi jaa paunga, severe feever aur fatigue hai yaar",2023-09-25 00:00:00,Kolkata,fever,twitter,1,0.9952,1,False
+world cup feverr has taken over Kolkata completely,2023-09-25 00:00:00,Kolkata,fever,instagram,0,0.0016,0,True
+her voice in that song gives me chills every time,2023-09-25 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-25 00:00:00,Kolkata,fever,instagram,0,0.0039,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-25 00:00:00,Kolkata,headache,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2023-09-25 00:00:00,Kolkata,headache,instagram,0,0.005,0,True
+horror film dekh ke chillss aa gaye boss,2023-09-25 00:00:00,Kolkata,chills,reddit,0,0.0042,0,False
+"sick burn dude, he did not see that coming",2023-09-25 00:00:00,Kolkata,sick,reddit,0,0.0043,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-25 00:00:00,Kolkata,nausea,twitter,0,0.0038,0,False
+anyone else's kid coming home from school with shortness of breathh? ours has had it 3 days,2023-09-26 00:00:00,Kolkata,shortness of breath,twitter,1,0.9961,1,False
+"sick burn dude, he did not see that coming",2023-09-26 00:00:00,Kolkata,sick,twitter,0,0.0043,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-26 00:00:00,Kolkata,headache,reddit,0,0.0038,0,False
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-26 00:00:00,Kolkata,cough,twitter,0,0.0012,0,True
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2023-09-26 00:00:00,Kolkata,body ache,reddit,0,0.0055,0,True
+Bieber fever hit the whole school this week,2023-09-26 00:00:00,Kolkata,pain,instagram,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-26 00:00:00,Kolkata,sick,reddit,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-26 00:00:00,Kolkata,fever,instagram,0,0.0039,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-26 00:00:00,Kolkata,headache,twitter,0,0.0031,0,False
+gold fever swept the mining town in the story,2023-09-26 00:00:00,Kolkata,pain,twitter,0,0.0036,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-27 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+gold fever swept the mining town in the story,2023-09-27 00:00:00,Kolkata,pain,instagram,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2023-09-27 00:00:00,Kolkata,headache,reddit,0,0.0055,0,False
+"that new song is so sick, on repeat all day",2023-09-27 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+that horror movie gave me actual chills,2023-09-27 00:00:00,Kolkata,chills,instagram,0,0.0037,0,False
+her voice in that song gives me chills every time,2023-09-27 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-27 00:00:00,Kolkata,headache,reddit,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-27 00:00:00,Kolkata,cough,twitter,0,0.0038,0,False
+anyone else's kid coming home from school with shortness of breath? ours has had it 3 days,2023-09-28 00:00:00,Kolkata,shortness of breath,twitter,1,0.9964,1,False
+world cup fever has taken over Kolkata completely,2023-09-28 00:00:00,Kolkata,pain,twitter,0,0.0016,0,True
+"sick burn dude, he did not see that coming",2023-09-28 00:00:00,Kolkata,sick,twitter,0,0.0043,0,True
+Bieber fever hit the whole school this week,2023-09-28 00:00:00,Kolkata,pain,twitter,0,0.0043,0,True
+horror film dekh ke chills aa gaye boss,2023-09-28 00:00:00,Kolkata,chills,twitter,0,0.0042,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2023-09-28 00:00:00,Kolkata,fever,reddit,0,0.0006,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-28 00:00:00,Kolkata,cough,instagram,0,0.0038,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-28 00:00:00,Kolkata,nausea,twitter,0,0.0046,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-29 00:00:00,Kolkata,nausea,reddit,0,0.0046,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-29 00:00:00,Kolkata,headache,twitter,0,0.0031,0,False
+this project has been such a headache all month,2023-09-29 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-29 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+"that new song is so sick, on repeat all day",2023-09-29 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+gold fever swept the mining town in the story,2023-09-29 00:00:00,Kolkata,fever,twitter,0,0.0036,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-30 00:00:00,Kolkata,headache,instagram,0,0.0038,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-30 00:00:00,Kolkata,pain,reddit,0,0.0039,0,True
+that horror movie gave me actual chills,2023-09-30 00:00:00,Kolkata,chills,twitter,0,0.0037,0,False
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2023-09-01 00:00:00,Kolkata,muscle pain,twitter,0,0.0084,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-01 00:00:00,Kolkata,nausea,twitter,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-01 00:00:00,Kolkata,headache,twitter,0,0.0038,0,False
+Bieber fever hit the whole school this week,2023-09-01 00:00:00,Kolkata,pain,twitter,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-01 00:00:00,Kolkata,chills,reddit,0,0.0025,0,False
+gold fever swept the mining town in the story,2023-09-01 00:00:00,Kolkata,pain,reddit,0,0.0036,0,True
+world cup fever has taken over Kolkata completely,2023-09-02 00:00:00,Kolkata,fever,instagram,0,0.0016,0,True
+Bieber fever hit the whole school this week,2023-09-02 00:00:00,Kolkata,fever,twitter,0,0.0043,0,True
+"had to skip work because of severe rashh, but watching the match on TV gives me chills",2023-09-02 00:00:00,Kolkata,rash,twitter,0,0.0008,0,True
+"that new song is so sick, on repeat all day",2023-09-02 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-03 00:00:00,Kolkata,nausea,instagram,0,0.0031,0,False
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2023-09-03 00:00:00,Kolkata,shortness of breath,twitter,0,0.0054,0,True
+Bieber fever hit the whole school this week,2023-09-03 00:00:00,Kolkata,fever,instagram,0,0.0043,0,True
+gold fever swept the mining town in the story,2023-09-03 00:00:00,Kolkata,pain,twitter,0,0.0036,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-03 00:00:00,Kolkata,fatigue,reddit,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-04 00:00:00,Kolkata,vomiting,twitter,0,0.0025,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-04 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-04 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-04 00:00:00,Kolkata,sick,twitter,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-05 00:00:00,Kolkata,pain,instagram,0,0.0039,0,True
+"sick burn dude, he did not see that coming",2023-09-05 00:00:00,Kolkata,sick,instagram,0,0.0043,0,True
+this project has been such a headache all month,2023-09-05 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-05 00:00:00,Kolkata,headache,instagram,0,0.0046,0,False
+world cup fever has taken over Kolkata completely,2023-09-05 00:00:00,Kolkata,fever,instagram,0,0.0016,0,True
+"I got fever watching this, that movie was so intense",2023-09-05 00:00:00,Kolkata,pain,twitter,0,0.0032,0,False
+"so many people at work have fever this week, feels like something is going around",2023-09-06 00:00:00,Kolkata,fever,reddit,1,0.9951,1,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2023-09-06 00:00:00,Kolkata,headache,reddit,0,0.0006,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-06 00:00:00,Kolkata,loss of appetite,reddit,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2023-09-06 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-06 00:00:00,Kolkata,headache,reddit,0,0.0031,0,False
+this project has been such a headache all month,2023-09-06 00:00:00,Kolkata,headache,twitter,0,0.0052,0,True
+Bieber fever hit the whole school this week,2023-09-06 00:00:00,Kolkata,pain,reddit,0,0.0043,0,True
+"I got fever watching this, that movie was so intense",2023-09-06 00:00:00,Kolkata,pain,reddit,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-06 00:00:00,Kolkata,headache,reddit,0,0.0038,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2023-09-06 00:00:00,Kolkata,rash,reddit,0,0.0025,0,True
+that horror movie gave me actual chills,2023-09-06 00:00:00,Kolkata,chills,reddit,0,0.0037,0,False
+horror film dekh ke chills aa gaye boss,2023-09-07 00:00:00,Kolkata,chills,reddit,0,0.0042,0,True
+dealing with the landlord is a total headache,2023-09-07 00:00:00,Kolkata,headache,twitter,0,0.005,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-07 00:00:00,Kolkata,cough,instagram,0,0.0031,0,False
+gold fever swept the mining town in the story,2023-09-07 00:00:00,Kolkata,fever,instagram,0,0.0036,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-07 00:00:00,Kolkata,headache,twitter,0,0.0038,0,False
+politicians telling lies is giving me a hedache in Kolkata,2023-09-07 00:00:00,Kolkata,headache,twitter,0,0.0032,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-07 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+that horror movie gave me actual chils,2023-09-08 00:00:00,Kolkata,chills,twitter,0,0.0037,0,False
+dealing with the landlord is a total headache,2023-09-08 00:00:00,Kolkata,headache,instagram,0,0.005,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-08 00:00:00,Kolkata,headache,reddit,0,0.0031,0,False
+her voice in that song gives me chills every time,2023-09-08 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and cough",2023-09-08 00:00:00,Kolkata,cough,twitter,0,0.0006,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-09 00:00:00,Kolkata,cough,reddit,0,0.0038,0,False
+"that new song is so sick, on repeat all day",2023-09-09 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-09 00:00:00,Kolkata,fever,twitter,0,0.0039,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-09 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+anyone else's kid coming home from school with headache? ours has had it 3 days,2023-09-10 00:00:00,Kolkata,headache,reddit,1,0.9941,1,False
+"my whole family caught something, mainly severe body ache and rash, hope it's not serious",2023-09-10 00:00:00,Kolkata,body ache,twitter,1,0.9973,1,False
+nauseating how bad this new policy in Kolkata is,2023-09-10 00:00:00,Kolkata,nausea,instagram,0,0.0038,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-10 00:00:00,Kolkata,vomiting,reddit,0,0.0025,0,False
+Bieber fever hit the whole school this week,2023-09-10 00:00:00,Kolkata,pain,reddit,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-10 00:00:00,Kolkata,sick,instagram,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-10 00:00:00,Kolkata,fever,instagram,0,0.0039,0,True
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2023-09-10 00:00:00,Kolkata,nausea,instagram,0,0.0012,0,True
+"poora body ache ho raha hai aur muscle pain bhi hai, lagta hai dengue hai",2023-09-11 00:00:00,Kolkata,muscle pain,twitter,1,0.9988,1,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-11 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+gold fevera swept the mining town in the story,2023-09-11 00:00:00,Kolkata,fever,twitter,0,0.0036,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-11 00:00:00,Kolkata,muscle pain,reddit,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-11 00:00:00,Kolkata,headache,twitter,0,0.0031,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2023-09-11 00:00:00,Kolkata,chills,instagram,0,0.0012,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2023-09-11 00:00:00,Kolkata,rash,reddit,0,0.0017,0,True
+her voice in that song gives me chills every time,2023-09-11 00:00:00,Kolkata,chills,instagram,0,0.0035,0,True
+"I got fever watching this, that movie was so intense",2023-09-12 00:00:00,Kolkata,pain,reddit,0,0.0032,0,False
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2023-09-12 00:00:00,Kolkata,nausea,reddit,0,0.0012,0,True
+horror film dekh ke chills aa gaye boss,2023-09-12 00:00:00,Kolkata,chills,twitter,0,0.0042,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-12 00:00:00,Kolkata,pain,instagram,0,0.0039,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-12 00:00:00,Kolkata,cough,instagram,0,0.0031,0,False
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-13 00:00:00,Kolkata,cough,instagram,0,0.0012,0,True
+gold fever swept the mining town in the story,2023-09-13 00:00:00,Kolkata,fever,instagram,0,0.0036,0,True
+that horror movie gave me actual chills,2023-09-13 00:00:00,Kolkata,chills,twitter,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-13 00:00:00,Kolkata,nausea,reddit,0,0.0031,0,False
+nauseousting how bad this new policy in Kolkata is,2023-09-14 00:00:00,Kolkata,nausea,reddit,0,0.0068,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-14 00:00:00,Kolkata,sick,instagram,0,0.0045,0,False
+"sick burn dude, he did not see that coming",2023-09-14 00:00:00,Kolkata,sick,reddit,0,0.0043,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-14 00:00:00,Kolkata,headache,twitter,0,0.0038,0,False
+Bieber fever hit the whole school this week,2023-09-15 00:00:00,Kolkata,pain,instagram,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-15 00:00:00,Kolkata,body ache,instagram,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-15 00:00:00,Kolkata,cough,twitter,0,0.0031,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-15 00:00:00,Kolkata,nausea,reddit,0,0.0046,0,False
+mumbai local me travel karna is a severe headache,2023-09-15 00:00:00,Kolkata,headache,twitter,0,0.0055,0,False
+"I got fevera watching this, that movie was so intense",2023-09-16 00:00:00,Kolkata,fever,instagram,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-16 00:00:00,Kolkata,headache,reddit,0,0.0038,0,False
+"that new song is so sick, on repeat all day",2023-09-16 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-16 00:00:00,Kolkata,headache,instagram,0,0.0031,0,False
+her voice in that song gives me chills every time,2023-09-16 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-16 00:00:00,Kolkata,sick,twitter,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetite",2023-09-17 00:00:00,Kolkata,loss of appetite,instagram,0,0.003,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2023-09-17 00:00:00,Kolkata,body ache,twitter,0,0.0037,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-17 00:00:00,Kolkata,cough,reddit,0,0.0038,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-17 00:00:00,Kolkata,fever,instagram,0,0.0025,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-17 00:00:00,Kolkata,cough,reddit,0,0.0032,0,False
+"that new song is so sick, on repeat all day",2023-09-17 00:00:00,Kolkata,sick,instagram,0,0.0039,0,False
+"my whole family caught something, mainly severe nauseous and rash, hope it's not serious",2023-09-18 00:00:00,Kolkata,nausea,twitter,1,0.9961,1,False
+"joints hurt so bad, running high loss of appetite for 4 days now",2023-09-18 00:00:00,Kolkata,loss of appetite,instagram,1,0.9968,1,False
+gale me kharas hai aur mild cough lag raha hai,2023-09-18 00:00:00,Kolkata,cough,twitter,1,0.9952,1,False
+"I got fever watching this, that movie was so intense",2023-09-18 00:00:00,Kolkata,fever,twitter,0,0.0032,0,False
+mumbai local me travel karna is a severe headache,2023-09-18 00:00:00,Kolkata,headache,twitter,0,0.0055,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-18 00:00:00,Kolkata,nausea,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2023-09-18 00:00:00,Kolkata,headache,reddit,0,0.005,0,True
+"oh great, another 'headach' of a Monday in Kolkata",2023-09-18 00:00:00,Kolkata,headache,twitter,0,0.0076,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-18 00:00:00,Kolkata,chills,reddit,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-18 00:00:00,Kolkata,cough,instagram,0,0.0031,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-18 00:00:00,Kolkata,nausea,reddit,0,0.0038,0,False
+gold fever swept the mining town in the story,2023-09-18 00:00:00,Kolkata,pain,instagram,0,0.0036,0,True
+gold fevera swept the mining town in the story,2023-09-18 00:00:00,Kolkata,fever,instagram,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2023-09-19 00:00:00,Kolkata,sick,instagram,0,0.0043,0,True
+nauseousting how bad this new policy in Kolkata is,2023-09-19 00:00:00,Kolkata,nausea,twitter,0,0.0068,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-19 00:00:00,Kolkata,cough,reddit,0,0.0038,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2023-09-19 00:00:00,Kolkata,sore throat,instagram,0,0.0017,0,True
+mumbai local me travel karna is a severe headache,2023-09-19 00:00:00,Kolkata,headache,instagram,0,0.0055,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-20 00:00:00,Kolkata,fatigue,reddit,0,0.0025,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-20 00:00:00,Kolkata,pain,reddit,0,0.0039,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-20 00:00:00,Kolkata,sick,instagram,0,0.0045,0,False
+horror film dekh ke chills aa gaye boss,2023-09-20 00:00:00,Kolkata,chills,instagram,0,0.0042,0,True
+that horror movie gave me actual chills,2023-09-20 00:00:00,Kolkata,chills,instagram,0,0.0037,0,False
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2023-09-20 00:00:00,Kolkata,nausea,twitter,0,0.0012,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-20 00:00:00,Kolkata,fatigue,reddit,0,0.0042,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-20 00:00:00,Kolkata,nausea,twitter,0,0.0031,0,False
+dealing with the landlord is a total headache,2023-09-21 00:00:00,Kolkata,headache,twitter,0,0.005,0,True
+traffic in Kolkata today was a real headache,2023-09-21 00:00:00,Kolkata,headache,twitter,0,0.0043,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-21 00:00:00,Kolkata,cough,reddit,0,0.0031,0,False
+mumbai local me travel karna is a severe headache,2023-09-22 00:00:00,Kolkata,headache,instagram,0,0.0055,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-22 00:00:00,Kolkata,nausea,instagram,0,0.0031,0,False
+gold fever swept the mining town in the story,2023-09-22 00:00:00,Kolkata,fever,twitter,0,0.0036,0,True
+her voice in that song gives me chills every time,2023-09-22 00:00:00,Kolkata,chills,twitter,0,0.0035,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-22 00:00:00,Kolkata,headache,twitter,0,0.0032,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-22 00:00:00,Kolkata,sick,twitter,0,0.0045,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-22 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+"I got fever watching this, that movie was so intense",2023-09-23 00:00:00,Kolkata,fever,twitter,0,0.0032,0,False
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2023-09-23 00:00:00,Kolkata,muscle pain,twitter,0,0.0084,0,True
+gold fever swept the mining town in the story,2023-09-23 00:00:00,Kolkata,pain,reddit,0,0.0036,0,True
+Bieber fever hit the whole school this week,2023-09-23 00:00:00,Kolkata,pain,instagram,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-23 00:00:00,Kolkata,headache,instagram,0,0.0025,0,False
+dealing with the landlord is a total headache,2023-09-23 00:00:00,Kolkata,headache,twitter,0,0.005,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-24 00:00:00,Kolkata,nausea,reddit,0,0.0031,0,False
+"that new song is so sickk, on repeat all day",2023-09-24 00:00:00,Kolkata,sick,instagram,0,0.0077,0,False
+"that new song is so sick, on repeat all day",2023-09-24 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+"I got fever watching this, that movie was so intense",2023-09-24 00:00:00,Kolkata,pain,reddit,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and chills",2023-09-24 00:00:00,Kolkata,chills,instagram,0,0.0011,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-24 00:00:00,Kolkata,headache,twitter,0,0.0046,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-25 00:00:00,Kolkata,loss of appetite,twitter,0,0.0025,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-25 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-25 00:00:00,Kolkata,cough,reddit,0,0.0032,0,False
+world cup feever has taken over Kolkata completely,2023-09-25 00:00:00,Kolkata,fever,twitter,0,0.0016,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-25 00:00:00,Kolkata,fever,reddit,0,0.0039,0,True
+traffic in Kolkata today was a real headache,2023-09-25 00:00:00,Kolkata,headache,instagram,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2023-09-25 00:00:00,Kolkata,shortness of breath,instagram,0,0.0044,0,True
+"aaj office nahi jaa paunga, severe feever aur fatigue hai yaar",2023-09-26 00:00:00,Kolkata,fever,twitter,1,0.9952,1,False
+world cup feverr has taken over Kolkata completely,2023-09-26 00:00:00,Kolkata,fever,instagram,0,0.0016,0,True
+her voice in that song gives me chills every time,2023-09-26 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-26 00:00:00,Kolkata,headache,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2023-09-26 00:00:00,Kolkata,headache,instagram,0,0.005,0,True
+horror film dekh ke chillss aa gaye boss,2023-09-26 00:00:00,Kolkata,chills,reddit,0,0.0042,0,False
+"sick burn dude, he did not see that coming",2023-09-26 00:00:00,Kolkata,sick,reddit,0,0.0043,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-26 00:00:00,Kolkata,nausea,twitter,0,0.0038,0,False
+anyone else's kid coming home from school with shortness of breathh? ours has had it 3 days,2023-09-27 00:00:00,Kolkata,shortness of breath,twitter,1,0.9961,1,False
+"sick burn dude, he did not see that coming",2023-09-27 00:00:00,Kolkata,sick,twitter,0,0.0043,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-27 00:00:00,Kolkata,headache,reddit,0,0.0038,0,False
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-27 00:00:00,Kolkata,cough,twitter,0,0.0012,0,True
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2023-09-27 00:00:00,Kolkata,body ache,reddit,0,0.0055,0,True
+Bieber fever hit the whole school this week,2023-09-27 00:00:00,Kolkata,pain,instagram,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-27 00:00:00,Kolkata,sick,reddit,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-27 00:00:00,Kolkata,fever,instagram,0,0.0039,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-27 00:00:00,Kolkata,headache,twitter,0,0.0031,0,False
+gold fever swept the mining town in the story,2023-09-27 00:00:00,Kolkata,pain,twitter,0,0.0036,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-28 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+gold fever swept the mining town in the story,2023-09-28 00:00:00,Kolkata,pain,instagram,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2023-09-28 00:00:00,Kolkata,headache,reddit,0,0.0055,0,False
+"that new song is so sick, on repeat all day",2023-09-28 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+that horror movie gave me actual chills,2023-09-28 00:00:00,Kolkata,chills,instagram,0,0.0037,0,False
+her voice in that song gives me chills every time,2023-09-28 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-28 00:00:00,Kolkata,headache,reddit,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-28 00:00:00,Kolkata,cough,twitter,0,0.0038,0,False
+anyone else's kid coming home from school with shortness of breath? ours has had it 3 days,2023-09-29 00:00:00,Kolkata,shortness of breath,twitter,1,0.9964,1,False
+world cup fever has taken over Kolkata completely,2023-09-29 00:00:00,Kolkata,pain,twitter,0,0.0016,0,True
+"sick burn dude, he did not see that coming",2023-09-29 00:00:00,Kolkata,sick,twitter,0,0.0043,0,True
+Bieber fever hit the whole school this week,2023-09-29 00:00:00,Kolkata,pain,twitter,0,0.0043,0,True
+"that new song is so sick, on repeat all day",2023-09-29 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+horror film dekh ke chills aa gaye boss,2023-09-29 00:00:00,Kolkata,chills,twitter,0,0.0042,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2023-09-29 00:00:00,Kolkata,fever,reddit,0,0.0006,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-29 00:00:00,Kolkata,cough,instagram,0,0.0038,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-29 00:00:00,Kolkata,nausea,twitter,0,0.0046,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-30 00:00:00,Kolkata,nausea,reddit,0,0.0046,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-30 00:00:00,Kolkata,headache,twitter,0,0.0031,0,False
+this project has been such a headache all month,2023-09-30 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-30 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+"that new song is so sick, on repeat all day",2023-09-30 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+gold fever swept the mining town in the story,2023-09-30 00:00:00,Kolkata,fever,twitter,0,0.0036,0,True
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2023-09-01 00:00:00,Kolkata,muscle pain,twitter,0,0.0084,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-01 00:00:00,Kolkata,nausea,twitter,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-01 00:00:00,Kolkata,headache,twitter,0,0.0038,0,False
+Bieber fever hit the whole school this week,2023-09-01 00:00:00,Kolkata,pain,twitter,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-01 00:00:00,Kolkata,chills,reddit,0,0.0025,0,False
+gold fever swept the mining town in the story,2023-09-01 00:00:00,Kolkata,pain,reddit,0,0.0036,0,True
+world cup fever has taken over Kolkata completely,2023-09-02 00:00:00,Kolkata,fever,instagram,0,0.0016,0,True
+Bieber fever hit the whole school this week,2023-09-02 00:00:00,Kolkata,fever,twitter,0,0.0043,0,True
+"had to skip work because of severe rashh, but watching the match on TV gives me chills",2023-09-02 00:00:00,Kolkata,rash,twitter,0,0.0008,0,True
+"that new song is so sick, on repeat all day",2023-09-02 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-03 00:00:00,Kolkata,nausea,instagram,0,0.0031,0,False
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2023-09-03 00:00:00,Kolkata,shortness of breath,twitter,0,0.0054,0,True
+Bieber fever hit the whole school this week,2023-09-03 00:00:00,Kolkata,fever,instagram,0,0.0043,0,True
+gold fever swept the mining town in the story,2023-09-03 00:00:00,Kolkata,pain,twitter,0,0.0036,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-03 00:00:00,Kolkata,fatigue,reddit,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-04 00:00:00,Kolkata,vomiting,twitter,0,0.0025,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-04 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-04 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-04 00:00:00,Kolkata,sick,twitter,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-05 00:00:00,Kolkata,pain,instagram,0,0.0039,0,True
+"sick burn dude, he did not see that coming",2023-09-05 00:00:00,Kolkata,sick,instagram,0,0.0043,0,True
+this project has been such a headache all month,2023-09-05 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-05 00:00:00,Kolkata,headache,instagram,0,0.0046,0,False
+world cup fever has taken over Kolkata completely,2023-09-05 00:00:00,Kolkata,fever,instagram,0,0.0016,0,True
+"I got fever watching this, that movie was so intense",2023-09-05 00:00:00,Kolkata,pain,twitter,0,0.0032,0,False
+"so many people at work have fever this week, feels like something is going around",2023-09-06 00:00:00,Kolkata,fever,reddit,1,0.9951,1,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2023-09-06 00:00:00,Kolkata,headache,reddit,0,0.0006,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-06 00:00:00,Kolkata,loss of appetite,reddit,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2023-09-06 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-06 00:00:00,Kolkata,headache,reddit,0,0.0031,0,False
+this project has been such a headache all month,2023-09-06 00:00:00,Kolkata,headache,twitter,0,0.0052,0,True
+Bieber fever hit the whole school this week,2023-09-06 00:00:00,Kolkata,pain,reddit,0,0.0043,0,True
+"I got fever watching this, that movie was so intense",2023-09-06 00:00:00,Kolkata,pain,reddit,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-06 00:00:00,Kolkata,headache,reddit,0,0.0038,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2023-09-06 00:00:00,Kolkata,rash,reddit,0,0.0025,0,True
+that horror movie gave me actual chills,2023-09-06 00:00:00,Kolkata,chills,reddit,0,0.0037,0,False
+horror film dekh ke chills aa gaye boss,2023-09-07 00:00:00,Kolkata,chills,reddit,0,0.0042,0,True
+dealing with the landlord is a total headache,2023-09-07 00:00:00,Kolkata,headache,twitter,0,0.005,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-07 00:00:00,Kolkata,cough,instagram,0,0.0031,0,False
+gold fever swept the mining town in the story,2023-09-07 00:00:00,Kolkata,fever,instagram,0,0.0036,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-07 00:00:00,Kolkata,headache,twitter,0,0.0038,0,False
+politicians telling lies is giving me a hedache in Kolkata,2023-09-07 00:00:00,Kolkata,headache,twitter,0,0.0032,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-07 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+that horror movie gave me actual chils,2023-09-08 00:00:00,Kolkata,chills,twitter,0,0.0037,0,False
+dealing with the landlord is a total headache,2023-09-08 00:00:00,Kolkata,headache,instagram,0,0.005,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-08 00:00:00,Kolkata,headache,reddit,0,0.0031,0,False
+her voice in that song gives me chills every time,2023-09-08 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and cough",2023-09-08 00:00:00,Kolkata,cough,twitter,0,0.0006,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-09 00:00:00,Kolkata,cough,reddit,0,0.0038,0,False
+"that new song is so sick, on repeat all day",2023-09-09 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-09 00:00:00,Kolkata,fever,twitter,0,0.0039,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-09 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+anyone else's kid coming home from school with headache? ours has had it 3 days,2023-09-10 00:00:00,Kolkata,headache,reddit,1,0.9941,1,False
+"my whole family caught something, mainly severe body ache and rash, hope it's not serious",2023-09-10 00:00:00,Kolkata,body ache,twitter,1,0.9973,1,False
+nauseating how bad this new policy in Kolkata is,2023-09-10 00:00:00,Kolkata,nausea,instagram,0,0.0038,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-10 00:00:00,Kolkata,vomiting,reddit,0,0.0025,0,False
+Bieber fever hit the whole school this week,2023-09-10 00:00:00,Kolkata,pain,reddit,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-10 00:00:00,Kolkata,sick,instagram,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-10 00:00:00,Kolkata,fever,instagram,0,0.0039,0,True
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2023-09-10 00:00:00,Kolkata,nausea,instagram,0,0.0012,0,True
+"poora body ache ho raha hai aur muscle pain bhi hai, lagta hai dengue hai",2023-09-11 00:00:00,Kolkata,muscle pain,twitter,1,0.9988,1,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-11 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+gold fevera swept the mining town in the story,2023-09-11 00:00:00,Kolkata,fever,twitter,0,0.0036,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-11 00:00:00,Kolkata,muscle pain,reddit,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-11 00:00:00,Kolkata,headache,twitter,0,0.0031,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2023-09-11 00:00:00,Kolkata,chills,instagram,0,0.0012,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2023-09-11 00:00:00,Kolkata,rash,reddit,0,0.0017,0,True
+her voice in that song gives me chills every time,2023-09-11 00:00:00,Kolkata,chills,instagram,0,0.0035,0,True
+"I got fever watching this, that movie was so intense",2023-09-12 00:00:00,Kolkata,pain,reddit,0,0.0032,0,False
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2023-09-12 00:00:00,Kolkata,nausea,reddit,0,0.0012,0,True
+horror film dekh ke chills aa gaye boss,2023-09-12 00:00:00,Kolkata,chills,twitter,0,0.0042,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-12 00:00:00,Kolkata,pain,instagram,0,0.0039,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-12 00:00:00,Kolkata,cough,instagram,0,0.0031,0,False
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-13 00:00:00,Kolkata,cough,instagram,0,0.0012,0,True
+gold fever swept the mining town in the story,2023-09-13 00:00:00,Kolkata,fever,instagram,0,0.0036,0,True
+that horror movie gave me actual chills,2023-09-13 00:00:00,Kolkata,chills,twitter,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-13 00:00:00,Kolkata,nausea,reddit,0,0.0031,0,False
+nauseousting how bad this new policy in Kolkata is,2023-09-14 00:00:00,Kolkata,nausea,reddit,0,0.0068,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-14 00:00:00,Kolkata,sick,instagram,0,0.0045,0,False
+"sick burn dude, he did not see that coming",2023-09-14 00:00:00,Kolkata,sick,reddit,0,0.0043,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-14 00:00:00,Kolkata,headache,twitter,0,0.0038,0,False
+Bieber fever hit the whole school this week,2023-09-15 00:00:00,Kolkata,pain,instagram,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-15 00:00:00,Kolkata,body ache,instagram,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-15 00:00:00,Kolkata,cough,twitter,0,0.0031,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-15 00:00:00,Kolkata,nausea,reddit,0,0.0046,0,False
+mumbai local me travel karna is a severe headache,2023-09-15 00:00:00,Kolkata,headache,twitter,0,0.0055,0,False
+"I got fevera watching this, that movie was so intense",2023-09-16 00:00:00,Kolkata,fever,instagram,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-16 00:00:00,Kolkata,headache,reddit,0,0.0038,0,False
+"that new song is so sick, on repeat all day",2023-09-16 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-16 00:00:00,Kolkata,headache,instagram,0,0.0031,0,False
+her voice in that song gives me chills every time,2023-09-16 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-16 00:00:00,Kolkata,sick,twitter,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetite",2023-09-17 00:00:00,Kolkata,loss of appetite,instagram,0,0.003,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2023-09-17 00:00:00,Kolkata,body ache,twitter,0,0.0037,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-17 00:00:00,Kolkata,cough,reddit,0,0.0038,0,False
+gold fever swept the mining town in the story,2023-09-17 00:00:00,Kolkata,pain,instagram,0,0.0036,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-17 00:00:00,Kolkata,fever,instagram,0,0.0025,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-17 00:00:00,Kolkata,cough,reddit,0,0.0032,0,False
+"that new song is so sick, on repeat all day",2023-09-17 00:00:00,Kolkata,sick,instagram,0,0.0039,0,False
+"my whole family caught something, mainly severe nauseous and rash, hope it's not serious",2023-09-18 00:00:00,Kolkata,nausea,twitter,1,0.9961,1,False
+"joints hurt so bad, running high loss of appetite for 4 days now",2023-09-18 00:00:00,Kolkata,loss of appetite,instagram,1,0.9968,1,False
+gale me kharas hai aur mild cough lag raha hai,2023-09-18 00:00:00,Kolkata,cough,twitter,1,0.9952,1,False
+"I got fever watching this, that movie was so intense",2023-09-18 00:00:00,Kolkata,fever,twitter,0,0.0032,0,False
+mumbai local me travel karna is a severe headache,2023-09-18 00:00:00,Kolkata,headache,twitter,0,0.0055,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-18 00:00:00,Kolkata,nausea,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2023-09-18 00:00:00,Kolkata,headache,reddit,0,0.005,0,True
+"oh great, another 'headach' of a Monday in Kolkata",2023-09-18 00:00:00,Kolkata,headache,twitter,0,0.0076,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-18 00:00:00,Kolkata,chills,reddit,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-18 00:00:00,Kolkata,cough,instagram,0,0.0031,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-18 00:00:00,Kolkata,nausea,reddit,0,0.0038,0,False
+gold fever swept the mining town in the story,2023-09-18 00:00:00,Kolkata,pain,instagram,0,0.0036,0,True
+gold fevera swept the mining town in the story,2023-09-18 00:00:00,Kolkata,fever,instagram,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2023-09-19 00:00:00,Kolkata,sick,instagram,0,0.0043,0,True
+nauseousting how bad this new policy in Kolkata is,2023-09-19 00:00:00,Kolkata,nausea,twitter,0,0.0068,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-19 00:00:00,Kolkata,cough,reddit,0,0.0038,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2023-09-19 00:00:00,Kolkata,sore throat,instagram,0,0.0017,0,True
+mumbai local me travel karna is a severe headache,2023-09-19 00:00:00,Kolkata,headache,instagram,0,0.0055,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-20 00:00:00,Kolkata,fatigue,reddit,0,0.0025,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-20 00:00:00,Kolkata,pain,reddit,0,0.0039,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-20 00:00:00,Kolkata,sick,instagram,0,0.0045,0,False
+horror film dekh ke chills aa gaye boss,2023-09-20 00:00:00,Kolkata,chills,instagram,0,0.0042,0,True
+that horror movie gave me actual chills,2023-09-20 00:00:00,Kolkata,chills,instagram,0,0.0037,0,False
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2023-09-20 00:00:00,Kolkata,nausea,twitter,0,0.0012,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2023-09-20 00:00:00,Kolkata,fatigue,reddit,0,0.0042,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-20 00:00:00,Kolkata,nausea,twitter,0,0.0031,0,False
+dealing with the landlord is a total headache,2023-09-21 00:00:00,Kolkata,headache,twitter,0,0.005,0,True
+traffic in Kolkata today was a real headache,2023-09-21 00:00:00,Kolkata,headache,twitter,0,0.0043,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-21 00:00:00,Kolkata,cough,reddit,0,0.0031,0,False
+mumbai local me travel karna is a severe headache,2023-09-22 00:00:00,Kolkata,headache,instagram,0,0.0055,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-22 00:00:00,Kolkata,nausea,instagram,0,0.0031,0,False
+gold fever swept the mining town in the story,2023-09-22 00:00:00,Kolkata,fever,twitter,0,0.0036,0,True
+her voice in that song gives me chills every time,2023-09-22 00:00:00,Kolkata,chills,twitter,0,0.0035,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-22 00:00:00,Kolkata,headache,twitter,0,0.0032,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-22 00:00:00,Kolkata,sick,twitter,0,0.0045,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-22 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+"I got fever watching this, that movie was so intense",2023-09-23 00:00:00,Kolkata,fever,twitter,0,0.0032,0,False
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2023-09-23 00:00:00,Kolkata,muscle pain,twitter,0,0.0084,0,True
+gold fever swept the mining town in the story,2023-09-23 00:00:00,Kolkata,pain,reddit,0,0.0036,0,True
+Bieber fever hit the whole school this week,2023-09-23 00:00:00,Kolkata,pain,instagram,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-23 00:00:00,Kolkata,headache,instagram,0,0.0025,0,False
+dealing with the landlord is a total headache,2023-09-23 00:00:00,Kolkata,headache,twitter,0,0.005,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-24 00:00:00,Kolkata,nausea,reddit,0,0.0031,0,False
+"that new song is so sickk, on repeat all day",2023-09-24 00:00:00,Kolkata,sick,instagram,0,0.0077,0,False
+"that new song is so sick, on repeat all day",2023-09-24 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+"I got fever watching this, that movie was so intense",2023-09-24 00:00:00,Kolkata,pain,reddit,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and chills",2023-09-24 00:00:00,Kolkata,chills,instagram,0,0.0011,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-24 00:00:00,Kolkata,headache,twitter,0,0.0046,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2023-09-25 00:00:00,Kolkata,loss of appetite,twitter,0,0.0025,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-25 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+politicians telling lies is giving me a headache in Kolkata,2023-09-25 00:00:00,Kolkata,cough,reddit,0,0.0032,0,False
+world cup feever has taken over Kolkata completely,2023-09-25 00:00:00,Kolkata,fever,twitter,0,0.0016,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-25 00:00:00,Kolkata,fever,reddit,0,0.0039,0,True
+traffic in Kolkata today was a real headache,2023-09-25 00:00:00,Kolkata,headache,instagram,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2023-09-25 00:00:00,Kolkata,shortness of breath,instagram,0,0.0044,0,True
+"aaj office nahi jaa paunga, severe feever aur fatigue hai yaar",2023-09-26 00:00:00,Kolkata,fever,twitter,1,0.9952,1,False
+world cup feverr has taken over Kolkata completely,2023-09-26 00:00:00,Kolkata,fever,instagram,0,0.0016,0,True
+her voice in that song gives me chills every time,2023-09-26 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+dost ki shadi ka fever chadha hai sabpe,2023-09-26 00:00:00,Kolkata,fever,instagram,0,0.0039,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-26 00:00:00,Kolkata,headache,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2023-09-26 00:00:00,Kolkata,headache,instagram,0,0.005,0,True
+horror film dekh ke chillss aa gaye boss,2023-09-26 00:00:00,Kolkata,chills,reddit,0,0.0042,0,False
+"sick burn dude, he did not see that coming",2023-09-26 00:00:00,Kolkata,sick,reddit,0,0.0043,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-26 00:00:00,Kolkata,nausea,twitter,0,0.0038,0,False
+anyone else's kid coming home from school with shortness of breathh? ours has had it 3 days,2023-09-27 00:00:00,Kolkata,shortness of breath,twitter,1,0.9961,1,False
+"sick burn dude, he did not see that coming",2023-09-27 00:00:00,Kolkata,sick,twitter,0,0.0043,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-27 00:00:00,Kolkata,headache,reddit,0,0.0038,0,False
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2023-09-27 00:00:00,Kolkata,cough,twitter,0,0.0012,0,True
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2023-09-27 00:00:00,Kolkata,body ache,reddit,0,0.0055,0,True
+Bieber fever hit the whole school this week,2023-09-27 00:00:00,Kolkata,pain,instagram,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2023-09-27 00:00:00,Kolkata,sick,reddit,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2023-09-27 00:00:00,Kolkata,fever,instagram,0,0.0039,0,True
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-27 00:00:00,Kolkata,headache,twitter,0,0.0031,0,False
+gold fever swept the mining town in the story,2023-09-27 00:00:00,Kolkata,pain,twitter,0,0.0036,0,True
+cough cough sure Kolkata traffic is 'fine' today,2023-09-28 00:00:00,Kolkata,cough,twitter,0,0.0046,0,False
+gold fever swept the mining town in the story,2023-09-28 00:00:00,Kolkata,pain,instagram,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2023-09-28 00:00:00,Kolkata,headache,reddit,0,0.0055,0,False
+"that new song is so sick, on repeat all day",2023-09-28 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+that horror movie gave me actual chills,2023-09-28 00:00:00,Kolkata,chills,instagram,0,0.0037,0,False
+her voice in that song gives me chills every time,2023-09-28 00:00:00,Kolkata,chills,reddit,0,0.0035,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-28 00:00:00,Kolkata,headache,reddit,0,0.0032,0,False
+nauseating how bad this new policy in Kolkata is,2023-09-28 00:00:00,Kolkata,cough,twitter,0,0.0038,0,False
+anyone else's kid coming home from school with shortness of breath? ours has had it 3 days,2023-09-29 00:00:00,Kolkata,shortness of breath,twitter,1,0.9964,1,False
+world cup fever has taken over Kolkata completely,2023-09-29 00:00:00,Kolkata,pain,twitter,0,0.0016,0,True
+"sick burn dude, he did not see that coming",2023-09-29 00:00:00,Kolkata,sick,twitter,0,0.0043,0,True
+Bieber fever hit the whole school this week,2023-09-29 00:00:00,Kolkata,pain,twitter,0,0.0043,0,True
+"that new song is so sick, on repeat all day",2023-09-29 00:00:00,Kolkata,sick,reddit,0,0.0039,0,False
+horror film dekh ke chills aa gaye boss,2023-09-29 00:00:00,Kolkata,chills,twitter,0,0.0042,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2023-09-29 00:00:00,Kolkata,fever,reddit,0,0.0006,0,True
+nauseating how bad this new policy in Kolkata is,2023-09-29 00:00:00,Kolkata,cough,instagram,0,0.0038,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-29 00:00:00,Kolkata,nausea,twitter,0,0.0046,0,False
+cough cough sure Kolkata traffic is 'fine' today,2023-09-30 00:00:00,Kolkata,nausea,reddit,0,0.0046,0,False
+"oh great, another 'headache' of a Monday in Kolkata",2023-09-30 00:00:00,Kolkata,headache,twitter,0,0.0031,0,False
+this project has been such a headache all month,2023-09-30 00:00:00,Kolkata,headache,instagram,0,0.0052,0,True
+politicians telling lies is giving me a headache in Kolkata,2023-09-30 00:00:00,Kolkata,cough,twitter,0,0.0032,0,False
+"that new song is so sick, on repeat all day",2023-09-30 00:00:00,Kolkata,sick,twitter,0,0.0039,0,False
+gold fever swept the mining town in the story,2023-09-30 00:00:00,Kolkata,fever,twitter,0,0.0036,0,True

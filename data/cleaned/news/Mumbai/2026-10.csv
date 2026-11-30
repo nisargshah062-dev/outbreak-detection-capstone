@@ -1,0 +1,58 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-01,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-02,Mumbai,headache,gdelt,0,0.0089,0,False
+Local health department monitoring cluster of fever in Mumbai,2026-10-05,Mumbai,fever,gdelt,1,0.9886,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-10-06,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-09,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for headache,2026-10-09,Mumbai,headache,gdelt,1,0.9915,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-10,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-11,Mumbai,headache,gdelt,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-15,Mumbai,headache,news_api,0,0.0089,0,False
+Local health department monitoring cluster of cough in Mumbai,2026-10-16,Mumbai,cough,news_api,1,0.9883,1,False
+Mumbai clinics report surge in patients with fatigue,2026-10-16,Mumbai,fatigue,gdelt,1,0.992,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-20,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-01 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-02 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local health department monitoring cluster of fever in Mumbai,2026-10-05 00:00:00,Mumbai,fever,gdelt,1,0.9886,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-10-06 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-09 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for headache,2026-10-09 00:00:00,Mumbai,headache,gdelt,1,0.9915,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-10 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-11 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-15 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local health department monitoring cluster of cough in Mumbai,2026-10-16 00:00:00,Mumbai,cough,news_api,1,0.9883,1,False
+Mumbai clinics report surge in patients with fatigue,2026-10-16 00:00:00,Mumbai,fatigue,gdelt,1,0.992,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-20 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-01 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local health department monitoring cluster of muscle pain in Mumbai,2026-10-03 00:00:00,Mumbai,muscle pain,gdelt,1,0.9905,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-10-03 00:00:00,Mumbai,fever,news_api,1,0.9889,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-06 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-10-09 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-10 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Local health department monitoring cluster of fever in Mumbai,2026-10-14 00:00:00,Mumbai,fever,gdelt,1,0.9886,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-10-15 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-18 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for headache,2026-10-18 00:00:00,Mumbai,headache,gdelt,1,0.9915,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-19 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-20 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-24 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local health department monitoring cluster of cough in Mumbai,2026-10-25 00:00:00,Mumbai,cough,news_api,1,0.9883,1,False
+Mumbai clinics report surge in patients with fatigue,2026-10-25 00:00:00,Mumbai,fatigue,gdelt,1,0.992,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-29 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-01 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local health department monitoring cluster of muscle pain in Mumbai,2026-10-03 00:00:00,Mumbai,muscle pain,gdelt,1,0.9905,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-10-03 00:00:00,Mumbai,fever,news_api,1,0.9889,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-06 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-10-09 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-10 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-11 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local health department monitoring cluster of fever in Mumbai,2026-10-14 00:00:00,Mumbai,fever,gdelt,1,0.9886,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-10-15 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-18 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for headache,2026-10-18 00:00:00,Mumbai,headache,gdelt,1,0.9915,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-19 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-20 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-10-24 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local health department monitoring cluster of cough in Mumbai,2026-10-25 00:00:00,Mumbai,cough,news_api,1,0.9883,1,False
+Mumbai clinics report surge in patients with fatigue,2026-10-25 00:00:00,Mumbai,fatigue,gdelt,1,0.992,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-10-29 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True

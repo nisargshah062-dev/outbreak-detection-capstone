@@ -1,0 +1,101 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-08,Mumbai,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-08,Mumbai,fever,news_api,0,0.0116,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-12,Mumbai,fever,news_api,0,0.0116,0,False
+Health officials in Mumbai confirm rise in headache cases,2024-05-14,Mumbai,headache,news_api,1,0.9861,1,False
+Schools in Mumbai report increased absences linked to body ache,2024-05-14,Mumbai,body ache,news_api,1,0.9892,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-05-15,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-05-19,Mumbai,headache,news_api,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2024-05-21,Mumbai,loss of appetite,gdelt,1,0.99,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-27,Mumbai,fever,gdelt,0,0.0116,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-30,Mumbai,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-08 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-08 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-12 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Health officials in Mumbai confirm rise in headache cases,2024-05-14 00:00:00,Mumbai,headache,news_api,1,0.9861,1,False
+Schools in Mumbai report increased absences linked to body ache,2024-05-14 00:00:00,Mumbai,body ache,news_api,1,0.9892,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-05-15 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-05-19 00:00:00,Mumbai,headache,news_api,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2024-05-21 00:00:00,Mumbai,loss of appetite,gdelt,1,0.99,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-27 00:00:00,Mumbai,fever,gdelt,0,0.0116,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-30 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-01 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-04 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-06 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2024-05-10 00:00:00,Mumbai,fatigue,news_api,1,0.9921,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-15 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-16 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for fever,2024-05-17 00:00:00,Mumbai,fever,news_api,1,0.9912,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-22 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-05-26 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-27 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-29 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-30 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-02 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-05 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-07 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2024-05-11 00:00:00,Mumbai,fatigue,news_api,1,0.9921,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-16 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-17 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for fever,2024-05-18 00:00:00,Mumbai,fever,news_api,1,0.9912,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-23 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-05-27 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-28 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-30 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-31 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-05-01 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-02 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-04 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-09 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-14 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-15 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-15 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai clinics report surge in patients with sore throat,2024-05-17 00:00:00,Mumbai,sore throat,news_api,1,0.991,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2024-05-17 00:00:00,Mumbai,shortness of breath,news_api,1,0.9918,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2024-05-21 00:00:00,Mumbai,sore throat,gdelt,1,0.9916,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-22 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2024-05-22 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9918,1,False
+Mumbai clinics report surge in patients with chills,2024-05-23 00:00:00,Mumbai,chills,gdelt,1,0.9911,1,False
+Schools in Mumbai report increased absences linked to fatigue,2024-05-24 00:00:00,Mumbai,fatigue,news_api,1,0.992,1,False
+Local health department monitoring cluster of cough in Mumbai,2024-05-25 00:00:00,Mumbai,cough,gdelt,1,0.9883,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2024-05-25 00:00:00,Mumbai,fever,gdelt,1,0.9912,1,False
+Schools in Mumbai report increased absences linked to fatigue,2024-05-26 00:00:00,Mumbai,fatigue,gdelt,1,0.992,1,False
+Local health department monitoring cluster of cough in Mumbai,2024-05-27 00:00:00,Mumbai,cough,gdelt,1,0.9883,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2024-05-27 00:00:00,Mumbai,cough,news_api,1,0.9924,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2024-05-28 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9918,1,False
+Health officials in Mumbai confirm rise in cough cases,2024-05-28 00:00:00,Mumbai,cough,gdelt,1,0.9898,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2024-05-29 00:00:00,Mumbai,fatigue,gdelt,1,0.9907,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2024-05-29 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9894,1,False
+Mumbai clinics report surge in patients with fever,2024-05-30 00:00:00,Mumbai,fever,gdelt,1,0.99,1,False
+Schools in Mumbai report increased absences linked to sore throat,2024-05-30 00:00:00,Mumbai,sore throat,news_api,1,0.9908,1,False
+Health officials in Mumbai confirm rise in cough cases,2024-05-31 00:00:00,Mumbai,cough,gdelt,1,0.9898,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2024-05-31 00:00:00,Mumbai,fatigue,news_api,1,0.9907,1,False
+Health officials in Mumbai confirm rise in chills cases,2024-05-31 00:00:00,Mumbai,chills,news_api,1,0.989,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-09 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-05-10 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-11 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-13 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-13 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-18 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-24 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-24 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai clinics report surge in patients with sore throat,2024-05-26 00:00:00,Mumbai,sore throat,news_api,1,0.991,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2024-05-26 00:00:00,Mumbai,shortness of breath,news_api,1,0.9918,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2024-05-30 00:00:00,Mumbai,sore throat,gdelt,1,0.9916,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-31 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2024-05-31 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9918,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-05 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-09 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-05-10 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-11 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-13 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-13 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-18 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-23 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-05-24 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-24 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai clinics report surge in patients with sore throat,2024-05-26 00:00:00,Mumbai,sore throat,news_api,1,0.991,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2024-05-26 00:00:00,Mumbai,shortness of breath,news_api,1,0.9918,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2024-05-30 00:00:00,Mumbai,sore throat,gdelt,1,0.9916,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-05-31 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2024-05-31 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9918,1,False

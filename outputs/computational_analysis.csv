@@ -1,0 +1,14 @@
+model,total_fit_time_s,avg_fit_time_s,total_predict_time_s,avg_predict_time_s,complexity
+baseline_trend_only,0.0,0.0001,0.002,0.0004,n/a
+late_fusion,0.289,0.0577,0.013,0.0025,n/a
+early_fusion,19.372,3.8743,0.04,0.008,150
+transformer_fusion,11.346,2.2693,0.049,0.0097,2979
+xgboost_fusion,1.018,0.2035,0.02,0.004,75
+gru_fusion,9.01,1.802,0.037,0.0073,3547
+spatiotemporal_gnn,38.385,7.677,14.659,2.9318,2531
+random_forest_fusion,6.532,1.3064,0.144,0.0288,300
+catboost_fusion,7.122,1.4245,0.039,0.0079,400
+lightgbm_fusion,2.83,0.5661,0.162,0.0324,400
+ensemble_late_xgb,1.488,0.2975,0.036,0.0071,n/a
+stacked_ensemble,146.185,29.237,0.307,0.0615,n/a
+dai_xgboost,1.301,0.2601,0.033,0.0066,72

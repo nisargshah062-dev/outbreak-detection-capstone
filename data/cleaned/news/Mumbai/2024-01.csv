@@ -1,0 +1,97 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-01,Mumbai,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-01,Mumbai,fever,news_api,0,0.0116,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-01,Mumbai,headache,gdelt,0,0.0106,0,False
+Schools in Mumbai report increased absences linked to sore throat,2024-01-02,Mumbai,sore throat,gdelt,1,0.988,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-02,Mumbai,headache,news_api,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2024-01-02,Mumbai,sore throat,gdelt,1,0.9895,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2024-01-02,Mumbai,shortness of breath,news_api,1,0.9889,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-03,Mumbai,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-03,Mumbai,fever,news_api,0,0.0116,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-04,Mumbai,fever,news_api,0,0.0116,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-04,Mumbai,fever,news_api,0,0.0105,0,True
+Schools in Mumbai report increased absences linked to fever,2024-01-11,Mumbai,fever,news_api,1,0.9868,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-15,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-17,Mumbai,headache,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-18,Mumbai,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-18,Mumbai,fever,gdelt,0,0.0116,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-19,Mumbai,fever,news_api,0,0.0116,0,False
+Mumbai hospital sees uptick in emergency visits for headache,2024-01-31,Mumbai,headache,news_api,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-01 00:00:00,Mumbai,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-01 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-01 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Schools in Mumbai report increased absences linked to sore throat,2024-01-02 00:00:00,Mumbai,sore throat,gdelt,1,0.988,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-02 00:00:00,Mumbai,headache,news_api,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2024-01-02 00:00:00,Mumbai,sore throat,gdelt,1,0.9895,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2024-01-02 00:00:00,Mumbai,shortness of breath,news_api,1,0.9889,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-03 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-03 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-04 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-04 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Schools in Mumbai report increased absences linked to fever,2024-01-11 00:00:00,Mumbai,fever,news_api,1,0.9868,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-15 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-17 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-18 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-18 00:00:00,Mumbai,fever,gdelt,0,0.0116,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-19 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Mumbai hospital sees uptick in emergency visits for headache,2024-01-31 00:00:00,Mumbai,headache,news_api,1,0.9895,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-01 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-01 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-01 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-02 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-02 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-03 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-03 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-04 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-04 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-05 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-06 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-08 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-15 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-17 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-18 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-20 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-21 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-22 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-25 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for chills,2024-01-27 00:00:00,Mumbai,chills,gdelt,1,0.9921,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-01 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-02 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-03 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-03 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-04 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-05 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-06 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-07 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-09 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-16 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-18 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-19 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-21 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-22 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-23 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-26 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for chills,2024-01-28 00:00:00,Mumbai,chills,gdelt,1,0.9921,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-01 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-06 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-12 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-21 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-30 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-04 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-05 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-06 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-07 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-10 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-12 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-15 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-21 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-30 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-04 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-05 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-06 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-07 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-10 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2024-01-12 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-15 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2024-01-21 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2024-01-30 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False

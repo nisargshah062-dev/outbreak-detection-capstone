@@ -1,0 +1,19 @@
+{
+  "search_index": 0.14841138427189984,
+  "search_index_zscore": 0.059766140579350875,
+  "search_index_ewma_dev": 0.2127374872654796,
+  "search_index_roc7": 0.10530060110064363,
+  "spatial_search_index": 0.14731370446292008,
+  "relevant_post_count": 0.02294079316611418,
+  "unique_keyword_count": 0.0027966514535730097,
+  "unique_source_count": 9.699265517809047e-06,
+  "mean_relevance_score": 0.02692000150302522,
+  "filtered_noise_count": 0.013188368465789812,
+  "relevant_post_count_zscore": 0.07124788763298753,
+  "relevant_post_count_ewma_dev": 0.042467205897202424,
+  "relevant_post_count_roc7": 0.0058399855627068046,
+  "relevant_news_count": 0.007260561009377191,
+  "relevant_news_count_zscore": 0.021154195413196856,
+  "relevant_news_count_ewma_dev": 0.11039599146859778,
+  "relevant_news_count_roc7": 0.0022493414816173113
+}

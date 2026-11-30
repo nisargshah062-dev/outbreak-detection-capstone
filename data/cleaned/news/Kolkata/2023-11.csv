@@ -1,0 +1,168 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-01,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-01,Kolkata,fever,news_api,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-02,Kolkata,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-02,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-03,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-03,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-04,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-04,Kolkata,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-05,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-05,Kolkata,headache,gdelt,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-08,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-10,Kolkata,fever,news_api,0,0.0121,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-11,Kolkata,fever,news_api,0,0.0121,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-12,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-13,Kolkata,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-15,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-17,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-21,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-25,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-27,Kolkata,fever,gdelt,0,0.0121,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-01 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-01 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-02 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-02 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-03 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-03 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-04 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-04 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-05 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-05 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-08 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-10 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-11 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-12 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-13 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-15 00:00:00,Kolkata,fever,news_api,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-17 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-21 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-25 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-27 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-01 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local health department monitoring cluster of body ache in Kolkata,2023-11-02 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Schools in Kolkata report increased absences linked to headache,2023-11-03 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2023-11-04 00:00:00,Kolkata,rash,gdelt,1,0.9908,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2023-11-05 00:00:00,Kolkata,nausea,gdelt,1,0.9906,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2023-11-06 00:00:00,Kolkata,fever,news_api,1,0.9891,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2023-11-06 00:00:00,Kolkata,nausea,news_api,1,0.9906,1,False
+Kolkata clinics report surge in patients with nausea,2023-11-07 00:00:00,Kolkata,nausea,news_api,1,0.9892,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2023-11-07 00:00:00,Kolkata,vomiting,news_api,1,0.9867,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-08 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata hospital sees uptick in emergency visits for headache,2023-11-08 00:00:00,Kolkata,headache,gdelt,1,0.9895,1,False
+Health officials in Kolkata confirm rise in nausea cases,2023-11-08 00:00:00,Kolkata,nausea,gdelt,1,0.9862,1,False
+Kolkata hospital sees uptick in emergency visits for vomiting,2023-11-09 00:00:00,Kolkata,vomiting,news_api,1,0.991,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2023-11-09 00:00:00,Kolkata,muscle pain,gdelt,1,0.9881,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-10 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local health department monitoring cluster of body ache in Kolkata,2023-11-10 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-11 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2023-11-11 00:00:00,Kolkata,muscle pain,news_api,1,0.9903,1,False
+Kolkata clinics report surge in patients with rash,2023-11-12 00:00:00,Kolkata,rash,news_api,1,0.9893,1,False
+Schools in Kolkata report increased absences linked to headache,2023-11-12 00:00:00,Kolkata,headache,news_api,1,0.9884,1,False
+Local health department monitoring cluster of rash in Kolkata,2023-11-12 00:00:00,Kolkata,rash,news_api,1,0.989,1,False
+Local health department monitoring cluster of vomiting in Kolkata,2023-11-13 00:00:00,Kolkata,vomiting,gdelt,1,0.9927,1,False
+Kolkata clinics report surge in patients with loss of appetite,2023-11-13 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9892,1,False
+Schools in Kolkata report increased absences linked to vomiting,2023-11-13 00:00:00,Kolkata,vomiting,gdelt,1,0.9894,1,False
+Health officials in Kolkata confirm rise in rash cases,2023-11-14 00:00:00,Kolkata,rash,gdelt,1,0.9868,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2023-11-14 00:00:00,Kolkata,muscle pain,news_api,1,0.9881,1,False
+Kolkata clinics report surge in patients with headache,2023-11-14 00:00:00,Kolkata,headache,gdelt,1,0.9882,1,False
+Schools in Kolkata report increased absences linked to body ache,2023-11-15 00:00:00,Kolkata,body ache,news_api,1,0.9895,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2023-11-15 00:00:00,Kolkata,muscle pain,news_api,1,0.9881,1,False
+Schools in Kolkata report increased absences linked to loss of appetite,2023-11-15 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9898,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-16 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-16 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-17 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-17 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-18 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-18 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-18 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-19 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-19 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Health officials in Kolkata confirm rise in body ache cases,2023-11-20 00:00:00,Kolkata,body ache,news_api,1,0.9866,1,False
+Local health department monitoring cluster of headache in Kolkata,2023-11-20 00:00:00,Kolkata,headache,gdelt,1,0.9873,1,False
+Local health department monitoring cluster of body ache in Kolkata,2023-11-20 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-21 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-21 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-22 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-23 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-23 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-24 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-24 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-25 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Health officials in Kolkata confirm rise in fever cases,2023-11-25 00:00:00,Kolkata,fever,gdelt,1,0.9853,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-26 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Local health department monitoring cluster of loss of appetite in Kolkata,2023-11-01 00:00:00,Kolkata,loss of appetite,news_api,1,0.9887,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-02 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local health department monitoring cluster of body ache in Kolkata,2023-11-03 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Schools in Kolkata report increased absences linked to headache,2023-11-04 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Kolkata hospital sees uptick in emergency visits for rash,2023-11-05 00:00:00,Kolkata,rash,gdelt,1,0.9908,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2023-11-06 00:00:00,Kolkata,nausea,gdelt,1,0.9906,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2023-11-07 00:00:00,Kolkata,fever,news_api,1,0.9891,1,False
+Kolkata hospital sees uptick in emergency visits for nausea,2023-11-07 00:00:00,Kolkata,nausea,news_api,1,0.9906,1,False
+Kolkata clinics report surge in patients with nausea,2023-11-08 00:00:00,Kolkata,nausea,news_api,1,0.9892,1,False
+Health officials in Kolkata confirm rise in vomiting cases,2023-11-08 00:00:00,Kolkata,vomiting,news_api,1,0.9867,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-09 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata hospital sees uptick in emergency visits for headache,2023-11-09 00:00:00,Kolkata,headache,gdelt,1,0.9895,1,False
+Health officials in Kolkata confirm rise in nausea cases,2023-11-09 00:00:00,Kolkata,nausea,gdelt,1,0.9862,1,False
+Kolkata hospital sees uptick in emergency visits for vomiting,2023-11-10 00:00:00,Kolkata,vomiting,news_api,1,0.991,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2023-11-10 00:00:00,Kolkata,muscle pain,gdelt,1,0.9881,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-11 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local health department monitoring cluster of body ache in Kolkata,2023-11-11 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-12 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata hospital sees uptick in emergency visits for muscle pain,2023-11-12 00:00:00,Kolkata,muscle pain,news_api,1,0.9903,1,False
+Kolkata clinics report surge in patients with rash,2023-11-13 00:00:00,Kolkata,rash,news_api,1,0.9893,1,False
+Schools in Kolkata report increased absences linked to headache,2023-11-13 00:00:00,Kolkata,headache,news_api,1,0.9884,1,False
+Local health department monitoring cluster of rash in Kolkata,2023-11-13 00:00:00,Kolkata,rash,news_api,1,0.989,1,False
+Local health department monitoring cluster of vomiting in Kolkata,2023-11-14 00:00:00,Kolkata,vomiting,gdelt,1,0.9927,1,False
+Kolkata clinics report surge in patients with loss of appetite,2023-11-14 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9892,1,False
+Schools in Kolkata report increased absences linked to vomiting,2023-11-14 00:00:00,Kolkata,vomiting,gdelt,1,0.9894,1,False
+Health officials in Kolkata confirm rise in rash cases,2023-11-15 00:00:00,Kolkata,rash,gdelt,1,0.9868,1,False
+Kolkata clinics report surge in patients with headache,2023-11-15 00:00:00,Kolkata,headache,gdelt,1,0.9882,1,False
+Schools in Kolkata report increased absences linked to body ache,2023-11-16 00:00:00,Kolkata,body ache,news_api,1,0.9895,1,False
+Health officials in Kolkata confirm rise in muscle pain cases,2023-11-16 00:00:00,Kolkata,muscle pain,news_api,1,0.9881,1,False
+Schools in Kolkata report increased absences linked to loss of appetite,2023-11-16 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9898,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-17 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-17 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-18 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-18 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-19 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-19 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-19 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-20 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-20 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Health officials in Kolkata confirm rise in body ache cases,2023-11-21 00:00:00,Kolkata,body ache,news_api,1,0.9866,1,False
+Local health department monitoring cluster of headache in Kolkata,2023-11-21 00:00:00,Kolkata,headache,gdelt,1,0.9873,1,False
+Local health department monitoring cluster of body ache in Kolkata,2023-11-21 00:00:00,Kolkata,body ache,gdelt,1,0.9888,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-22 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-24 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-24 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-25 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-25 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-26 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Health officials in Kolkata confirm rise in fever cases,2023-11-26 00:00:00,Kolkata,fever,gdelt,1,0.9853,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-27 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-02 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata clinics report surge in patients with headache,2023-11-06 00:00:00,Kolkata,headache,news_api,1,0.9882,1,False
+Kolkata hospital sees uptick in emergency visits for loss of appetite,2023-11-06 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9904,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-08 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-14 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-15 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-18 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-20 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-23 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-25 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-29 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-02 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-11 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata clinics report surge in patients with headache,2023-11-15 00:00:00,Kolkata,headache,news_api,1,0.9882,1,False
+Kolkata hospital sees uptick in emergency visits for loss of appetite,2023-11-15 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9904,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-27 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-02 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-11 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata clinics report surge in patients with headache,2023-11-15 00:00:00,Kolkata,headache,news_api,1,0.9882,1,False
+Kolkata hospital sees uptick in emergency visits for loss of appetite,2023-11-15 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9904,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-17 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2023-11-23 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-24 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2023-11-27 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2023-11-29 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False

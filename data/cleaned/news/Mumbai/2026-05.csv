@@ -1,0 +1,409 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Mumbai clinics report surge in patients with cough,2026-05-07,Mumbai,cough,news_api,1,0.931,1,False
+Health officials in Mumbai confirm rise in body ache cases,2026-05-12 00:00:00,Mumbai,body ache,news_api,1,0.9196,1,False
+Mumbai clinics report surge in patients with cough,2026-05-08 00:00:00,Mumbai,cough,news_api,1,0.931,1,False
+Schools in Mumbai report increased absences linked to body ache,2026-05-12 00:00:00,Mumbai,body ache,gdelt,1,0.9294,1,False
+Mumbai clinics report surge in patients with cough,2026-05-09 00:00:00,Mumbai,cough,news_api,1,0.931,1,False
+"Sonali Kulkarni journey from acting to podcasting :  I participate , I am not a mere listener  ",2026-05-26 00:00:00,Mumbai,chikungunya,gdelt,1,0.8172,1,False
+"Mumbai Preps For Monsoon : 1 , 700 Beds Reserved , Anti - Dengue Drives Every 15 Days As Vector Disease Cases Rise",2026-05-06 00:00:00,Mumbai,chikungunya,gdelt,1,0.8925,1,False
+"IPL 2026 : दुखापतींचा ससेमिरा , १२ शस्त्रक्रिया तरीही हरला नाही , निवृत्तीनंतर आशिष नेहराने कसं उभारलं ७१ कोटींचं साम्राज्य - Marathi News | How A Broken Fast Bowler From Sadar Bazaar Now Gujarat Titans Coach Ashish Nehra Built A 71 Crore Empire With...",2026-05-05 00:00:00,Mumbai,chikungunya,gdelt,1,0.8172,1,False
+Mumbai clinics report surge in patients with cough,2026-05-03 00:00:00,Mumbai,cough,news_api,1,0.9301,1,False
+Mumbai clinics report surge in patients with cough,2026-05-03 00:00:00,Mumbai,cough,news_api,1,0.9228,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-01 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-01 00:00:00,Mumbai,fever,news_api,0,0.022,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-01 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-02 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-02 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-05-03 00:00:00,Mumbai,cough,news_api,1,0.9778,1,False
+Mumbai clinics report surge in patients with chills,2026-05-03 00:00:00,Mumbai,chills,gdelt,1,0.977,1,False
+Mumbai clinics report surge in patients with cough,2026-05-03 00:00:00,Mumbai,cough,news_api,1,0.9775,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-04 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-04 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-05 00:00:00,Mumbai,fever,news_api,0,0.022,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-06 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-06 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-07 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-10 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-11 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-12 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-14 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Schools in Mumbai report increased absences linked to fatigue,2026-05-16 00:00:00,Mumbai,fatigue,news_api,1,0.9795,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-18 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-05-20 00:00:00,Mumbai,fatigue,gdelt,1,0.9847,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2026-05-20 00:00:00,Mumbai,muscle pain,news_api,1,0.978,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-20 00:00:00,Mumbai,fever,news_api,0,0.022,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-21 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-24 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-24 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-31 00:00:00,Mumbai,fever,news_api,0,0.022,0,True
+6 injured after chlorine gas leak from closed sewage plant near IIM Mumbai campus gate,2026-05-31 00:00:00,Mumbai,malaria,gdelt,1,0.8239,1,False
+"मुंबईला डेंग्यू , मलेरियाचा विळखा ! 32 लाख घरांची तपासणी … 37 हजार ठिकाणी आढळला एडीस , एनेफिलीस डासांचाही उच्छाद",2026-05-29 00:00:00,Mumbai,malaria,gdelt,1,0.8584,1,False
+"Congo traveller tests negative for Ebola , positive for Falciparum Malaria",2026-05-28 00:00:00,Mumbai,malaria,gdelt,1,0.8584,1,False
+"मुंबई में रिश्तों का कत्ल : घर में ही 15 साल की मासूम बनी हवस का शिकार , पुलिस ने सगे भाई और दादा को किया गिरफ्तार | Mumbai Shame : 15 - Year - Old Minor Assaulted Inside Her Own House ; Own Brother and Grandfather Arrested",2026-05-27 00:00:00,Mumbai,malaria,gdelt,1,0.8239,1,False
+India drug lifeline to Africa disrupted by Iran war,2026-05-27 00:00:00,Mumbai,malaria,gdelt,1,0.8584,1,False
+From Barriers to Architecture : How Security Design Is Reshaping India Urban Homes,2026-05-26 00:00:00,Mumbai,malaria,gdelt,1,0.8584,1,False
+BMC growing dependence on consultants sparks political backlash | Mumbai News,2026-05-23 00:00:00,Mumbai,malaria,gdelt,1,0.8239,1,False
+BMC plans to eliminate Mumbai 147  garbage vulnerable points  ,2026-05-17 00:00:00,Mumbai,malaria,gdelt,1,0.8239,1,False
+Theyve lived next to Mumbai garbage mountain for years . Now the world is taking notice . | Mumbai News,2026-05-17 00:00:00,Mumbai,malaria,gdelt,1,0.8239,1,False
+Mumbai Goregaon Creek Bridge : BMC new link to ease Lokhandwala traffic,2026-05-15 00:00:00,Mumbai,malaria,gdelt,1,0.6336,1,False
+Shakti Yadav : Meet Shakti Yadav : 27 - year - old cleaning and feeding Mumbai with 20 plastic bottles in exchange for one hot meal at a time,2026-05-13 00:00:00,Mumbai,malaria,gdelt,1,0.8239,1,False
+ചൂടിനെ നേരിടാം കരുതലോടെ - Keraleeyam Web Magazine,2026-05-10 00:00:00,Mumbai,malaria,gdelt,1,0.8584,1,False
+Dua Lipa South Africa safari sparks buzz : 5 best reserves for Indians,2026-05-09 00:00:00,Mumbai,malaria,gdelt,1,0.8584,1,False
+From Barriers to Architecture : How Security Design Is Reshaping India Urban Homes,2026-05-08 00:00:00,Mumbai,malaria,gdelt,1,0.8584,1,False
+"Mumbai Preps For Monsoon : 1 , 700 Beds Reserved , Anti - Dengue Drives Every 15 Days As Vector Disease Cases Rise",2026-05-06 00:00:00,Mumbai,malaria,gdelt,1,0.9398,1,False
+"Govandi Residents Flag Delayed Desilting Ahead Of Monsoon , Warn Of Flood & Health Risks",2026-05-05 00:00:00,Mumbai,malaria,gdelt,1,0.9615,1,False
+Ebola threat : BMC sets up 10 - bed isolation ward in Kasturba hospital,2026-05-29 00:00:00,Mumbai,influenza,gdelt,1,0.9283,1,False
+Fortis Hospital Mulund Inaugurates Adult Vaccination Clinic to Strengthen Preventive Healthcare,2026-05-25 00:00:00,Mumbai,influenza,gdelt,1,0.9283,1,False
+Hantavirus explained : How deadly is it ? How contagious is it ? Should you be worried ? ,2026-05-11 00:00:00,Mumbai,influenza,gdelt,1,0.8584,1,False
+手食いや不浄の左手の実際は ？ ムンバイ在住インフルエンサーまよさんに聞いたインド食のマナー｜日刊ゲンダイDIGITAL,2026-05-10 00:00:00,Mumbai,influenza,gdelt,1,0.8584,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-02 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-02 00:00:00,Mumbai,fever,news_api,0,0.022,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-02 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-03 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-03 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-05-04 00:00:00,Mumbai,cough,news_api,1,0.9778,1,False
+Mumbai clinics report surge in patients with chills,2026-05-04 00:00:00,Mumbai,chills,gdelt,1,0.977,1,False
+Mumbai clinics report surge in patients with cough,2026-05-04 00:00:00,Mumbai,cough,news_api,1,0.9775,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-05 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-05 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-06 00:00:00,Mumbai,fever,news_api,0,0.022,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-07 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-07 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-08 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-11 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-12 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-13 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-15 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Schools in Mumbai report increased absences linked to fatigue,2026-05-17 00:00:00,Mumbai,fatigue,news_api,1,0.9795,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-19 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-05-21 00:00:00,Mumbai,fatigue,gdelt,1,0.9847,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2026-05-21 00:00:00,Mumbai,muscle pain,news_api,1,0.978,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-21 00:00:00,Mumbai,fever,news_api,0,0.022,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-22 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-25 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-25 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Ebola threat : BMC sets up 10 - bed isolation ward in Kasturba hospital,2026-05-29 00:00:00,Mumbai,influenza,gdelt,1,0.9568,1,False
+Fortis Hospital Mulund Inaugurates Adult Vaccination Clinic to Strengthen Preventive Healthcare,2026-05-25 00:00:00,Mumbai,influenza,gdelt,1,0.9568,1,False
+Hantavirus explained : How deadly is it ? How contagious is it ? Should you be worried ? ,2026-05-11 00:00:00,Mumbai,influenza,gdelt,1,0.8986,1,False
+手食いや不浄の左手の実際は ？ ムンバイ在住インフルエンサーまよさんに聞いたインド食のマナー｜日刊ゲンダイDIGITAL,2026-05-10 00:00:00,Mumbai,influenza,gdelt,1,0.8986,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-01 00:00:00,Mumbai,fever,news_api,1,0.9867,1,False
+Mumbai clinics report surge in patients with sore throat,2026-05-03 00:00:00,Mumbai,sore throat,news_api,1,0.9879,1,False
+Mumbai clinics report surge in patients with fever,2026-05-04 00:00:00,Mumbai,fever,news_api,1,0.9869,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-06 00:00:00,Mumbai,fever,gdelt,0,0.0116,0,False
+Mumbai clinics report surge in patients with cough,2026-05-09 00:00:00,Mumbai,cough,news_api,1,0.9891,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-05-10 00:00:00,Mumbai,cough,news_api,1,0.9875,1,False
+Local health department monitoring cluster of headache in Mumbai,2026-05-10 00:00:00,Mumbai,headache,gdelt,1,0.9874,1,False
+Local health department monitoring cluster of headache in Mumbai,2026-05-11 00:00:00,Mumbai,headache,news_api,1,0.9874,1,False
+Mumbai clinics report surge in patients with fever,2026-05-12 00:00:00,Mumbai,fever,news_api,1,0.9869,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-12 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-13 00:00:00,Mumbai,fever,news_api,1,0.9867,1,False
+Health officials in Mumbai confirm rise in chills cases,2026-05-13 00:00:00,Mumbai,chills,news_api,1,0.9858,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-05-14 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9862,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-05-14 00:00:00,Mumbai,cough,gdelt,1,0.9875,1,False
+Mumbai clinics report surge in patients with fatigue,2026-05-14 00:00:00,Mumbai,fatigue,gdelt,1,0.9888,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-15 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Schools in Mumbai report increased absences linked to sore throat,2026-05-15 00:00:00,Mumbai,sore throat,news_api,1,0.988,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-05-15 00:00:00,Mumbai,fever,news_api,1,0.9861,1,False
+Health officials in Mumbai confirm rise in chills cases,2026-05-16 00:00:00,Mumbai,chills,news_api,1,0.9858,1,False
+Schools in Mumbai report increased absences linked to cough,2026-05-16 00:00:00,Mumbai,cough,gdelt,1,0.9886,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-16 00:00:00,Mumbai,fever,gdelt,0,0.0116,0,False
+Mumbai hospital sees uptick in emergency visits for fever,2026-05-17 00:00:00,Mumbai,fever,news_api,1,0.9874,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2026-05-17 00:00:00,Mumbai,headache,news_api,1,0.9895,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-05-17 00:00:00,Mumbai,shortness of breath,news_api,1,0.988,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-05-18 00:00:00,Mumbai,sore throat,gdelt,1,0.9877,1,False
+Schools in Mumbai report increased absences linked to headache,2026-05-18 00:00:00,Mumbai,headache,gdelt,1,0.9877,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-05-18 00:00:00,Mumbai,sore throat,gdelt,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-18 00:00:00,Mumbai,fever,gdelt,0,0.0105,0,True
+Mumbai clinics report surge in patients with fatigue,2026-05-19 00:00:00,Mumbai,fatigue,news_api,1,0.9888,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-05-19 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9889,1,False
+Mumbai hospital sees uptick in emergency visits for sore throat,2026-05-19 00:00:00,Mumbai,sore throat,news_api,1,0.9895,1,False
+Mumbai clinics report surge in patients with headache,2026-05-19 00:00:00,Mumbai,headache,gdelt,1,0.9886,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-05-19 00:00:00,Mumbai,chills,gdelt,1,0.9881,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-05-20 00:00:00,Mumbai,chills,news_api,1,0.9881,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-05-20 00:00:00,Mumbai,fatigue,news_api,1,0.9897,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2026-05-20 00:00:00,Mumbai,fever,news_api,1,0.9874,1,False
+Health officials in Mumbai confirm rise in headache cases,2026-05-20 00:00:00,Mumbai,headache,news_api,1,0.9861,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-05-21 00:00:00,Mumbai,shortness of breath,news_api,1,0.9862,1,False
+Schools in Mumbai report increased absences linked to fever,2026-05-21 00:00:00,Mumbai,fever,gdelt,1,0.9868,1,False
+Local health department monitoring cluster of chills in Mumbai,2026-05-21 00:00:00,Mumbai,chills,gdelt,1,0.9881,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-05-21 00:00:00,Mumbai,fatigue,news_api,1,0.9865,1,False
+Schools in Mumbai report increased absences linked to headache,2026-05-21 00:00:00,Mumbai,headache,news_api,1,0.9877,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2026-05-21 00:00:00,Mumbai,headache,news_api,1,0.9895,1,False
+Mumbai clinics report surge in patients with chills,2026-05-22 00:00:00,Mumbai,chills,news_api,1,0.9889,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-22 00:00:00,Mumbai,fever,gdelt,1,0.9867,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-22 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Schools in Mumbai report increased absences linked to fatigue,2026-05-22 00:00:00,Mumbai,fatigue,news_api,1,0.9887,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-05-22 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9889,1,False
+Mumbai clinics report surge in patients with chills,2026-05-23 00:00:00,Mumbai,chills,gdelt,1,0.9889,1,False
+Schools in Mumbai report increased absences linked to cough,2026-05-23 00:00:00,Mumbai,cough,news_api,1,0.9886,1,False
+Schools in Mumbai report increased absences linked to headache,2026-05-23 00:00:00,Mumbai,headache,news_api,1,0.9877,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-05-23 00:00:00,Mumbai,fever,gdelt,1,0.9861,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-05-23 00:00:00,Mumbai,fatigue,news_api,1,0.9881,1,False
+Schools in Mumbai report increased absences linked to shortness of breath,2026-05-23 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9889,1,False
+Health officials in Mumbai confirm rise in sore throat cases,2026-05-23 00:00:00,Mumbai,sore throat,gdelt,1,0.9849,1,False
+Mumbai hospital sees uptick in emergency visits for chills,2026-05-24 00:00:00,Mumbai,chills,news_api,1,0.9901,1,False
+Health officials in Mumbai confirm rise in headache cases,2026-05-24 00:00:00,Mumbai,headache,news_api,1,0.9861,1,False
+Health officials in Mumbai confirm rise in shortness of breath cases,2026-05-24 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9862,1,False
+Schools in Mumbai report increased absences linked to headache,2026-05-24 00:00:00,Mumbai,headache,news_api,1,0.9877,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-05-24 00:00:00,Mumbai,fever,news_api,1,0.9861,1,False
+Mumbai clinics report surge in patients with chills,2026-05-24 00:00:00,Mumbai,chills,gdelt,1,0.9889,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-05-24 00:00:00,Mumbai,shortness of breath,news_api,1,0.988,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-25 00:00:00,Mumbai,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-25 00:00:00,Mumbai,fever,gdelt,0,0.0116,0,False
+Health officials in Mumbai confirm rise in headache cases,2026-05-25 00:00:00,Mumbai,headache,news_api,1,0.9861,1,False
+Mumbai hospital sees uptick in emergency visits for shortness of breath,2026-05-25 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9889,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-26 00:00:00,Mumbai,fever,gdelt,0,0.0105,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-26 00:00:00,Mumbai,headache,news_api,0,0.0106,0,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-26 00:00:00,Mumbai,fever,news_api,1,0.9867,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-05-26 00:00:00,Mumbai,fatigue,gdelt,1,0.9865,1,False
+Local health department monitoring cluster of cough in Mumbai,2026-05-26 00:00:00,Mumbai,cough,news_api,1,0.9875,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-05-27 00:00:00,Mumbai,fever,news_api,1,0.9861,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2026-05-27 00:00:00,Mumbai,sore throat,gdelt,1,0.9877,1,False
+Mumbai hospital sees uptick in emergency visits for fatigue,2026-05-27 00:00:00,Mumbai,fatigue,news_api,1,0.9897,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-27 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Schools in Mumbai report increased absences linked to fever,2026-05-27 00:00:00,Mumbai,fever,gdelt,1,0.9868,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-05-27 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9892,1,False
+Local health department monitoring cluster of fatigue in Mumbai,2026-05-27 00:00:00,Mumbai,fatigue,gdelt,1,0.9881,1,False
+Health officials in Mumbai confirm rise in fatigue cases,2026-05-28 00:00:00,Mumbai,fatigue,news_api,1,0.9865,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2026-05-28 00:00:00,Mumbai,cough,gdelt,1,0.99,1,False
+Mumbai clinics report surge in patients with chills,2026-05-28 00:00:00,Mumbai,chills,gdelt,1,0.9889,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-05-28 00:00:00,Mumbai,fever,news_api,1,0.9861,1,False
+Mumbai clinics report surge in patients with fatigue,2026-05-28 00:00:00,Mumbai,fatigue,news_api,1,0.9888,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-28 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Schools in Mumbai report increased absences linked to fever,2026-05-29 00:00:00,Mumbai,fever,gdelt,1,0.9868,1,False
+Mumbai clinics report surge in patients with headache,2026-05-29 00:00:00,Mumbai,headache,gdelt,1,0.9886,1,False
+Mumbai clinics report surge in patients with fever,2026-05-29 00:00:00,Mumbai,fever,news_api,1,0.9869,1,False
+Mumbai clinics report surge in patients with shortness of breath,2026-05-29 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9892,1,False
+Local health department monitoring cluster of shortness of breath in Mumbai,2026-05-29 00:00:00,Mumbai,shortness of breath,news_api,1,0.988,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-29 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Local health department monitoring cluster of chills in Mumbai,2026-05-29 00:00:00,Mumbai,chills,news_api,1,0.9881,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-30 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-30 00:00:00,Mumbai,headache,news_api,0,0.0106,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-31 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-31 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-31 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Ebola threat : BMC sets up 10 - bed isolation ward in Kasturba hospital,2026-05-29 00:00:00,Mumbai,influenza,gdelt,1,0.9595,1,False
+Fortis Hospital Mulund Inaugurates Adult Vaccination Clinic to Strengthen Preventive Healthcare,2026-05-25 00:00:00,Mumbai,influenza,gdelt,1,0.9595,1,False
+Hantavirus explained : How deadly is it ? How contagious is it ? Should you be worried ? ,2026-05-11 00:00:00,Mumbai,influenza,gdelt,1,0.9035,1,False
+手食いや不浄の左手の実際は ？ ムンバイ在住インフルエンサーまよさんに聞いたインド食のマナー｜日刊ゲンダイDIGITAL,2026-05-10 00:00:00,Mumbai,influenza,gdelt,1,0.9035,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-02 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-03 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for body ache,2026-05-09 00:00:00,Mumbai,body ache,news_api,1,0.9916,1,False
+Mumbai clinics report surge in patients with loss of appetite,2026-05-12 00:00:00,Mumbai,loss of appetite,news_api,1,0.9911,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2026-05-13 00:00:00,Mumbai,vomiting,news_api,1,0.9886,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2026-05-14 00:00:00,Mumbai,loss of appetite,news_api,1,0.99,1,False
+Schools in Mumbai report increased absences linked to vomiting,2026-05-15 00:00:00,Mumbai,vomiting,gdelt,1,0.9918,1,False
+Health officials in Mumbai confirm rise in rash cases,2026-05-16 00:00:00,Mumbai,rash,gdelt,1,0.9898,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-17 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2026-05-18 00:00:00,Mumbai,vomiting,gdelt,1,0.9926,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-19 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Schools in Mumbai report increased absences linked to vomiting,2026-05-19 00:00:00,Mumbai,vomiting,news_api,1,0.9918,1,False
+Mumbai clinics report surge in patients with fever,2026-05-20 00:00:00,Mumbai,fever,gdelt,1,0.99,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2026-05-20 00:00:00,Mumbai,muscle pain,gdelt,1,0.9905,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2026-05-20 00:00:00,Mumbai,loss of appetite,news_api,1,0.9919,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2026-05-21 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9918,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-21 00:00:00,Mumbai,fever,gdelt,1,0.9886,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-22 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Health officials in Mumbai confirm rise in body ache cases,2026-05-22 00:00:00,Mumbai,body ache,gdelt,1,0.9893,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-22 00:00:00,Mumbai,fever,news_api,1,0.9886,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-22 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for muscle pain,2026-05-23 00:00:00,Mumbai,muscle pain,gdelt,1,0.9918,1,False
+Health officials in Mumbai confirm rise in rash cases,2026-05-23 00:00:00,Mumbai,rash,news_api,1,0.9898,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-23 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai clinics report surge in patients with muscle pain,2026-05-24 00:00:00,Mumbai,muscle pain,news_api,1,0.9914,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-24 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Health officials in Mumbai confirm rise in fever cases,2026-05-24 00:00:00,Mumbai,fever,news_api,1,0.9889,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2026-05-25 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9919,1,False
+Local health department monitoring cluster of body ache in Mumbai,2026-05-25 00:00:00,Mumbai,body ache,news_api,1,0.9894,1,False
+Health officials in Mumbai confirm rise in body ache cases,2026-05-25 00:00:00,Mumbai,body ache,gdelt,1,0.9893,1,False
+Schools in Mumbai report increased absences linked to vomiting,2026-05-25 00:00:00,Mumbai,vomiting,news_api,1,0.9918,1,False
+Schools in Mumbai report increased absences linked to body ache,2026-05-26 00:00:00,Mumbai,body ache,gdelt,1,0.9916,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-26 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai clinics report surge in patients with loss of appetite,2026-05-26 00:00:00,Mumbai,loss of appetite,news_api,1,0.9911,1,False
+Health officials in Mumbai confirm rise in headache cases,2026-05-26 00:00:00,Mumbai,headache,news_api,1,0.9898,1,False
+Health officials in Mumbai confirm rise in body ache cases,2026-05-27 00:00:00,Mumbai,body ache,gdelt,1,0.9893,1,False
+Health officials in Mumbai confirm rise in rash cases,2026-05-27 00:00:00,Mumbai,rash,gdelt,1,0.9898,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2026-05-27 00:00:00,Mumbai,muscle pain,gdelt,1,0.9916,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-27 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai clinics report surge in patients with fever,2026-05-27 00:00:00,Mumbai,fever,news_api,1,0.99,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2026-05-28 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9919,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-05-28 00:00:00,Mumbai,fever,news_api,1,0.9889,1,False
+Mumbai clinics report surge in patients with fever,2026-05-28 00:00:00,Mumbai,fever,news_api,1,0.99,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2026-05-28 00:00:00,Mumbai,muscle pain,news_api,1,0.9916,1,False
+Mumbai clinics report surge in patients with rash,2026-05-28 00:00:00,Mumbai,rash,news_api,1,0.9916,1,False
+Health officials in Mumbai confirm rise in headache cases,2026-05-28 00:00:00,Mumbai,headache,gdelt,1,0.9898,1,False
+Health officials in Mumbai confirm rise in body ache cases,2026-05-29 00:00:00,Mumbai,body ache,gdelt,1,0.9893,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2026-05-29 00:00:00,Mumbai,muscle pain,news_api,1,0.9916,1,False
+Schools in Mumbai report increased absences linked to fever,2026-05-29 00:00:00,Mumbai,fever,news_api,1,0.99,1,False
+Mumbai clinics report surge in patients with fever,2026-05-29 00:00:00,Mumbai,fever,gdelt,1,0.99,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2026-05-29 00:00:00,Mumbai,headache,gdelt,1,0.9915,1,False
+Schools in Mumbai report increased absences linked to vomiting,2026-05-30 00:00:00,Mumbai,vomiting,gdelt,1,0.9918,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-30 00:00:00,Mumbai,fever,gdelt,1,0.9886,1,False
+Mumbai clinics report surge in patients with fever,2026-05-30 00:00:00,Mumbai,fever,gdelt,1,0.99,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2026-05-30 00:00:00,Mumbai,nausea,news_api,1,0.9923,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-30 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Health officials in Mumbai confirm rise in headache cases,2026-05-30 00:00:00,Mumbai,headache,gdelt,1,0.9898,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-31 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Schools in Mumbai report increased absences linked to fever,2026-05-31 00:00:00,Mumbai,fever,news_api,1,0.99,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2026-05-31 00:00:00,Mumbai,muscle pain,gdelt,1,0.9918,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2026-05-31 00:00:00,Mumbai,vomiting,news_api,1,0.9897,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2026-05-31 00:00:00,Mumbai,vomiting,gdelt,1,0.9886,1,False
+Divya Seth Shah says  Ill look for signs every day  as she remembers late daughter Mihika,2026-05-31 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"जब मिस इंडिया पर आया परेश रावल का दिल , बाद में पता चला वही हैं बॉस की बेटी",2026-05-30 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Register for the 729th 1Mby1M Roundtable for Entrepreneurs,2026-05-30 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Ebola threat : BMC sets up 10 - bed isolation ward in Kasturba hospital,2026-05-29 00:00:00,Mumbai,fever,gdelt,1,0.9595,1,False
+"कांगो से आए कारोबारी में इबोला के लक्षण ! अहमदाबाद में 4 लोग आइसोलेशन में , सरकार बोली -  डरने की जरूरत नहीं  ",2026-05-29 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Ranvir Shorey shares insight into his  The Pyramid Scheme  character of a middle - class man,2026-05-29 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+प्राइम वीडियो ने  द पिरामिड स्कीम  का ऑफिशियल ट्रेलर किया रिलीज - ,2026-05-29 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"અમદાવાદ સિવિલમાં દાખલ કૉંગોથી આવેલા ઈબોલાના શંકાસ્પદ દર્દીનો રિપોર્ટ નેગેટિવ , તંત્રને હાશકારો",2026-05-28 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Ebola Scare In India : After Uganda Woman , 4 People From Congo Isolated In Ahmedabad - Should You Be Worried ? ",2026-05-28 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"નર્મદાના વરખડમાં ડ્રગ્સ રેકેટની આશંકાએ મુંબઈ પોલીસના દરોડા : સાંસદ મનસુખ વસાવા ભડક્યા , કહ્યું -  નર્મદા જિલ્લા પોલીસને સસ્પેન્ડ કરો  ",2026-05-28 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Congo traveller tests negative for Ebola , positive for Falciparum Malaria",2026-05-28 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"India on alert as Ebola fears surface in Bengaluru and Gujarat , authorities tighten screening",2026-05-28 00:00:00,Mumbai,fever,gdelt,1,0.8723,1,False
+India tightens screening after 2 suspected Ebola cases surface,2026-05-28 00:00:00,Mumbai,fever,gdelt,1,0.9687,1,False
+Divya Bhaskar Morning News Brief Supreme Court SIR is not illegal,2026-05-28 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Shraddha Kapoor Grooves to Michael Jackson  Bad  with Beau Rahul,2026-05-27 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Businessman from Congo and three others isolated in Ahmedabad hospitals , samples sent for Ebola testing",2026-05-27 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Bizman from Congo and three others isolated in Ahmedabad hospitals , samples sent for Ebola testing",2026-05-27 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Gujarat Quarantines 4 Over Suspected Ebola Exposure,2026-05-27 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Ebola alert in Gujarat : Man arriving from Congo quarantined in Ahmedabad , sample sent for testing | Gujarat",2026-05-27 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Nautapa :  नवतपा  च्या पहिल्याच दिवशी महाराष्ट्रात पारा 47 अंशापार ; रस्त्यांवर शुकशुकाट , 9 दिवस पारा चढण्यामागचं कारण काय ? ",2026-05-27 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Akshara Singh Delighted to Share Screen Space with Akshay Kumar ; Expresses Pride as Bhojpuri Language Gains a Grand Platform,2026-05-26 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"DGCA issues Ebola preparedness SOP for airlines operating flights linked to Uganda , Congo",2026-05-25 00:00:00,Mumbai,fever,gdelt,1,0.9621,1,False
+  OUR ONLY DEMAND IS A HOME  ,2026-05-25 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+द पिरामिड स्कीम का प्रीमियर पांच जून को प्राइम वीडियो पर होगा,2026-05-25 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Ranvir Shorey , Paramvir Singh Cheema  The Pyramid Scheme  to premiere on June 5",2026-05-25 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"मत जाना ये देश … भारत सरकार ने कर दिया सावधान , फिर छाया खौफनाक वायरस का साया",2026-05-25 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Centre to launch Rs 32 . 15 cr fisheries projects in Northeast on May 25,2026-05-24 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Ebola outbreak : Passenger screening commences at Pune airport,2026-05-24 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+द वायरल फीवर के  सपने वर्सेज एवरीवन 2  ने आईएमडीबी पर हासिल किया नंबर 1 स्थान - ,2026-05-23 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Register for the 728th 1Mby1M Roundtable for Entrepreneurs,2026-05-22 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Will cancer treatment provide relief from chemotherapy will new 7 minute injection work wonders कैंसर के इलाज में कीमोथैरेपी से मिलेगा छुटकारा , नया 7 - मिनट वाला इंजेक्शन करेगा चमत्कार ?, India News in Hindi",2026-05-20 00:00:00,Mumbai,fever,gdelt,1,0.6066,1,False
+"Amitabh Bachchan Admitted To Nanawati hospital in mumbai , report , source said - its a routine checkup",2026-05-20 00:00:00,Mumbai,fever,gdelt,1,0.972,1,False
+Surat Factory Theft Accused Caught ; Rs 5 Lakh Found,2026-05-20 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+Amitabh Bachchan Admitted Nanavati Hospital A - Wing ; Abhishek Visit,2026-05-19 00:00:00,Mumbai,fever,gdelt,1,0.9595,1,False
+"Madhuri Dixit was four months pregnant , but rehearsed for 13 hours for one step in  Dola Re Dola , didnt ask Saroj Khan to change it :  She had fever , felt dizzy  ",2026-05-19 00:00:00,Mumbai,fever,gdelt,1,0.4989,0,False
+Pregnant Madhuri Dixit rehearsed for 13 hours to get one  Dola Re  step right :  She was dizzy  | Bollywood News,2026-05-19 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+HT Media pulls plug on FM radio business after mounting losses,2026-05-19 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"  Who Your Gynac  Season 2 trailer shows Saba Azad balancing dreams , doubts and more",2026-05-18 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+कोरोना पेक्षाही जीवघेणा हंता व्हायरसच्या  या  साध्या लक्षणांकडे अजिबात दुर्लक्ष करु नका ; सुरुवातीची लक्षणं तुम्हाला नाही ना ? जाणून घ्या,2026-05-18 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Saba Azad says her  Who Your Gynac ? character is gloriously imperfect , fumbling in new season",2026-05-18 00:00:00,Mumbai,fever,gdelt,1,0.6066,1,False
+EBOLA ALERT : जागतिक आरोग्य संघटनेने जगभर जाहीर केला ईबोला अलर्ट,2026-05-17 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+"Prakash Mehra Death Anniversary : Zanjeer Movie Script , Amitabh Bachchan Angry Young Man Journey",2026-05-17 00:00:00,Mumbai,fever,gdelt,1,0.9035,1,False
+FIFA fever grips India : Fans rush to book World Cup 2026 trips despite high airfares and rupee woes,2026-05-17 00:00:00,Mumbai,fever,gdelt,1,0.3757,0,False
+"Sonali Kulkarni journey from acting to podcasting :  I participate , I am not a mere listener  ",2026-05-26 00:00:00,Mumbai,chikungunya,gdelt,1,0.9035,1,False
+"Mumbai Preps For Monsoon : 1 , 700 Beds Reserved , Anti - Dengue Drives Every 15 Days As Vector Disease Cases Rise",2026-05-06 00:00:00,Mumbai,chikungunya,gdelt,1,0.9763,1,False
+"IPL 2026 : दुखापतींचा ससेमिरा , १२ शस्त्रक्रिया तरीही हरला नाही , निवृत्तीनंतर आशिष नेहराने कसं उभारलं ७१ कोटींचं साम्राज्य - Marathi News | How A Broken Fast Bowler From Sadar Bazaar Now Gujarat Titans Coach Ashish Nehra Built A 71 Crore Empire With...",2026-05-05 00:00:00,Mumbai,chikungunya,gdelt,1,0.9035,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-03 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-04 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for body ache,2026-05-10 00:00:00,Mumbai,body ache,news_api,1,0.9916,1,False
+Mumbai clinics report surge in patients with loss of appetite,2026-05-13 00:00:00,Mumbai,loss of appetite,news_api,1,0.9911,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2026-05-14 00:00:00,Mumbai,vomiting,news_api,1,0.9886,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2026-05-15 00:00:00,Mumbai,loss of appetite,news_api,1,0.99,1,False
+Schools in Mumbai report increased absences linked to vomiting,2026-05-16 00:00:00,Mumbai,vomiting,gdelt,1,0.9918,1,False
+Health officials in Mumbai confirm rise in rash cases,2026-05-17 00:00:00,Mumbai,rash,gdelt,1,0.9898,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-18 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2026-05-19 00:00:00,Mumbai,vomiting,gdelt,1,0.9926,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-20 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Schools in Mumbai report increased absences linked to vomiting,2026-05-20 00:00:00,Mumbai,vomiting,news_api,1,0.9918,1,False
+Mumbai clinics report surge in patients with fever,2026-05-21 00:00:00,Mumbai,fever,gdelt,1,0.99,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2026-05-21 00:00:00,Mumbai,muscle pain,gdelt,1,0.9905,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2026-05-21 00:00:00,Mumbai,loss of appetite,news_api,1,0.9919,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2026-05-22 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9918,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-22 00:00:00,Mumbai,fever,gdelt,1,0.9886,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-23 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Health officials in Mumbai confirm rise in body ache cases,2026-05-23 00:00:00,Mumbai,body ache,gdelt,1,0.9893,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-23 00:00:00,Mumbai,fever,news_api,1,0.9886,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-23 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai hospital sees uptick in emergency visits for muscle pain,2026-05-24 00:00:00,Mumbai,muscle pain,gdelt,1,0.9918,1,False
+Health officials in Mumbai confirm rise in rash cases,2026-05-24 00:00:00,Mumbai,rash,news_api,1,0.9898,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-24 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai clinics report surge in patients with muscle pain,2026-05-25 00:00:00,Mumbai,muscle pain,news_api,1,0.9914,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-25 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Health officials in Mumbai confirm rise in fever cases,2026-05-25 00:00:00,Mumbai,fever,news_api,1,0.9889,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2026-05-26 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9919,1,False
+Local health department monitoring cluster of body ache in Mumbai,2026-05-26 00:00:00,Mumbai,body ache,news_api,1,0.9894,1,False
+Health officials in Mumbai confirm rise in body ache cases,2026-05-26 00:00:00,Mumbai,body ache,gdelt,1,0.9893,1,False
+Schools in Mumbai report increased absences linked to vomiting,2026-05-26 00:00:00,Mumbai,vomiting,news_api,1,0.9918,1,False
+Schools in Mumbai report increased absences linked to body ache,2026-05-27 00:00:00,Mumbai,body ache,gdelt,1,0.9916,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-27 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai clinics report surge in patients with loss of appetite,2026-05-27 00:00:00,Mumbai,loss of appetite,news_api,1,0.9911,1,False
+Health officials in Mumbai confirm rise in headache cases,2026-05-27 00:00:00,Mumbai,headache,news_api,1,0.9898,1,False
+Health officials in Mumbai confirm rise in body ache cases,2026-05-28 00:00:00,Mumbai,body ache,gdelt,1,0.9893,1,False
+Health officials in Mumbai confirm rise in rash cases,2026-05-28 00:00:00,Mumbai,rash,gdelt,1,0.9898,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2026-05-28 00:00:00,Mumbai,muscle pain,gdelt,1,0.9916,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-28 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Schools in Mumbai report increased absences linked to loss of appetite,2026-05-29 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9919,1,False
+Health officials in Mumbai confirm rise in fever cases,2026-05-29 00:00:00,Mumbai,fever,news_api,1,0.9889,1,False
+Mumbai clinics report surge in patients with fever,2026-05-29 00:00:00,Mumbai,fever,news_api,1,0.99,1,False
+Mumbai clinics report surge in patients with rash,2026-05-29 00:00:00,Mumbai,rash,news_api,1,0.9916,1,False
+Health officials in Mumbai confirm rise in headache cases,2026-05-29 00:00:00,Mumbai,headache,gdelt,1,0.9898,1,False
+Health officials in Mumbai confirm rise in body ache cases,2026-05-30 00:00:00,Mumbai,body ache,gdelt,1,0.9893,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2026-05-30 00:00:00,Mumbai,muscle pain,news_api,1,0.9916,1,False
+Schools in Mumbai report increased absences linked to fever,2026-05-30 00:00:00,Mumbai,fever,news_api,1,0.99,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2026-05-30 00:00:00,Mumbai,headache,gdelt,1,0.9915,1,False
+Schools in Mumbai report increased absences linked to vomiting,2026-05-31 00:00:00,Mumbai,vomiting,gdelt,1,0.9918,1,False
+Local health department monitoring cluster of fever in Mumbai,2026-05-31 00:00:00,Mumbai,fever,gdelt,1,0.9886,1,False
+Mumbai clinics report surge in patients with fever,2026-05-31 00:00:00,Mumbai,fever,gdelt,1,0.99,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2026-05-31 00:00:00,Mumbai,nausea,news_api,1,0.9923,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-31 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Health officials in Mumbai confirm rise in headache cases,2026-05-31 00:00:00,Mumbai,headache,gdelt,1,0.9898,1,False
+6 injured after chlorine gas leak from closed sewage plant near IIM Mumbai campus gate,2026-05-31 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+"मुंबईला डेंग्यू , मलेरियाचा विळखा ! 32 लाख घरांची तपासणी … 37 हजार ठिकाणी आढळला एडीस , एनेफिलीस डासांचाही उच्छाद",2026-05-29 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+"Congo traveller tests negative for Ebola , positive for Falciparum Malaria",2026-05-28 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+"मुंबई में रिश्तों का कत्ल : घर में ही 15 साल की मासूम बनी हवस का शिकार , पुलिस ने सगे भाई और दादा को किया गिरफ्तार | Mumbai Shame : 15 - Year - Old Minor Assaulted Inside Her Own House ; Own Brother and Grandfather Arrested",2026-05-27 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+India drug lifeline to Africa disrupted by Iran war,2026-05-27 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+From Barriers to Architecture : How Security Design Is Reshaping India Urban Homes,2026-05-26 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+BMC growing dependence on consultants sparks political backlash | Mumbai News,2026-05-23 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+BMC plans to eliminate Mumbai 147  garbage vulnerable points  ,2026-05-17 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+Theyve lived next to Mumbai garbage mountain for years . Now the world is taking notice . | Mumbai News,2026-05-17 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+Mumbai Goregaon Creek Bridge : BMC new link to ease Lokhandwala traffic,2026-05-15 00:00:00,Mumbai,malaria,gdelt,1,0.697,1,False
+Shakti Yadav : Meet Shakti Yadav : 27 - year - old cleaning and feeding Mumbai with 20 plastic bottles in exchange for one hot meal at a time,2026-05-13 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+ചൂടിനെ നേരിടാം കരുതലോടെ - Keraleeyam Web Magazine,2026-05-10 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+Dua Lipa South Africa safari sparks buzz : 5 best reserves for Indians,2026-05-09 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+From Barriers to Architecture : How Security Design Is Reshaping India Urban Homes,2026-05-08 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+"Mumbai Preps For Monsoon : 1 , 700 Beds Reserved , Anti - Dengue Drives Every 15 Days As Vector Disease Cases Rise",2026-05-06 00:00:00,Mumbai,malaria,gdelt,1,0.9763,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-05 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-05 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-09 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-10 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-11 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-11 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-21 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-23 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-24 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-29 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-01 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-04 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-14 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-14 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-18 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-19 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-20 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-20 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-30 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+6 injured after chlorine gas leak from closed sewage plant near IIM Mumbai campus gate,2026-05-31 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+"मुंबईला डेंग्यू , मलेरियाचा विळखा ! 32 लाख घरांची तपासणी … 37 हजार ठिकाणी आढळला एडीस , एनेफिलीस डासांचाही उच्छाद",2026-05-29 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+"Congo traveller tests negative for Ebola , positive for Falciparum Malaria",2026-05-28 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+"मुंबई में रिश्तों का कत्ल : घर में ही 15 साल की मासूम बनी हवस का शिकार , पुलिस ने सगे भाई और दादा को किया गिरफ्तार | Mumbai Shame : 15 - Year - Old Minor Assaulted Inside Her Own House ; Own Brother and Grandfather Arrested",2026-05-27 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+India drug lifeline to Africa disrupted by Iran war,2026-05-27 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+From Barriers to Architecture : How Security Design Is Reshaping India Urban Homes,2026-05-26 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+BMC growing dependence on consultants sparks political backlash | Mumbai News,2026-05-23 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+BMC plans to eliminate Mumbai 147  garbage vulnerable points  ,2026-05-17 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+Theyve lived next to Mumbai garbage mountain for years . Now the world is taking notice . | Mumbai News,2026-05-17 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+Mumbai Goregaon Creek Bridge : BMC new link to ease Lokhandwala traffic,2026-05-15 00:00:00,Mumbai,malaria,gdelt,1,0.697,1,False
+Shakti Yadav : Meet Shakti Yadav : 27 - year - old cleaning and feeding Mumbai with 20 plastic bottles in exchange for one hot meal at a time,2026-05-13 00:00:00,Mumbai,malaria,gdelt,1,0.901,1,False
+ചൂടിനെ നേരിടാം കരുതലോടെ - Keraleeyam Web Magazine,2026-05-10 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+Dua Lipa South Africa safari sparks buzz : 5 best reserves for Indians,2026-05-09 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+From Barriers to Architecture : How Security Design Is Reshaping India Urban Homes,2026-05-08 00:00:00,Mumbai,malaria,gdelt,1,0.9035,1,False
+"Mumbai Preps For Monsoon : 1 , 700 Beds Reserved , Anti - Dengue Drives Every 15 Days As Vector Disease Cases Rise",2026-05-06 00:00:00,Mumbai,malaria,gdelt,1,0.9763,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-01 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-04 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-11 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-14 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-14 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-18 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2026-05-19 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2026-05-20 00:00:00,Mumbai,fever,gdelt,0,0.0106,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-20 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2026-05-30 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False

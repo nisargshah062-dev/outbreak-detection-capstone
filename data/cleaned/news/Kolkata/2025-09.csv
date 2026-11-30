@@ -1,0 +1,711 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local health department monitoring cluster of fever in Kolkata,2025-09-01,Kolkata,fever,gdelt,1,0.9241,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-01,Kolkata,fever,news_api,1,0.9251,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-03,Kolkata,cough,news_api,1,0.923,1,False
+Kolkata clinics report surge in patients with headache,2025-09-04,Kolkata,headache,gdelt,1,0.9307,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-04,Kolkata,sore throat,news_api,1,0.9364,1,False
+Kolkata clinics report surge in patients with chills,2025-09-05,Kolkata,chills,gdelt,1,0.935,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-05,Kolkata,shortness of breath,news_api,1,0.9338,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-07,Kolkata,fatigue,gdelt,1,0.9332,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-09,Kolkata,sore throat,gdelt,1,0.9342,1,False
+Kolkata clinics report surge in patients with fever,2025-09-10,Kolkata,fever,news_api,1,0.9201,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-10,Kolkata,chills,gdelt,1,0.9399,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-14,Kolkata,sore throat,gdelt,1,0.923,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-01 00:00:00,Kolkata,fever,gdelt,1,0.9257,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-01 00:00:00,Kolkata,cough,gdelt,1,0.9237,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-02 00:00:00,Kolkata,fatigue,gdelt,1,0.9323,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-02 00:00:00,Kolkata,chills,gdelt,1,0.9384,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-04 00:00:00,Kolkata,fever,gdelt,1,0.924,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-06 00:00:00,Kolkata,cough,news_api,1,0.9375,1,False
+Kolkata clinics report surge in patients with cough,2025-09-07 00:00:00,Kolkata,cough,gdelt,1,0.9328,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-07 00:00:00,Kolkata,sore throat,news_api,1,0.9205,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-08 00:00:00,Kolkata,headache,news_api,1,0.9343,1,False
+Kolkata clinics report surge in patients with headache,2025-09-09 00:00:00,Kolkata,headache,news_api,1,0.931,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-10 00:00:00,Kolkata,fever,gdelt,1,0.9268,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-10 00:00:00,Kolkata,chills,news_api,1,0.938,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-12 00:00:00,Kolkata,sore throat,gdelt,1,0.9363,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-15 00:00:00,Kolkata,shortness of breath,news_api,1,0.9188,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-16 00:00:00,Kolkata,chills,gdelt,1,0.9368,1,False
+Kolkata clinics report surge in patients with body ache,2025-09-27 00:00:00,Kolkata,body ache,gdelt,1,0.9361,1,False
+Kolkata clinics report surge in patients with headache,2025-09-01 00:00:00,Kolkata,headache,news_api,1,0.9294,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-02 00:00:00,Kolkata,shortness of breath,news_api,1,0.9333,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-02 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9309,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-02 00:00:00,Kolkata,sore throat,news_api,1,0.9344,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-03 00:00:00,Kolkata,fatigue,gdelt,1,0.9375,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-04 00:00:00,Kolkata,sore throat,news_api,1,0.939,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-05 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9318,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-05 00:00:00,Kolkata,chills,news_api,1,0.9415,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-05 00:00:00,Kolkata,cough,news_api,1,0.9415,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-07 00:00:00,Kolkata,headache,gdelt,1,0.9347,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-11 00:00:00,Kolkata,sore throat,gdelt,1,0.9339,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-11 00:00:00,Kolkata,sore throat,gdelt,1,0.9291,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-13 00:00:00,Kolkata,headache,news_api,1,0.9301,1,False
+Kolkata hospital sees uptick in emergency visits for loss of appetite,2025-09-27 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9405,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-01 00:00:00,Kolkata,chills,gdelt,1,0.9387,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-01 00:00:00,Kolkata,fever,news_api,1,0.9243,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-02 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9394,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-04 00:00:00,Kolkata,fever,news_api,1,0.9278,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-05 00:00:00,Kolkata,shortness of breath,news_api,1,0.9353,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-06 00:00:00,Kolkata,fever,news_api,1,0.9273,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-07 00:00:00,Kolkata,shortness of breath,news_api,1,0.9379,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-09 00:00:00,Kolkata,chills,news_api,1,0.9379,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-10 00:00:00,Kolkata,sore throat,news_api,1,0.9393,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-12 00:00:00,Kolkata,fatigue,news_api,1,0.9374,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-15 00:00:00,Kolkata,fever,news_api,1,0.9112,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-27 00:00:00,Kolkata,chills,news_api,1,0.9369,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-01 00:00:00,Kolkata,fatigue,gdelt,1,0.9369,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-01 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9325,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-01 00:00:00,Kolkata,fever,news_api,1,0.9116,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-02 00:00:00,Kolkata,fever,gdelt,1,0.9241,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-02 00:00:00,Kolkata,fever,news_api,1,0.9251,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-04 00:00:00,Kolkata,cough,news_api,1,0.923,1,False
+Kolkata clinics report surge in patients with headache,2025-09-05 00:00:00,Kolkata,headache,gdelt,1,0.9307,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-05 00:00:00,Kolkata,sore throat,news_api,1,0.9364,1,False
+Kolkata clinics report surge in patients with chills,2025-09-06 00:00:00,Kolkata,chills,gdelt,1,0.935,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-06 00:00:00,Kolkata,shortness of breath,news_api,1,0.9338,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-08 00:00:00,Kolkata,fatigue,gdelt,1,0.9332,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-10 00:00:00,Kolkata,sore throat,gdelt,1,0.9342,1,False
+Kolkata clinics report surge in patients with fever,2025-09-11 00:00:00,Kolkata,fever,news_api,1,0.9201,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-11 00:00:00,Kolkata,chills,gdelt,1,0.9399,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-15 00:00:00,Kolkata,sore throat,gdelt,1,0.923,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-01 00:00:00,Kolkata,fever,gdelt,1,0.9274,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-02 00:00:00,Kolkata,fatigue,gdelt,1,0.9327,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-03 00:00:00,Kolkata,headache,news_api,1,0.9197,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-05 00:00:00,Kolkata,fatigue,gdelt,1,0.9315,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-05 00:00:00,Kolkata,fever,news_api,1,0.9223,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-06 00:00:00,Kolkata,sore throat,news_api,1,0.9359,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-06 00:00:00,Kolkata,sore throat,news_api,1,0.9349,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-08 00:00:00,Kolkata,sore throat,news_api,1,0.9294,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-08 00:00:00,Kolkata,fatigue,news_api,1,0.9367,1,False
+Kolkata clinics report surge in patients with cough,2025-09-13 00:00:00,Kolkata,cough,gdelt,1,0.9323,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-16 00:00:00,Kolkata,cough,gdelt,1,0.9217,1,False
+Local health department monitoring cluster of vomiting in Kolkata,2025-09-26 00:00:00,Kolkata,vomiting,gdelt,1,0.9406,1,False
+Health officials in Kolkata confirm rise in chills cases,2025-09-02 00:00:00,Kolkata,chills,news_api,1,0.9228,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-02 00:00:00,Kolkata,cough,gdelt,1,0.9338,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-03 00:00:00,Kolkata,fever,news_api,1,0.9123,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-04 00:00:00,Kolkata,fever,news_api,0,0.0699,0,True
+Schools in Kolkata report increased absences linked to fever,2025-09-04 00:00:00,Kolkata,fever,gdelt,1,0.923,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-04 00:00:00,Kolkata,sore throat,news_api,1,0.9172,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-05 00:00:00,Kolkata,fatigue,news_api,1,0.9358,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-06 00:00:00,Kolkata,cough,gdelt,1,0.9226,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-10 00:00:00,Kolkata,sore throat,news_api,1,0.9297,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-13 00:00:00,Kolkata,chills,gdelt,1,0.9361,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-18 00:00:00,Kolkata,shortness of breath,news_api,1,0.9322,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-01 00:00:00,Kolkata,fatigue,gdelt,1,0.9409,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-03 00:00:00,Kolkata,fatigue,gdelt,1,0.9363,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-03 00:00:00,Kolkata,sore throat,gdelt,1,0.9331,1,False
+Kolkata clinics report surge in patients with cough,2025-09-03 00:00:00,Kolkata,cough,news_api,1,0.9337,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-04 00:00:00,Kolkata,fatigue,news_api,1,0.9193,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-04 00:00:00,Kolkata,sore throat,gdelt,1,0.9188,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-07 00:00:00,Kolkata,shortness of breath,news_api,1,0.9338,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-10 00:00:00,Kolkata,cough,gdelt,1,0.9189,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-10 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9321,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-10 00:00:00,Kolkata,chills,gdelt,1,0.9328,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-12 00:00:00,Kolkata,shortness of breath,news_api,1,0.9212,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-01 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9186,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-02 00:00:00,Kolkata,fatigue,gdelt,1,0.9369,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-02 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9325,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-02 00:00:00,Kolkata,fever,news_api,1,0.9116,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-03 00:00:00,Kolkata,fever,gdelt,1,0.9241,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-03 00:00:00,Kolkata,fever,news_api,1,0.9251,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-05 00:00:00,Kolkata,cough,news_api,1,0.923,1,False
+Kolkata clinics report surge in patients with headache,2025-09-06 00:00:00,Kolkata,headache,gdelt,1,0.9307,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-06 00:00:00,Kolkata,sore throat,news_api,1,0.9364,1,False
+Kolkata clinics report surge in patients with chills,2025-09-07 00:00:00,Kolkata,chills,gdelt,1,0.935,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-09 00:00:00,Kolkata,fatigue,gdelt,1,0.9332,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-11 00:00:00,Kolkata,sore throat,gdelt,1,0.9342,1,False
+Kolkata clinics report surge in patients with fever,2025-09-12 00:00:00,Kolkata,fever,news_api,1,0.9201,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-12 00:00:00,Kolkata,chills,gdelt,1,0.9399,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-16 00:00:00,Kolkata,sore throat,gdelt,1,0.923,1,False
+Kolkata clinics report surge in patients with headache,2025-09-01 00:00:00,Kolkata,headache,gdelt,1,0.9309,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-01 00:00:00,Kolkata,sore throat,news_api,1,0.9197,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-02 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9334,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-03 00:00:00,Kolkata,headache,news_api,1,0.9209,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-04 00:00:00,Kolkata,cough,gdelt,1,0.9423,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-04 00:00:00,Kolkata,shortness of breath,news_api,1,0.9221,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-05 00:00:00,Kolkata,chills,gdelt,1,0.935,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-05 00:00:00,Kolkata,fatigue,gdelt,1,0.9343,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-06 00:00:00,Kolkata,fever,gdelt,1,0.9267,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-06 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9312,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-07 00:00:00,Kolkata,sore throat,gdelt,1,0.9369,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-07 00:00:00,Kolkata,fatigue,news_api,1,0.9382,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-07 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9326,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-09 00:00:00,Kolkata,shortness of breath,gdelt,1,0.934,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-09 00:00:00,Kolkata,fatigue,news_api,1,0.9199,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-09 00:00:00,Kolkata,headache,gdelt,1,0.9366,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-10 00:00:00,Kolkata,sore throat,gdelt,1,0.9356,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-11 00:00:00,Kolkata,fever,gdelt,1,0.927,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-11 00:00:00,Kolkata,fatigue,news_api,1,0.9358,1,False
+Health officials in Kolkata confirm rise in chills cases,2025-09-11 00:00:00,Kolkata,chills,news_api,1,0.9282,1,False
+Kolkata clinics report surge in patients with fever,2025-09-13 00:00:00,Kolkata,fever,gdelt,1,0.9226,1,False
+Kolkata clinics report surge in patients with cough,2025-09-15 00:00:00,Kolkata,cough,news_api,1,0.9368,1,False
+Kolkata hospital sees uptick in emergency visits for fatigue,2025-09-16 00:00:00,Kolkata,fatigue,news_api,1,0.9392,1,False
+Kolkata clinics report surge in patients with chills,2025-09-16 00:00:00,Kolkata,chills,news_api,1,0.9389,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-17 00:00:00,Kolkata,headache,news_api,1,0.9355,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-19 00:00:00,Kolkata,cough,news_api,1,0.9203,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-01 00:00:00,Kolkata,shortness of breath,news_api,1,0.9171,1,False
+Kolkata clinics report surge in patients with headache,2025-09-01 00:00:00,Kolkata,headache,news_api,1,0.9303,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-02 00:00:00,Kolkata,headache,news_api,1,0.9311,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-03 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9342,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-03 00:00:00,Kolkata,cough,news_api,1,0.9396,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-04 00:00:00,Kolkata,chills,gdelt,1,0.9337,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-04 00:00:00,Kolkata,shortness of breath,news_api,1,0.9333,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-05 00:00:00,Kolkata,fever,gdelt,1,0.9274,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-06 00:00:00,Kolkata,fatigue,gdelt,1,0.9327,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-07 00:00:00,Kolkata,headache,news_api,1,0.9197,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-09 00:00:00,Kolkata,fatigue,gdelt,1,0.9315,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-09 00:00:00,Kolkata,fever,news_api,1,0.9223,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-10 00:00:00,Kolkata,sore throat,news_api,1,0.9359,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-10 00:00:00,Kolkata,sore throat,news_api,1,0.9349,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-12 00:00:00,Kolkata,sore throat,news_api,1,0.9294,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-12 00:00:00,Kolkata,fatigue,news_api,1,0.9367,1,False
+Kolkata clinics report surge in patients with cough,2025-09-17 00:00:00,Kolkata,cough,gdelt,1,0.9323,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-20 00:00:00,Kolkata,cough,gdelt,1,0.9217,1,False
+Local health department monitoring cluster of vomiting in Kolkata,2025-09-30 00:00:00,Kolkata,vomiting,gdelt,1,0.9406,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-01 00:00:00,Kolkata,fever,news_api,1,0.927,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-01 00:00:00,Kolkata,cough,gdelt,1,0.9392,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-01 00:00:00,Kolkata,headache,gdelt,1,0.9356,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-02 00:00:00,Kolkata,sore throat,news_api,1,0.9367,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-02 00:00:00,Kolkata,headache,news_api,1,0.9304,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-02 00:00:00,Kolkata,chills,gdelt,1,0.9407,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-03 00:00:00,Kolkata,fatigue,news_api,1,0.9347,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-03 00:00:00,Kolkata,fever,news_api,1,0.9201,1,False
+Health officials in Kolkata confirm rise in chills cases,2025-09-04 00:00:00,Kolkata,chills,gdelt,1,0.9222,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-05 00:00:00,Kolkata,fatigue,gdelt,1,0.9409,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-07 00:00:00,Kolkata,fatigue,gdelt,1,0.9363,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-07 00:00:00,Kolkata,sore throat,gdelt,1,0.9331,1,False
+Kolkata clinics report surge in patients with cough,2025-09-07 00:00:00,Kolkata,cough,news_api,1,0.9337,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-08 00:00:00,Kolkata,fatigue,news_api,1,0.9193,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-08 00:00:00,Kolkata,sore throat,gdelt,1,0.9188,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-11 00:00:00,Kolkata,shortness of breath,news_api,1,0.9338,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-14 00:00:00,Kolkata,cough,gdelt,1,0.9189,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-14 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9321,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-14 00:00:00,Kolkata,chills,gdelt,1,0.9328,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-16 00:00:00,Kolkata,shortness of breath,news_api,1,0.9212,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-01 00:00:00,Kolkata,cough,gdelt,1,0.9186,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-02 00:00:00,Kolkata,fever,news_api,1,0.9238,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-02 00:00:00,Kolkata,chills,gdelt,1,0.934,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-03 00:00:00,Kolkata,fatigue,news_api,1,0.9321,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-03 00:00:00,Kolkata,shortness of breath,gdelt,1,0.932,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-04 00:00:00,Kolkata,fatigue,news_api,1,0.9365,1,False
+Kolkata clinics report surge in patients with cough,2025-09-04 00:00:00,Kolkata,cough,news_api,1,0.934,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-05 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9209,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-06 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9322,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-07 00:00:00,Kolkata,headache,gdelt,1,0.9357,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-07 00:00:00,Kolkata,headache,news_api,1,0.9341,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-08 00:00:00,Kolkata,cough,news_api,1,0.9357,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-09 00:00:00,Kolkata,cough,gdelt,1,0.9368,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-10 00:00:00,Kolkata,chills,news_api,1,0.9368,1,False
+Kolkata clinics report surge in patients with chills,2025-09-10 00:00:00,Kolkata,chills,gdelt,1,0.934,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-10 00:00:00,Kolkata,sore throat,gdelt,1,0.9346,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-12 00:00:00,Kolkata,chills,news_api,1,0.9357,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-13 00:00:00,Kolkata,fever,gdelt,1,0.9213,1,False
+Health officials in Kolkata confirm rise in chills cases,2025-09-14 00:00:00,Kolkata,chills,gdelt,1,0.9218,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-14 00:00:00,Kolkata,headache,news_api,1,0.9203,1,False
+Kolkata clinics report surge in patients with headache,2025-09-16 00:00:00,Kolkata,headache,news_api,1,0.9327,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-01 00:00:00,Kolkata,fatigue,gdelt,1,0.9355,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-01 00:00:00,Kolkata,shortness of breath,news_api,1,0.9197,1,False
+Kolkata clinics report surge in patients with headache,2025-09-01 00:00:00,Kolkata,headache,news_api,1,0.9309,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-02 00:00:00,Kolkata,sore throat,gdelt,1,0.9359,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-02 00:00:00,Kolkata,fever,news_api,1,0.927,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-03 00:00:00,Kolkata,headache,news_api,1,0.9318,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-04 00:00:00,Kolkata,fatigue,gdelt,1,0.9325,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-04 00:00:00,Kolkata,chills,gdelt,1,0.934,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-04 00:00:00,Kolkata,shortness of breath,news_api,1,0.9327,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-05 00:00:00,Kolkata,cough,gdelt,1,0.9178,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-05 00:00:00,Kolkata,chills,news_api,1,0.9412,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-06 00:00:00,Kolkata,sore throat,gdelt,1,0.9305,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-06 00:00:00,Kolkata,fever,news_api,1,0.9232,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-07 00:00:00,Kolkata,fatigue,gdelt,1,0.941,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-07 00:00:00,Kolkata,shortness of breath,gdelt,1,0.93,1,False
+Kolkata clinics report surge in patients with chills,2025-09-09 00:00:00,Kolkata,chills,gdelt,1,0.9328,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-11 00:00:00,Kolkata,chills,gdelt,1,0.9405,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-12 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9329,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-12 00:00:00,Kolkata,sore throat,news_api,1,0.9333,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-13 00:00:00,Kolkata,fatigue,gdelt,1,0.9179,1,False
+Health officials in Kolkata confirm rise in chills cases,2025-09-17 00:00:00,Kolkata,chills,news_api,1,0.9213,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-01 00:00:00,Kolkata,sore throat,news_api,1,0.9375,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-01 00:00:00,Kolkata,fatigue,gdelt,1,0.937,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-01 00:00:00,Kolkata,sore throat,gdelt,1,0.9301,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-02 00:00:00,Kolkata,shortness of breath,news_api,1,0.928,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-02 00:00:00,Kolkata,fever,gdelt,1,0.9135,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-03 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9318,1,False
+Kolkata clinics report surge in patients with chills,2025-09-04 00:00:00,Kolkata,chills,gdelt,1,0.9353,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-05 00:00:00,Kolkata,fever,gdelt,1,0.9257,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-05 00:00:00,Kolkata,cough,gdelt,1,0.9237,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-06 00:00:00,Kolkata,fatigue,gdelt,1,0.9323,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-06 00:00:00,Kolkata,chills,gdelt,1,0.9384,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-08 00:00:00,Kolkata,fever,gdelt,1,0.924,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-10 00:00:00,Kolkata,cough,news_api,1,0.9375,1,False
+Kolkata clinics report surge in patients with cough,2025-09-11 00:00:00,Kolkata,cough,gdelt,1,0.9328,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-11 00:00:00,Kolkata,sore throat,news_api,1,0.9205,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-12 00:00:00,Kolkata,headache,news_api,1,0.9343,1,False
+Kolkata clinics report surge in patients with headache,2025-09-13 00:00:00,Kolkata,headache,news_api,1,0.931,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-14 00:00:00,Kolkata,fever,gdelt,1,0.9268,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-14 00:00:00,Kolkata,chills,news_api,1,0.938,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-16 00:00:00,Kolkata,sore throat,gdelt,1,0.9363,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-19 00:00:00,Kolkata,shortness of breath,news_api,1,0.9188,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-20 00:00:00,Kolkata,chills,gdelt,1,0.9368,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-01 00:00:00,Kolkata,fatigue,news_api,1,0.9202,1,False
+Kolkata hospital sees uptick in emergency visits for fatigue,2025-09-02 00:00:00,Kolkata,fatigue,news_api,1,0.9358,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-03 00:00:00,Kolkata,shortness of breath,gdelt,1,0.934,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-04 00:00:00,Kolkata,fatigue,news_api,1,0.936,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-04 00:00:00,Kolkata,cough,news_api,1,0.9363,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-04 00:00:00,Kolkata,headache,gdelt,1,0.922,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-05 00:00:00,Kolkata,sore throat,news_api,1,0.9375,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-05 00:00:00,Kolkata,fatigue,gdelt,1,0.937,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-05 00:00:00,Kolkata,sore throat,gdelt,1,0.9301,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-06 00:00:00,Kolkata,shortness of breath,news_api,1,0.928,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-06 00:00:00,Kolkata,fever,gdelt,1,0.9135,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-07 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9318,1,False
+Kolkata clinics report surge in patients with chills,2025-09-08 00:00:00,Kolkata,chills,gdelt,1,0.9353,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-09 00:00:00,Kolkata,fever,gdelt,1,0.9257,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-09 00:00:00,Kolkata,cough,gdelt,1,0.9237,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-10 00:00:00,Kolkata,fatigue,gdelt,1,0.9323,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-10 00:00:00,Kolkata,chills,gdelt,1,0.9384,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-12 00:00:00,Kolkata,fever,gdelt,1,0.924,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-14 00:00:00,Kolkata,cough,news_api,1,0.9375,1,False
+Kolkata clinics report surge in patients with cough,2025-09-15 00:00:00,Kolkata,cough,gdelt,1,0.9328,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-15 00:00:00,Kolkata,sore throat,news_api,1,0.9205,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-16 00:00:00,Kolkata,headache,news_api,1,0.9343,1,False
+Kolkata clinics report surge in patients with headache,2025-09-17 00:00:00,Kolkata,headache,news_api,1,0.931,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-18 00:00:00,Kolkata,fever,gdelt,1,0.9268,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-18 00:00:00,Kolkata,chills,news_api,1,0.938,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-20 00:00:00,Kolkata,sore throat,gdelt,1,0.9363,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-23 00:00:00,Kolkata,shortness of breath,news_api,1,0.9188,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-24 00:00:00,Kolkata,chills,gdelt,1,0.9368,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-01 00:00:00,Kolkata,fatigue,news_api,1,0.9098,1,False
+Kolkata hospital sees uptick in emergency visits for fatigue,2025-09-02 00:00:00,Kolkata,fatigue,news_api,1,0.9252,1,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-03 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9328,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-04 00:00:00,Kolkata,fatigue,news_api,1,0.9252,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-04 00:00:00,Kolkata,cough,news_api,1,0.9258,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-04 00:00:00,Kolkata,headache,gdelt,1,0.9095,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-05 00:00:00,Kolkata,sore throat,news_api,1,0.926,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-05 00:00:00,Kolkata,fatigue,gdelt,1,0.9292,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-05 00:00:00,Kolkata,sore throat,gdelt,1,0.9209,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-06 00:00:00,Kolkata,shortness of breath,news_api,1,0.918,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-06 00:00:00,Kolkata,fever,gdelt,1,0.9012,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-07 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9232,1,False
+Kolkata clinics report surge in patients with chills,2025-09-08 00:00:00,Kolkata,chills,gdelt,1,0.9263,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-09 00:00:00,Kolkata,fever,gdelt,1,0.9138,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-09 00:00:00,Kolkata,cough,gdelt,1,0.9143,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-10 00:00:00,Kolkata,fatigue,gdelt,1,0.9228,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-10 00:00:00,Kolkata,chills,gdelt,1,0.9263,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-12 00:00:00,Kolkata,fever,gdelt,1,0.9154,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-14 00:00:00,Kolkata,cough,news_api,1,0.9299,1,False
+Kolkata clinics report surge in patients with cough,2025-09-15 00:00:00,Kolkata,cough,gdelt,1,0.9235,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-15 00:00:00,Kolkata,sore throat,news_api,1,0.9104,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-16 00:00:00,Kolkata,headache,news_api,1,0.9221,1,False
+Kolkata clinics report surge in patients with headache,2025-09-17 00:00:00,Kolkata,headache,news_api,1,0.9199,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-18 00:00:00,Kolkata,fever,gdelt,1,0.9178,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-18 00:00:00,Kolkata,chills,news_api,1,0.9304,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-20 00:00:00,Kolkata,sore throat,gdelt,1,0.9288,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-23 00:00:00,Kolkata,shortness of breath,news_api,1,0.908,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-24 00:00:00,Kolkata,chills,gdelt,1,0.9283,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-01 00:00:00,Kolkata,fatigue,news_api,1,0.9763,1,False
+Kolkata hospital sees uptick in emergency visits for fatigue,2025-09-02 00:00:00,Kolkata,fatigue,news_api,1,0.9809,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-02 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9816,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-03 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-03 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9778,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-04 00:00:00,Kolkata,fatigue,news_api,1,0.9844,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-04 00:00:00,Kolkata,cough,news_api,1,0.9809,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-04 00:00:00,Kolkata,headache,gdelt,1,0.9778,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-05 00:00:00,Kolkata,sore throat,news_api,1,0.9813,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-05 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-05 00:00:00,Kolkata,fatigue,gdelt,1,0.9811,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-05 00:00:00,Kolkata,sore throat,gdelt,1,0.98,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-06 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-06 00:00:00,Kolkata,shortness of breath,news_api,1,0.9803,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-06 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-07 00:00:00,Kolkata,fatigue,gdelt,1,0.9844,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-07 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9778,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-08 00:00:00,Kolkata,shortness of breath,news_api,1,0.9803,1,False
+Kolkata clinics report surge in patients with chills,2025-09-08 00:00:00,Kolkata,chills,gdelt,1,0.9811,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-08 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata clinics report surge in patients with fever,2025-09-08 00:00:00,Kolkata,fever,gdelt,1,0.9795,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-09 00:00:00,Kolkata,fever,gdelt,1,0.9784,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-09 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Health officials in Kolkata confirm rise in cough cases,2025-09-09 00:00:00,Kolkata,cough,gdelt,1,0.9744,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-09 00:00:00,Kolkata,fatigue,news_api,1,0.9763,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-10 00:00:00,Kolkata,headache,gdelt,1,0.9778,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-10 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Kolkata clinics report surge in patients with fatigue,2025-09-10 00:00:00,Kolkata,fatigue,gdelt,1,0.9828,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-10 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-10 00:00:00,Kolkata,chills,gdelt,1,0.9804,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-11 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-11 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-11 00:00:00,Kolkata,fatigue,gdelt,1,0.9844,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-11 00:00:00,Kolkata,cough,news_api,1,0.9744,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-11 00:00:00,Kolkata,fever,gdelt,1,0.9784,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-12 00:00:00,Kolkata,fever,gdelt,1,0.9807,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-12 00:00:00,Kolkata,fatigue,news_api,1,0.9811,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-12 00:00:00,Kolkata,sore throat,news_api,1,0.98,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-12 00:00:00,Kolkata,cough,news_api,1,0.984,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-12 00:00:00,Kolkata,headache,news_api,1,0.9801,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-13 00:00:00,Kolkata,fever,news_api,1,0.9807,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-13 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata clinics report surge in patients with chills,2025-09-13 00:00:00,Kolkata,chills,gdelt,1,0.9811,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-13 00:00:00,Kolkata,cough,gdelt,1,0.984,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-13 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-13 00:00:00,Kolkata,fever,news_api,1,0.9784,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-13 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9816,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-13 00:00:00,Kolkata,headache,gdelt,1,0.9826,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-14 00:00:00,Kolkata,fatigue,news_api,1,0.9844,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-14 00:00:00,Kolkata,cough,news_api,1,0.9782,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-14 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9778,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-14 00:00:00,Kolkata,shortness of breath,news_api,1,0.9816,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-14 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-15 00:00:00,Kolkata,shortness of breath,news_api,1,0.9803,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-15 00:00:00,Kolkata,cough,gdelt,1,0.984,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-15 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-15 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-15 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata clinics report surge in patients with cough,2025-09-15 00:00:00,Kolkata,cough,gdelt,1,0.9816,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-15 00:00:00,Kolkata,sore throat,news_api,1,0.9744,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-16 00:00:00,Kolkata,shortness of breath,news_api,1,0.9816,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-16 00:00:00,Kolkata,headache,news_api,1,0.9819,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-16 00:00:00,Kolkata,fever,news_api,1,0.9807,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-16 00:00:00,Kolkata,fatigue,news_api,1,0.9763,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-17 00:00:00,Kolkata,fatigue,gdelt,1,0.9844,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-17 00:00:00,Kolkata,chills,gdelt,1,0.9804,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-17 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-17 00:00:00,Kolkata,headache,gdelt,1,0.9826,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-17 00:00:00,Kolkata,fatigue,news_api,1,0.9828,1,False
+Kolkata clinics report surge in patients with headache,2025-09-17 00:00:00,Kolkata,headache,news_api,1,0.9813,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-17 00:00:00,Kolkata,shortness of breath,news_api,1,0.9803,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-18 00:00:00,Kolkata,fatigue,gdelt,1,0.9811,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-18 00:00:00,Kolkata,fever,gdelt,1,0.9753,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-18 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for fatigue,2025-09-18 00:00:00,Kolkata,fatigue,gdelt,1,0.9809,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-18 00:00:00,Kolkata,cough,news_api,1,0.9809,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-18 00:00:00,Kolkata,cough,gdelt,1,0.9782,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-18 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Local health department monitoring cluster of chills in Kolkata,2025-09-18 00:00:00,Kolkata,chills,news_api,1,0.9767,1,False
+Kolkata clinics report surge in patients with headache,2025-09-19 00:00:00,Kolkata,headache,gdelt,1,0.9813,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-19 00:00:00,Kolkata,headache,gdelt,1,0.9801,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-19 00:00:00,Kolkata,fever,gdelt,1,0.9807,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-19 00:00:00,Kolkata,cough,news_api,1,0.984,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-19 00:00:00,Kolkata,chills,news_api,1,0.9767,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-19 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-19 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-20 00:00:00,Kolkata,headache,news_api,1,0.9819,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-20 00:00:00,Kolkata,chills,gdelt,1,0.9767,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-20 00:00:00,Kolkata,headache,gdelt,1,0.9801,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-20 00:00:00,Kolkata,cough,news_api,1,0.9744,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-20 00:00:00,Kolkata,sore throat,gdelt,1,0.9749,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-20 00:00:00,Kolkata,fever,news_api,1,0.9745,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-20 00:00:00,Kolkata,fever,gdelt,1,0.9753,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-20 00:00:00,Kolkata,sore throat,gdelt,1,0.9813,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-21 00:00:00,Kolkata,fatigue,news_api,1,0.9828,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-21 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9803,1,False
+Kolkata clinics report surge in patients with headache,2025-09-21 00:00:00,Kolkata,headache,news_api,1,0.9813,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-21 00:00:00,Kolkata,headache,gdelt,1,0.9801,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-21 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9778,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-21 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Health officials in Kolkata confirm rise in chills cases,2025-09-21 00:00:00,Kolkata,chills,news_api,1,0.9764,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-22 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-22 00:00:00,Kolkata,headache,gdelt,1,0.9819,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-22 00:00:00,Kolkata,headache,gdelt,1,0.9826,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-22 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-22 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9803,1,False
+Kolkata clinics report surge in patients with headache,2025-09-22 00:00:00,Kolkata,headache,news_api,1,0.9813,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-23 00:00:00,Kolkata,cough,gdelt,1,0.984,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-23 00:00:00,Kolkata,cough,news_api,1,0.9744,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-23 00:00:00,Kolkata,fatigue,gdelt,1,0.9828,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-23 00:00:00,Kolkata,headache,news_api,1,0.9778,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-23 00:00:00,Kolkata,fatigue,news_api,1,0.9844,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-23 00:00:00,Kolkata,shortness of breath,news_api,1,0.9721,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-24 00:00:00,Kolkata,fatigue,gdelt,1,0.9811,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-24 00:00:00,Kolkata,sore throat,news_api,1,0.9813,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-24 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Schools in Kolkata report increased absences linked to chills,2025-09-24 00:00:00,Kolkata,chills,gdelt,1,0.9823,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-24 00:00:00,Kolkata,headache,gdelt,1,0.9801,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-24 00:00:00,Kolkata,cough,news_api,1,0.9782,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-25 00:00:00,Kolkata,fever,news_api,1,0.9753,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-25 00:00:00,Kolkata,fatigue,gdelt,1,0.9844,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-25 00:00:00,Kolkata,fatigue,news_api,1,0.9811,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-25 00:00:00,Kolkata,fever,news_api,1,0.9807,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-25 00:00:00,Kolkata,cough,gdelt,1,0.9809,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-25 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-25 00:00:00,Kolkata,headache,news_api,1,0.9778,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-26 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-26 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-26 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-27 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-27 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-28 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-28 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-28 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-29 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-29 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-29 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-30 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-30 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-30 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-01 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-02 00:00:00,Kolkata,fatigue,news_api,1,0.9763,1,False
+Kolkata hospital sees uptick in emergency visits for fatigue,2025-09-03 00:00:00,Kolkata,fatigue,news_api,1,0.9809,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-03 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9816,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-04 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for shortness of breath,2025-09-04 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9778,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-05 00:00:00,Kolkata,fatigue,news_api,1,0.9844,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-05 00:00:00,Kolkata,cough,news_api,1,0.9809,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-05 00:00:00,Kolkata,headache,gdelt,1,0.9778,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-06 00:00:00,Kolkata,sore throat,news_api,1,0.9813,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-06 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-06 00:00:00,Kolkata,fatigue,gdelt,1,0.9811,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-06 00:00:00,Kolkata,sore throat,gdelt,1,0.98,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-07 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-07 00:00:00,Kolkata,shortness of breath,news_api,1,0.9803,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-07 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-08 00:00:00,Kolkata,fatigue,gdelt,1,0.9844,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-08 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9778,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-09 00:00:00,Kolkata,shortness of breath,news_api,1,0.9803,1,False
+Kolkata clinics report surge in patients with chills,2025-09-09 00:00:00,Kolkata,chills,gdelt,1,0.9811,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-09 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata clinics report surge in patients with fever,2025-09-09 00:00:00,Kolkata,fever,gdelt,1,0.9795,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-10 00:00:00,Kolkata,fever,gdelt,1,0.9784,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-10 00:00:00,Kolkata,cough,gdelt,1,0.9744,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-10 00:00:00,Kolkata,fatigue,news_api,1,0.9763,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-11 00:00:00,Kolkata,headache,gdelt,1,0.9778,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-11 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Kolkata clinics report surge in patients with fatigue,2025-09-11 00:00:00,Kolkata,fatigue,gdelt,1,0.9828,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-11 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-11 00:00:00,Kolkata,chills,gdelt,1,0.9804,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-12 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-12 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-12 00:00:00,Kolkata,fatigue,gdelt,1,0.9844,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-12 00:00:00,Kolkata,cough,news_api,1,0.9744,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-12 00:00:00,Kolkata,fever,gdelt,1,0.9784,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-13 00:00:00,Kolkata,fever,gdelt,1,0.9807,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-13 00:00:00,Kolkata,fatigue,news_api,1,0.9811,1,False
+Kolkata clinics report surge in patients with sore throat,2025-09-13 00:00:00,Kolkata,sore throat,news_api,1,0.98,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-13 00:00:00,Kolkata,cough,news_api,1,0.984,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-13 00:00:00,Kolkata,headache,news_api,1,0.9801,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-14 00:00:00,Kolkata,fever,news_api,1,0.9807,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-14 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata clinics report surge in patients with chills,2025-09-14 00:00:00,Kolkata,chills,gdelt,1,0.9811,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-14 00:00:00,Kolkata,cough,gdelt,1,0.984,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-14 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-14 00:00:00,Kolkata,fever,news_api,1,0.9784,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-14 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9816,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-14 00:00:00,Kolkata,headache,gdelt,1,0.9826,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-15 00:00:00,Kolkata,fatigue,news_api,1,0.9844,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-15 00:00:00,Kolkata,cough,news_api,1,0.9782,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-15 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9778,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-15 00:00:00,Kolkata,shortness of breath,news_api,1,0.9816,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-16 00:00:00,Kolkata,shortness of breath,news_api,1,0.9803,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-16 00:00:00,Kolkata,cough,gdelt,1,0.984,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-16 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-16 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-16 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata clinics report surge in patients with cough,2025-09-16 00:00:00,Kolkata,cough,gdelt,1,0.9816,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-16 00:00:00,Kolkata,sore throat,news_api,1,0.9744,1,False
+Schools in Kolkata report increased absences linked to shortness of breath,2025-09-17 00:00:00,Kolkata,shortness of breath,news_api,1,0.9816,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-17 00:00:00,Kolkata,headache,news_api,1,0.9819,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-17 00:00:00,Kolkata,fever,news_api,1,0.9807,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-17 00:00:00,Kolkata,fatigue,news_api,1,0.9763,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-18 00:00:00,Kolkata,fatigue,gdelt,1,0.9844,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-18 00:00:00,Kolkata,chills,gdelt,1,0.9804,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-18 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-18 00:00:00,Kolkata,headache,gdelt,1,0.9826,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-18 00:00:00,Kolkata,fatigue,news_api,1,0.9828,1,False
+Kolkata clinics report surge in patients with headache,2025-09-18 00:00:00,Kolkata,headache,news_api,1,0.9813,1,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-18 00:00:00,Kolkata,shortness of breath,news_api,1,0.9803,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-19 00:00:00,Kolkata,fatigue,gdelt,1,0.9811,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-19 00:00:00,Kolkata,fever,gdelt,1,0.9753,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-19 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Kolkata hospital sees uptick in emergency visits for fatigue,2025-09-19 00:00:00,Kolkata,fatigue,gdelt,1,0.9809,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-19 00:00:00,Kolkata,cough,news_api,1,0.9809,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-19 00:00:00,Kolkata,cough,gdelt,1,0.9782,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-19 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Kolkata clinics report surge in patients with headache,2025-09-20 00:00:00,Kolkata,headache,gdelt,1,0.9813,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-20 00:00:00,Kolkata,fever,gdelt,1,0.9807,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-20 00:00:00,Kolkata,cough,news_api,1,0.984,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-20 00:00:00,Kolkata,chills,news_api,1,0.9767,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-20 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-20 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-21 00:00:00,Kolkata,headache,news_api,1,0.9819,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-21 00:00:00,Kolkata,chills,gdelt,1,0.9767,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-21 00:00:00,Kolkata,cough,news_api,1,0.9744,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-21 00:00:00,Kolkata,sore throat,gdelt,1,0.9749,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-21 00:00:00,Kolkata,fever,news_api,1,0.9745,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-21 00:00:00,Kolkata,fever,gdelt,1,0.9753,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-21 00:00:00,Kolkata,sore throat,gdelt,1,0.9813,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-22 00:00:00,Kolkata,fatigue,news_api,1,0.9828,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-22 00:00:00,Kolkata,headache,gdelt,1,0.9801,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-22 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9778,1,False
+Health officials in Kolkata confirm rise in chills cases,2025-09-22 00:00:00,Kolkata,chills,news_api,1,0.9764,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-23 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-23 00:00:00,Kolkata,headache,gdelt,1,0.9819,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-23 00:00:00,Kolkata,headache,gdelt,1,0.9826,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-23 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Kolkata clinics report surge in patients with shortness of breath,2025-09-23 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9803,1,False
+Kolkata clinics report surge in patients with headache,2025-09-23 00:00:00,Kolkata,headache,news_api,1,0.9813,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-24 00:00:00,Kolkata,cough,gdelt,1,0.984,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-24 00:00:00,Kolkata,cough,news_api,1,0.9744,1,False
+Kolkata clinics report surge in patients with fatigue,2025-09-24 00:00:00,Kolkata,fatigue,gdelt,1,0.9828,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-24 00:00:00,Kolkata,headache,news_api,1,0.9778,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-24 00:00:00,Kolkata,fatigue,news_api,1,0.9844,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-24 00:00:00,Kolkata,shortness of breath,news_api,1,0.9721,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-25 00:00:00,Kolkata,fatigue,gdelt,1,0.9811,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-25 00:00:00,Kolkata,sore throat,news_api,1,0.9813,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-25 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Schools in Kolkata report increased absences linked to chills,2025-09-25 00:00:00,Kolkata,chills,gdelt,1,0.9823,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-25 00:00:00,Kolkata,headache,gdelt,1,0.9801,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-25 00:00:00,Kolkata,cough,news_api,1,0.9782,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-26 00:00:00,Kolkata,fever,news_api,1,0.9753,1,False
+Schools in Kolkata report increased absences linked to fatigue,2025-09-26 00:00:00,Kolkata,fatigue,gdelt,1,0.9844,1,False
+Local health department monitoring cluster of fatigue in Kolkata,2025-09-26 00:00:00,Kolkata,fatigue,news_api,1,0.9811,1,False
+Schools in Kolkata report increased absences linked to fever,2025-09-26 00:00:00,Kolkata,fever,news_api,1,0.9807,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2025-09-26 00:00:00,Kolkata,cough,gdelt,1,0.9809,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-26 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-26 00:00:00,Kolkata,headache,news_api,1,0.9778,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-27 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-27 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-28 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-29 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-29 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-30 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-01 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-01 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-02 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-02 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-03 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-03 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-04 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-04 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-05 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-05 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-06 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-07 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-08 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-08 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-11 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-12 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-13 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Schools in Kolkata report increased absences linked to chills,2025-09-17 00:00:00,Kolkata,chills,gdelt,1,0.9903,1,False
+Schools in Kolkata report increased absences linked to loss of appetite,2025-09-17 00:00:00,Kolkata,loss of appetite,gdelt,1,0.9898,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-19 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-20 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-21 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-25 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-28 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-30 00:00:00,Kolkata,fever,gdelt,0,0.0121,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-30 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-01 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-02 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-03 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-04 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Schools in Kolkata report increased absences linked to rash,2025-09-08 00:00:00,Kolkata,rash,news_api,1,0.9894,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-08 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-09 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata clinics report surge in patients with fever,2025-09-11 00:00:00,Kolkata,fever,gdelt,1,0.9871,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-15 00:00:00,Kolkata,fever,gdelt,1,0.9853,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-20 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-21 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-25 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-27 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-28 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-29 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-30 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-01 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-01 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-02 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-03 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-04 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-05 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Schools in Kolkata report increased absences linked to rash,2025-09-09 00:00:00,Kolkata,rash,news_api,1,0.9894,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-09 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-10 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata clinics report surge in patients with fever,2025-09-12 00:00:00,Kolkata,fever,gdelt,1,0.9871,1,False
+Health officials in Kolkata confirm rise in fever cases,2025-09-16 00:00:00,Kolkata,fever,gdelt,1,0.9853,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-22 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-26 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-28 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-29 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-04 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-05 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Local health department monitoring cluster of cough in Kolkata,2025-09-10 00:00:00,Kolkata,cough,gdelt,1,0.9879,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-11 00:00:00,Kolkata,cough,gdelt,1,0.9868,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-12 00:00:00,Kolkata,sore throat,gdelt,1,0.9865,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-13 00:00:00,Kolkata,headache,news_api,1,0.9864,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-13 00:00:00,Kolkata,shortness of breath,news_api,1,0.9868,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-14 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9888,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-15 00:00:00,Kolkata,sore throat,gdelt,1,0.9865,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-16 00:00:00,Kolkata,sore throat,gdelt,1,0.9901,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-17 00:00:00,Kolkata,sore throat,news_api,1,0.9865,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-17 00:00:00,Kolkata,sore throat,gdelt,1,0.9887,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-17 00:00:00,Kolkata,cough,gdelt,1,0.9896,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-18 00:00:00,Kolkata,cough,gdelt,1,0.9868,1,False
+Kolkata clinics report surge in patients with chills,2025-09-19 00:00:00,Kolkata,chills,gdelt,1,0.9888,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-19 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Kolkata clinics report surge in patients with fever,2025-09-20 00:00:00,Kolkata,fever,news_api,1,0.9871,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-20 00:00:00,Kolkata,sore throat,news_api,1,0.9887,1,False
+Kolkata clinics report surge in patients with cough,2025-09-21 00:00:00,Kolkata,cough,news_api,1,0.9896,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-21 00:00:00,Kolkata,chills,news_api,1,0.9886,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-21 00:00:00,Kolkata,headache,news_api,1,0.9864,1,False
+Health officials in Kolkata confirm rise in chills cases,2025-09-22 00:00:00,Kolkata,chills,news_api,1,0.9858,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-22 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-23 00:00:00,Kolkata,shortness of breath,news_api,1,0.9888,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2025-09-23 00:00:00,Kolkata,headache,news_api,1,0.9895,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-24 00:00:00,Kolkata,sore throat,gdelt,1,0.9865,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-24 00:00:00,Kolkata,headache,gdelt,1,0.9864,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-25 00:00:00,Kolkata,chills,news_api,1,0.9904,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2025-09-25 00:00:00,Kolkata,sore throat,news_api,1,0.9876,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-26 00:00:00,Kolkata,cough,gdelt,1,0.9868,1,False
+Health officials in Kolkata confirm rise in fatigue cases,2025-09-26 00:00:00,Kolkata,fatigue,news_api,1,0.9864,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-27 00:00:00,Kolkata,sore throat,news_api,1,0.9865,1,False
+Local health department monitoring cluster of headache in Kolkata,2025-09-27 00:00:00,Kolkata,headache,news_api,1,0.9873,1,False
+Local health department monitoring cluster of chills in Kolkata,2025-09-28 00:00:00,Kolkata,chills,news_api,1,0.9885,1,False
+Local health department monitoring cluster of cough in Kolkata,2025-09-28 00:00:00,Kolkata,cough,gdelt,1,0.9879,1,False
+Local health department monitoring cluster of fever in Kolkata,2025-09-29 00:00:00,Kolkata,fever,gdelt,1,0.987,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2025-09-29 00:00:00,Kolkata,chills,news_api,1,0.9904,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-30 00:00:00,Kolkata,sore throat,news_api,1,0.9865,1,False
+Kolkata hospital sees uptick in emergency visits for fever,2025-09-30 00:00:00,Kolkata,fever,gdelt,1,0.9891,1,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-08 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-13 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-14 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Local health department monitoring cluster of cough in Kolkata,2025-09-19 00:00:00,Kolkata,cough,gdelt,1,0.9879,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-20 00:00:00,Kolkata,cough,gdelt,1,0.9868,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-21 00:00:00,Kolkata,sore throat,gdelt,1,0.9865,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-22 00:00:00,Kolkata,headache,news_api,1,0.9864,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-22 00:00:00,Kolkata,shortness of breath,news_api,1,0.9868,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-23 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9888,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-25 00:00:00,Kolkata,sore throat,gdelt,1,0.9901,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-26 00:00:00,Kolkata,sore throat,news_api,1,0.9865,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-26 00:00:00,Kolkata,sore throat,gdelt,1,0.9887,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-26 00:00:00,Kolkata,cough,gdelt,1,0.9896,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-27 00:00:00,Kolkata,cough,gdelt,1,0.9868,1,False
+Kolkata clinics report surge in patients with chills,2025-09-28 00:00:00,Kolkata,chills,gdelt,1,0.9888,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-28 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Kolkata clinics report surge in patients with fever,2025-09-29 00:00:00,Kolkata,fever,news_api,1,0.9871,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-29 00:00:00,Kolkata,sore throat,news_api,1,0.9887,1,False
+Kolkata clinics report surge in patients with cough,2025-09-30 00:00:00,Kolkata,cough,news_api,1,0.9896,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-30 00:00:00,Kolkata,chills,news_api,1,0.9886,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-30 00:00:00,Kolkata,headache,news_api,1,0.9864,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-01 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-03 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2025-09-08 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-10 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2025-09-13 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2025-09-14 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Local health department monitoring cluster of cough in Kolkata,2025-09-19 00:00:00,Kolkata,cough,gdelt,1,0.9879,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-20 00:00:00,Kolkata,cough,gdelt,1,0.9868,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-21 00:00:00,Kolkata,sore throat,gdelt,1,0.9865,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-22 00:00:00,Kolkata,headache,news_api,1,0.9864,1,False
+Health officials in Kolkata confirm rise in shortness of breath cases,2025-09-22 00:00:00,Kolkata,shortness of breath,news_api,1,0.9868,1,False
+Local health department monitoring cluster of shortness of breath in Kolkata,2025-09-23 00:00:00,Kolkata,shortness of breath,gdelt,1,0.9888,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-24 00:00:00,Kolkata,sore throat,gdelt,1,0.9865,1,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2025-09-25 00:00:00,Kolkata,sore throat,gdelt,1,0.9901,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2025-09-26 00:00:00,Kolkata,sore throat,news_api,1,0.9865,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-26 00:00:00,Kolkata,sore throat,gdelt,1,0.9887,1,False
+Schools in Kolkata report increased absences linked to cough,2025-09-26 00:00:00,Kolkata,cough,gdelt,1,0.9896,1,False
+Health officials in Kolkata confirm rise in cough cases,2025-09-27 00:00:00,Kolkata,cough,gdelt,1,0.9868,1,False
+Kolkata clinics report surge in patients with chills,2025-09-28 00:00:00,Kolkata,chills,gdelt,1,0.9888,1,False
+Schools in Kolkata report increased absences linked to headache,2025-09-28 00:00:00,Kolkata,headache,gdelt,1,0.9884,1,False
+Kolkata clinics report surge in patients with fever,2025-09-29 00:00:00,Kolkata,fever,news_api,1,0.9871,1,False
+Schools in Kolkata report increased absences linked to sore throat,2025-09-29 00:00:00,Kolkata,sore throat,news_api,1,0.9887,1,False
+Kolkata clinics report surge in patients with cough,2025-09-30 00:00:00,Kolkata,cough,news_api,1,0.9896,1,False
+Schools in Kolkata report increased absences linked to chills,2025-09-30 00:00:00,Kolkata,chills,news_api,1,0.9886,1,False
+Health officials in Kolkata confirm rise in headache cases,2025-09-30 00:00:00,Kolkata,headache,news_api,1,0.9864,1,False

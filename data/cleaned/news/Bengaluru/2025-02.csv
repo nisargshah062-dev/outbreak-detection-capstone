@@ -1,0 +1,85 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-09,Bengaluru,fever,news_api,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-09,Bengaluru,headache,news_api,0,0.0098,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-13,Bengaluru,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-13,Bengaluru,fever,news_api,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-19,Bengaluru,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-21,Bengaluru,fever,news_api,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-21,Bengaluru,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-23,Bengaluru,fever,gdelt,0,0.0094,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-27,Bengaluru,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-09 00:00:00,Bengaluru,fever,news_api,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-09 00:00:00,Bengaluru,headache,news_api,0,0.0098,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-13 00:00:00,Bengaluru,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-13 00:00:00,Bengaluru,fever,news_api,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-19 00:00:00,Bengaluru,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-21 00:00:00,Bengaluru,fever,news_api,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-21 00:00:00,Bengaluru,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-23 00:00:00,Bengaluru,fever,gdelt,0,0.0094,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-27 00:00:00,Bengaluru,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-05 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-06 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-10 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-10 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-13 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-17 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-20 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-23 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-01 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-06 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-07 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-11 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-11 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-14 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-18 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-21 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-24 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-01 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-07 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-12 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Bengaluru clinics report surge in patients with body ache,2025-02-14 00:00:00,Bengaluru,body ache,gdelt,1,0.99,1,False
+Local health department monitoring cluster of nausea in Bengaluru,2025-02-19 00:00:00,Bengaluru,nausea,news_api,1,0.9892,1,False
+Local health department monitoring cluster of rash in Bengaluru,2025-02-21 00:00:00,Bengaluru,rash,news_api,1,0.9898,1,False
+Health officials in Bengaluru confirm rise in body ache cases,2025-02-21 00:00:00,Bengaluru,body ache,gdelt,1,0.9876,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-22 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru hospital sees uptick in emergency visits for headache,2025-02-22 00:00:00,Bengaluru,headache,news_api,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-22 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Health officials in Bengaluru confirm rise in headache cases,2025-02-22 00:00:00,Bengaluru,headache,gdelt,1,0.9878,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-23 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Bengaluru hospital sees uptick in emergency visits for rash,2025-02-24 00:00:00,Bengaluru,rash,news_api,1,0.9908,1,False
+Bengaluru clinics report surge in patients with nausea,2025-02-25 00:00:00,Bengaluru,nausea,gdelt,1,0.9902,1,False
+Bengaluru clinics report surge in patients with vomiting,2025-02-25 00:00:00,Bengaluru,vomiting,news_api,1,0.9903,1,False
+Health officials in Bengaluru confirm rise in headache cases,2025-02-25 00:00:00,Bengaluru,headache,gdelt,1,0.9878,1,False
+Bengaluru clinics report surge in patients with muscle pain,2025-02-25 00:00:00,Bengaluru,muscle pain,news_api,1,0.9903,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-26 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-26 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru clinics report surge in patients with fever,2025-02-27 00:00:00,Bengaluru,fever,news_api,1,0.9883,1,False
+Schools in Bengaluru report increased absences linked to headache,2025-02-27 00:00:00,Bengaluru,headache,gdelt,1,0.9894,1,False
+Local health department monitoring cluster of rash in Bengaluru,2025-02-27 00:00:00,Bengaluru,rash,gdelt,1,0.9898,1,False
+Health officials in Bengaluru confirm rise in rash cases,2025-02-28 00:00:00,Bengaluru,rash,news_api,1,0.988,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-28 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Schools in Bengaluru report increased absences linked to vomiting,2025-02-28 00:00:00,Bengaluru,vomiting,news_api,1,0.9903,1,False
+Bengaluru hospital sees uptick in emergency visits for headache,2025-02-28 00:00:00,Bengaluru,headache,news_api,1,0.9895,1,False
+Health officials in Bengaluru confirm rise in loss of appetite cases,2025-02-28 00:00:00,Bengaluru,loss of appetite,news_api,1,0.9884,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-02 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru hospital sees uptick in emergency visits for fever,2025-02-03 00:00:00,Bengaluru,fever,gdelt,1,0.9891,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-03 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-05 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-08 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-08 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-10 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-16 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-21 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Bengaluru clinics report surge in patients with body ache,2025-02-23 00:00:00,Bengaluru,body ache,gdelt,1,0.99,1,False
+Local health department monitoring cluster of nausea in Bengaluru,2025-02-28 00:00:00,Bengaluru,nausea,news_api,1,0.9892,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-02 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru hospital sees uptick in emergency visits for fever,2025-02-03 00:00:00,Bengaluru,fever,gdelt,1,0.9891,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-03 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-05 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2025-02-08 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-08 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2025-02-10 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-16 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2025-02-21 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Bengaluru clinics report surge in patients with body ache,2025-02-23 00:00:00,Bengaluru,body ache,gdelt,1,0.99,1,False
+Local health department monitoring cluster of nausea in Bengaluru,2025-02-28 00:00:00,Bengaluru,nausea,news_api,1,0.9892,1,False

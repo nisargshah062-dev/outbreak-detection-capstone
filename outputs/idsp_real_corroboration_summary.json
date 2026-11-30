@@ -1,0 +1,53 @@
+{
+  "n_alerts": 2912,
+  "n_corroborated": 2642,
+  "corroboration_rate": 0.9072802197802198,
+  "n_real_events_available": 927,
+  "cities_with_real_events": [
+    "Bengaluru",
+    "Chennai",
+    "Delhi",
+    "Kolkata",
+    "Mumbai"
+  ],
+  "real_events_by_source": {
+    "who_flunet": 775,
+    "idsp": 137,
+    "data_gov_in": 15
+  },
+  "by_disease": {
+    "influenza": {
+      "n_alerts": 2912,
+      "n_corroborated": 2642,
+      "corroboration_rate": 0.9072802197802198,
+      "n_real_events_available": 775,
+      "cities_with_real_events": [
+        "Bengaluru",
+        "Chennai",
+        "Delhi",
+        "Kolkata",
+        "Mumbai"
+      ],
+      "real_events_by_source": {
+        "who_flunet": 775
+      }
+    },
+    "dengue": {
+      "n_alerts": 2912,
+      "n_corroborated": 59,
+      "corroboration_rate": 0.020260989010989012,
+      "n_real_events_available": 24,
+      "cities_with_real_events": [
+        "Bengaluru",
+        "Chennai",
+        "Delhi",
+        "Kolkata",
+        "Mumbai"
+      ],
+      "real_events_by_source": {
+        "data_gov_in": 15,
+        "idsp": 9
+      }
+    }
+  }
+}

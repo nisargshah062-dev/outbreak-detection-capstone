@@ -1,0 +1,729 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-01,Chennai,rash,instagram,0,0.0025,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-01,Chennai,cough,instagram,0,0.0044,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-01,Chennai,headache,twitter,0,0.0032,0,False
+nauseaating how bad this new policy in Chennai is,2026-10-01,Chennai,nausea,reddit,0,0.0067,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-01,Chennai,sick,twitter,0,0.0045,0,False
+that horror movie gave me actual chils,2026-10-02,Chennai,chills,twitter,0,0.0037,0,False
+gold fever swept the mining town in the story,2026-10-02,Chennai,pain,reddit,0,0.0036,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2026-10-02,Chennai,sick,twitter,0,0.0063,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-02,Chennai,nausea,instagram,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-02,Chennai,pain,reddit,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and vomiting",2026-10-02,Chennai,vomiting,instagram,0,0.0014,0,True
+"I got fever watching this, that movie was so intense",2026-10-02,Chennai,pain,reddit,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-03,Chennai,headache,twitter,0,0.005,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-03,Chennai,fever,twitter,0,0.0039,0,True
+"oh great, another 'hedache' of a Monday in Chennai",2026-10-03,Chennai,headache,reddit,0,0.0078,0,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2026-10-03,Chennai,fever,twitter,0,0.0009,0,True
+her voice in that song gives me chillss every time,2026-10-04,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and loss of appetitee",2026-10-04,Chennai,loss of appetite,instagram,0,0.0011,0,True
+her voice in that song gives me chills every time,2026-10-04,Chennai,chills,twitter,0,0.0035,0,True
+nauseating how bad this new policy in Chennai is,2026-10-04,Chennai,nausea,instagram,0,0.0038,0,False
+gold fever swept the mining town in the story,2026-10-04,Chennai,pain,twitter,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2026-10-04,Chennai,headache,reddit,0,0.0055,0,False
+that horror movie gave me actual chills,2026-10-04,Chennai,chills,twitter,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2026-10-04,Chennai,nausea,instagram,0,0.0007,0,True
+Bieber fever hit the whole school this week,2026-10-04,Chennai,fever,instagram,0,0.0043,0,True
+"been in bed for two days straight with shortness of breath, worst I've felt in years",2026-10-05,Chennai,shortness of breath,twitter,1,0.9968,1,False
+"vomiting jaise feeling hai aur high rash hai, joints paining like crazy",2026-10-05,Chennai,rash,reddit,1,0.9981,1,False
+world cup fever has taken over Chennai completely,2026-10-05,Chennai,pain,instagram,0,0.0047,0,True
+"oh great, another 'headeche' of a Monday in Chennai",2026-10-05,Chennai,headache,instagram,0,0.0078,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-05,Chennai,fever,instagram,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2026-10-05,Chennai,sick,reddit,0,0.0039,0,False
+nauseating how bad this new policy in Chennai is,2026-10-05,Chennai,cough,twitter,0,0.0038,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-05,Chennai,cough,reddit,0,0.0031,0,False
+dealing with the landlord is a total headache,2026-10-05,Chennai,headache,reddit,0,0.005,0,True
+horror film dekh ke chills aa gaye boss,2026-10-05,Chennai,chills,instagram,0,0.0042,0,True
+gale me kharas hai aur mild fatigue lag raha hai,2026-10-06,Chennai,fatigue,twitter,1,0.9982,1,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-06,Chennai,fever,instagram,0,0.0039,0,True
+world cup fever has taken over Chennai completely,2026-10-06,Chennai,fever,twitter,0,0.0047,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-06,Chennai,cough,twitter,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-06,Chennai,body ache,twitter,0,0.0025,0,False
+that horror movie gave me actual chills,2026-10-06,Chennai,chills,reddit,0,0.0037,0,False
+traffic in Chennai today was a real headache,2026-10-06,Chennai,headache,twitter,0,0.0044,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2026-10-06,Chennai,shortness of breath,twitter,0,0.0044,0,True
+"that new song is so sick, on repeat all day",2026-10-06,Chennai,sick,instagram,0,0.0039,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-06,Chennai,headache,instagram,0,0.0031,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2026-10-07,Chennai,vomiting,reddit,0,0.0021,0,True
+"world cup fever has hit me, but I also have a real sore throat and cough",2026-10-07,Chennai,cough,reddit,0,0.0006,0,True
+gold fever swept the mining town in the story,2026-10-07,Chennai,pain,twitter,0,0.0036,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-07,Chennai,cough,instagram,0,0.0032,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-07,Chennai,nausea,instagram,0,0.0044,0,False
+that horror movie gave me actual chills,2026-10-07,Chennai,chills,twitter,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and chills",2026-10-07,Chennai,chills,twitter,0,0.0011,0,True
+dost ki shadi ka feever chadha hai sabpe,2026-10-08,Chennai,fever,twitter,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-08,Chennai,body ache,twitter,0,0.0025,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-08,Chennai,headache,twitter,0,0.0044,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-08,Chennai,nausea,reddit,0,0.0031,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-08,Chennai,rash,reddit,0,0.0025,0,True
+mumbai local me travel karna is a severe headache,2026-10-08,Chennai,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Chennai completely,2026-10-08,Chennai,fever,twitter,0,0.0047,0,True
+"missed work again because of headache and joint pain, seems like half the neighborhood is down",2026-10-09,Chennai,headache,twitter,1,0.9949,1,False
+world cup fever has taken over Chennai completely,2026-10-09,Chennai,pain,twitter,0,0.0047,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2026-10-09,Chennai,body ache,instagram,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-09,Chennai,nausea,twitter,0,0.0025,0,False
+that horror movie gave me actual chills,2026-10-09,Chennai,chills,reddit,0,0.0037,0,False
+"sickk burn dude, he did not see that coming",2026-10-09,Chennai,sick,twitter,0,0.0064,0,False
+mumbai local me travel karna is a severe headache,2026-10-09,Chennai,headache,instagram,0,0.0055,0,False
+horror film dekh ke chills aa gaye boss,2026-10-09,Chennai,chills,reddit,0,0.0042,0,True
+gold fever swept the mining town in the story,2026-10-09,Chennai,fever,reddit,0,0.0036,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-10,Chennai,sore throat,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Chennai is,2026-10-10,Chennai,nausea,reddit,0,0.0038,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-10,Chennai,sick,reddit,0,0.0045,0,False
+this project has been such a headache all month,2026-10-10,Chennai,headache,instagram,0,0.0052,0,True
+her voice in that song gives me chillss every time,2026-10-10,Chennai,chills,twitter,0,0.0035,0,True
+"I got fever watching this, that movie was so intense",2026-10-10,Chennai,fever,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-10,Chennai,headache,twitter,0,0.005,0,True
+this project has been such a headach all month,2026-10-10,Chennai,headache,reddit,0,0.0052,0,False
+"bachhe ko high shortness of breath hai do din se, cold syrup de diya hai",2026-10-11,Chennai,shortness of breath,instagram,1,0.9969,1,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-11,Chennai,pain,reddit,0,0.0039,0,True
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2026-10-11,Chennai,diarrhea,twitter,0,0.001,0,True
+gold fever swept the mining town in the story,2026-10-11,Chennai,pain,reddit,0,0.0036,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-11,Chennai,rash,reddit,0,0.0025,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-11,Chennai,headache,twitter,0,0.0031,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-11,Chennai,nausea,instagram,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-11,Chennai,nausea,twitter,0,0.0025,0,False
+"I got fever watching this, that movie was so intense",2026-10-11,Chennai,pain,reddit,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-11,Chennai,headache,instagram,0,0.005,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-11,Chennai,nausea,instagram,0,0.0044,0,False
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2026-10-12,Chennai,nausea,instagram,0,0.0007,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-12,Chennai,cough,twitter,0,0.0044,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-12,Chennai,headache,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2026-10-12,Chennai,fever,twitter,0,0.0043,0,True
+her voice in that song gives me chills every time,2026-10-12,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and chills",2026-10-12,Chennai,chills,reddit,0,0.0011,0,True
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2026-10-12,Chennai,sore throat,twitter,0,0.003,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-13,Chennai,shortness of breath,twitter,0,0.0025,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-13,Chennai,rash,twitter,0,0.0025,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-13,Chennai,headache,instagram,0,0.0031,0,False
+"oh great, another 'headeche' of a Monday in Chennai",2026-10-13,Chennai,headache,instagram,0,0.0078,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-13,Chennai,pain,instagram,0,0.0039,0,True
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2026-10-13,Chennai,chills,twitter,0,0.0012,0,True
+world cup fever has taken over Chennai completely,2026-10-14,Chennai,pain,twitter,0,0.0047,0,True
+her voice in that song gives me chills every time,2026-10-14,Chennai,chills,twitter,0,0.0035,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-14,Chennai,nausea,instagram,0,0.0031,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-14,Chennai,loss of appetite,instagram,0,0.0025,0,False
+"so many people at work have sore throatt this week, feels like something is going around",2026-10-15,Chennai,sore throat,reddit,1,0.9959,1,False
+Bieber fever hit the whole school this week,2026-10-15,Chennai,pain,twitter,0,0.0043,0,True
+traffic in Chennai today was a real headache,2026-10-15,Chennai,headache,reddit,0,0.0044,0,True
+world cup fever has taken over Chennai completely,2026-10-15,Chennai,fever,reddit,0,0.0047,0,True
+nauseating how bad this new policy in Chennai is,2026-10-15,Chennai,nausea,twitter,0,0.0038,0,False
+"sick burn dude, he did not see that coming",2026-10-15,Chennai,sick,twitter,0,0.0043,0,True
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2026-10-15,Chennai,shortness of breath,instagram,0,0.0054,0,True
+"I got feverr watching this, that movie was so intense",2026-10-15,Chennai,fever,twitter,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2026-10-15,Chennai,sore throat,instagram,0,0.0017,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-16,Chennai,diarrhea,reddit,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2026-10-16,Chennai,sick,twitter,0,0.0039,0,False
+nauseating how bad this new policy in Chennai is,2026-10-16,Chennai,nausea,instagram,0,0.0038,0,False
+gold fever swept the mining town in the story,2026-10-16,Chennai,fever,reddit,0,0.0036,0,True
+traffic in Chennai today was a real headache,2026-10-16,Chennai,headache,instagram,0,0.0044,0,True
+nauseaating how bad this new policy in Chennai is,2026-10-16,Chennai,nausea,instagram,0,0.0067,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-16,Chennai,nausea,reddit,0,0.0032,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-17,Chennai,sick,instagram,0,0.0045,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2026-10-17,Chennai,vomiting,reddit,0,0.0021,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-17,Chennai,pain,twitter,0,0.0039,0,True
+"I got fever watching this, that movie was so intense",2026-10-17,Chennai,pain,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2026-10-17,Chennai,pain,reddit,0,0.0043,0,True
+world cup fever has taken over Chennai completely,2026-10-18,Chennai,fever,reddit,0,0.0047,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-18,Chennai,diarrhea,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Chennai is,2026-10-18,Chennai,cough,twitter,0,0.0038,0,False
+traffic in Chennai today was a real headeche,2026-10-18,Chennai,headache,instagram,0,0.0044,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2026-10-18,Chennai,fatigue,twitter,0,0.002,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2026-10-18,Chennai,rash,reddit,0,0.0017,0,True
+horror film dekh ke chills aa gaye boss,2026-10-19,Chennai,chills,twitter,0,0.0042,0,True
+mumbai local me travel karna is a severe headeche,2026-10-19,Chennai,headache,reddit,0,0.0055,0,False
+"my whole family caught something, mainly severe nausea and rash, hope it's not serious",2026-10-20,Chennai,nausea,instagram,1,0.9961,1,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2026-10-20,Chennai,fatigue,twitter,0,0.0042,0,True
+horror film dekh ke chills aa gaye boss,2026-10-20,Chennai,chills,twitter,0,0.0042,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-20,Chennai,fever,instagram,0,0.0039,0,True
+"sick burn dude, he did not see that coming",2026-10-20,Chennai,sick,twitter,0,0.0043,0,True
+that horror movie gave me actual chills,2026-10-20,Chennai,chills,reddit,0,0.0037,0,False
+nauseating how bad this new policy in Chennai is,2026-10-20,Chennai,headache,twitter,0,0.0038,0,False
+traffic in Chennai today was a real headache,2026-10-20,Chennai,headache,reddit,0,0.0044,0,True
+gold feever swept the mining town in the story,2026-10-20,Chennai,fever,reddit,0,0.0036,0,False
+mumbai local me travel karna is a severe headache,2026-10-20,Chennai,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Chennai completely,2026-10-20,Chennai,fever,instagram,0,0.0047,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-21,Chennai,rash,instagram,0,0.0025,0,True
+world cup fever has taken over Chennai completely,2026-10-21,Chennai,fever,twitter,0,0.0047,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-21,Chennai,sick,reddit,0,0.0045,0,False
+"sickk burn dude, he did not see that coming",2026-10-21,Chennai,sick,twitter,0,0.0064,0,False
+mumbai local me travel karna is a severe headache,2026-10-22,Chennai,headache,twitter,0,0.0055,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-22,Chennai,pain,twitter,0,0.0039,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-22,Chennai,rash,twitter,0,0.0025,0,False
+"sick burn dude, he did not see that coming",2026-10-22,Chennai,sick,reddit,0,0.0043,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-22,Chennai,nausea,reddit,0,0.0044,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-22,Chennai,headache,instagram,0,0.0031,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-01 00:00:00,Chennai,rash,instagram,0,0.0025,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-01 00:00:00,Chennai,cough,instagram,0,0.0044,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-01 00:00:00,Chennai,headache,twitter,0,0.0032,0,False
+nauseaating how bad this new policy in Chennai is,2026-10-01 00:00:00,Chennai,nausea,reddit,0,0.0067,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-01 00:00:00,Chennai,sick,twitter,0,0.0045,0,False
+that horror movie gave me actual chils,2026-10-02 00:00:00,Chennai,chills,twitter,0,0.0037,0,False
+gold fever swept the mining town in the story,2026-10-02 00:00:00,Chennai,pain,reddit,0,0.0036,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2026-10-02 00:00:00,Chennai,sick,twitter,0,0.0063,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-02 00:00:00,Chennai,nausea,instagram,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-02 00:00:00,Chennai,pain,reddit,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and vomiting",2026-10-02 00:00:00,Chennai,vomiting,instagram,0,0.0014,0,True
+"I got fever watching this, that movie was so intense",2026-10-02 00:00:00,Chennai,pain,reddit,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-03 00:00:00,Chennai,headache,twitter,0,0.005,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-03 00:00:00,Chennai,fever,twitter,0,0.0039,0,True
+"oh great, another 'hedache' of a Monday in Chennai",2026-10-03 00:00:00,Chennai,headache,reddit,0,0.0078,0,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2026-10-03 00:00:00,Chennai,fever,twitter,0,0.0009,0,True
+her voice in that song gives me chillss every time,2026-10-04 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and loss of appetitee",2026-10-04 00:00:00,Chennai,loss of appetite,instagram,0,0.0011,0,True
+her voice in that song gives me chills every time,2026-10-04 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+nauseating how bad this new policy in Chennai is,2026-10-04 00:00:00,Chennai,nausea,instagram,0,0.0038,0,False
+gold fever swept the mining town in the story,2026-10-04 00:00:00,Chennai,pain,twitter,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2026-10-04 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+that horror movie gave me actual chills,2026-10-04 00:00:00,Chennai,chills,twitter,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2026-10-04 00:00:00,Chennai,nausea,instagram,0,0.0007,0,True
+Bieber fever hit the whole school this week,2026-10-04 00:00:00,Chennai,fever,instagram,0,0.0043,0,True
+"been in bed for two days straight with shortness of breath, worst I've felt in years",2026-10-05 00:00:00,Chennai,shortness of breath,twitter,1,0.9968,1,False
+"vomiting jaise feeling hai aur high rash hai, joints paining like crazy",2026-10-05 00:00:00,Chennai,rash,reddit,1,0.9981,1,False
+world cup fever has taken over Chennai completely,2026-10-05 00:00:00,Chennai,pain,instagram,0,0.0047,0,True
+"oh great, another 'headeche' of a Monday in Chennai",2026-10-05 00:00:00,Chennai,headache,instagram,0,0.0078,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-05 00:00:00,Chennai,fever,instagram,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2026-10-05 00:00:00,Chennai,sick,reddit,0,0.0039,0,False
+nauseating how bad this new policy in Chennai is,2026-10-05 00:00:00,Chennai,cough,twitter,0,0.0038,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-05 00:00:00,Chennai,cough,reddit,0,0.0031,0,False
+dealing with the landlord is a total headache,2026-10-05 00:00:00,Chennai,headache,reddit,0,0.005,0,True
+horror film dekh ke chills aa gaye boss,2026-10-05 00:00:00,Chennai,chills,instagram,0,0.0042,0,True
+gale me kharas hai aur mild fatigue lag raha hai,2026-10-06 00:00:00,Chennai,fatigue,twitter,1,0.9982,1,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-06 00:00:00,Chennai,fever,instagram,0,0.0039,0,True
+world cup fever has taken over Chennai completely,2026-10-06 00:00:00,Chennai,fever,twitter,0,0.0047,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-06 00:00:00,Chennai,cough,twitter,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-06 00:00:00,Chennai,body ache,twitter,0,0.0025,0,False
+that horror movie gave me actual chills,2026-10-06 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+traffic in Chennai today was a real headache,2026-10-06 00:00:00,Chennai,headache,twitter,0,0.0044,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2026-10-06 00:00:00,Chennai,shortness of breath,twitter,0,0.0044,0,True
+"that new song is so sick, on repeat all day",2026-10-06 00:00:00,Chennai,sick,instagram,0,0.0039,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-06 00:00:00,Chennai,headache,instagram,0,0.0031,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2026-10-07 00:00:00,Chennai,vomiting,reddit,0,0.0021,0,True
+"world cup fever has hit me, but I also have a real sore throat and cough",2026-10-07 00:00:00,Chennai,cough,reddit,0,0.0006,0,True
+gold fever swept the mining town in the story,2026-10-07 00:00:00,Chennai,pain,twitter,0,0.0036,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-07 00:00:00,Chennai,cough,instagram,0,0.0032,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-07 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+that horror movie gave me actual chills,2026-10-07 00:00:00,Chennai,chills,twitter,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and chills",2026-10-07 00:00:00,Chennai,chills,twitter,0,0.0011,0,True
+dost ki shadi ka feever chadha hai sabpe,2026-10-08 00:00:00,Chennai,fever,twitter,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-08 00:00:00,Chennai,body ache,twitter,0,0.0025,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-08 00:00:00,Chennai,headache,twitter,0,0.0044,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-08 00:00:00,Chennai,nausea,reddit,0,0.0031,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-08 00:00:00,Chennai,rash,reddit,0,0.0025,0,True
+mumbai local me travel karna is a severe headache,2026-10-08 00:00:00,Chennai,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Chennai completely,2026-10-08 00:00:00,Chennai,fever,twitter,0,0.0047,0,True
+"missed work again because of headache and joint pain, seems like half the neighborhood is down",2026-10-09 00:00:00,Chennai,headache,twitter,1,0.9949,1,False
+world cup fever has taken over Chennai completely,2026-10-09 00:00:00,Chennai,pain,twitter,0,0.0047,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2026-10-09 00:00:00,Chennai,body ache,instagram,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-09 00:00:00,Chennai,nausea,twitter,0,0.0025,0,False
+that horror movie gave me actual chills,2026-10-09 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+"sickk burn dude, he did not see that coming",2026-10-09 00:00:00,Chennai,sick,twitter,0,0.0064,0,False
+mumbai local me travel karna is a severe headache,2026-10-09 00:00:00,Chennai,headache,instagram,0,0.0055,0,False
+horror film dekh ke chills aa gaye boss,2026-10-09 00:00:00,Chennai,chills,reddit,0,0.0042,0,True
+gold fever swept the mining town in the story,2026-10-09 00:00:00,Chennai,fever,reddit,0,0.0036,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-10 00:00:00,Chennai,sore throat,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Chennai is,2026-10-10 00:00:00,Chennai,nausea,reddit,0,0.0038,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-10 00:00:00,Chennai,sick,reddit,0,0.0045,0,False
+this project has been such a headache all month,2026-10-10 00:00:00,Chennai,headache,instagram,0,0.0052,0,True
+her voice in that song gives me chillss every time,2026-10-10 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+"I got fever watching this, that movie was so intense",2026-10-10 00:00:00,Chennai,fever,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-10 00:00:00,Chennai,headache,twitter,0,0.005,0,True
+this project has been such a headach all month,2026-10-10 00:00:00,Chennai,headache,reddit,0,0.0052,0,False
+"bachhe ko high shortness of breath hai do din se, cold syrup de diya hai",2026-10-11 00:00:00,Chennai,shortness of breath,instagram,1,0.9969,1,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-11 00:00:00,Chennai,pain,reddit,0,0.0039,0,True
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2026-10-11 00:00:00,Chennai,diarrhea,twitter,0,0.001,0,True
+gold fever swept the mining town in the story,2026-10-11 00:00:00,Chennai,pain,reddit,0,0.0036,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-11 00:00:00,Chennai,rash,reddit,0,0.0025,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-11 00:00:00,Chennai,headache,twitter,0,0.0031,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-11 00:00:00,Chennai,nausea,instagram,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-11 00:00:00,Chennai,nausea,twitter,0,0.0025,0,False
+"I got fever watching this, that movie was so intense",2026-10-11 00:00:00,Chennai,pain,reddit,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-11 00:00:00,Chennai,headache,instagram,0,0.005,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-11 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2026-10-12 00:00:00,Chennai,nausea,instagram,0,0.0007,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-12 00:00:00,Chennai,cough,twitter,0,0.0044,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-12 00:00:00,Chennai,headache,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2026-10-12 00:00:00,Chennai,fever,twitter,0,0.0043,0,True
+her voice in that song gives me chills every time,2026-10-12 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and chills",2026-10-12 00:00:00,Chennai,chills,reddit,0,0.0011,0,True
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2026-10-12 00:00:00,Chennai,sore throat,twitter,0,0.003,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-13 00:00:00,Chennai,shortness of breath,twitter,0,0.0025,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-13 00:00:00,Chennai,rash,twitter,0,0.0025,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-13 00:00:00,Chennai,headache,instagram,0,0.0031,0,False
+"oh great, another 'headeche' of a Monday in Chennai",2026-10-13 00:00:00,Chennai,headache,instagram,0,0.0078,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-13 00:00:00,Chennai,pain,instagram,0,0.0039,0,True
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2026-10-13 00:00:00,Chennai,chills,twitter,0,0.0012,0,True
+world cup fever has taken over Chennai completely,2026-10-14 00:00:00,Chennai,pain,twitter,0,0.0047,0,True
+her voice in that song gives me chills every time,2026-10-14 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-14 00:00:00,Chennai,nausea,instagram,0,0.0031,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-14 00:00:00,Chennai,loss of appetite,instagram,0,0.0025,0,False
+"so many people at work have sore throatt this week, feels like something is going around",2026-10-15 00:00:00,Chennai,sore throat,reddit,1,0.9959,1,False
+Bieber fever hit the whole school this week,2026-10-15 00:00:00,Chennai,pain,twitter,0,0.0043,0,True
+traffic in Chennai today was a real headache,2026-10-15 00:00:00,Chennai,headache,reddit,0,0.0044,0,True
+world cup fever has taken over Chennai completely,2026-10-15 00:00:00,Chennai,fever,reddit,0,0.0047,0,True
+nauseating how bad this new policy in Chennai is,2026-10-15 00:00:00,Chennai,nausea,twitter,0,0.0038,0,False
+"sick burn dude, he did not see that coming",2026-10-15 00:00:00,Chennai,sick,twitter,0,0.0043,0,True
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2026-10-15 00:00:00,Chennai,shortness of breath,instagram,0,0.0054,0,True
+"I got feverr watching this, that movie was so intense",2026-10-15 00:00:00,Chennai,fever,twitter,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2026-10-15 00:00:00,Chennai,sore throat,instagram,0,0.0017,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-16 00:00:00,Chennai,diarrhea,reddit,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2026-10-16 00:00:00,Chennai,sick,twitter,0,0.0039,0,False
+nauseating how bad this new policy in Chennai is,2026-10-16 00:00:00,Chennai,nausea,instagram,0,0.0038,0,False
+gold fever swept the mining town in the story,2026-10-16 00:00:00,Chennai,fever,reddit,0,0.0036,0,True
+traffic in Chennai today was a real headache,2026-10-16 00:00:00,Chennai,headache,instagram,0,0.0044,0,True
+nauseaating how bad this new policy in Chennai is,2026-10-16 00:00:00,Chennai,nausea,instagram,0,0.0067,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-16 00:00:00,Chennai,nausea,reddit,0,0.0032,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-17 00:00:00,Chennai,sick,instagram,0,0.0045,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2026-10-17 00:00:00,Chennai,vomiting,reddit,0,0.0021,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-17 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"I got fever watching this, that movie was so intense",2026-10-17 00:00:00,Chennai,pain,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2026-10-17 00:00:00,Chennai,pain,reddit,0,0.0043,0,True
+world cup fever has taken over Chennai completely,2026-10-18 00:00:00,Chennai,fever,reddit,0,0.0047,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-18 00:00:00,Chennai,diarrhea,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Chennai is,2026-10-18 00:00:00,Chennai,cough,twitter,0,0.0038,0,False
+traffic in Chennai today was a real headeche,2026-10-18 00:00:00,Chennai,headache,instagram,0,0.0044,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2026-10-18 00:00:00,Chennai,fatigue,twitter,0,0.002,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2026-10-18 00:00:00,Chennai,rash,reddit,0,0.0017,0,True
+horror film dekh ke chills aa gaye boss,2026-10-19 00:00:00,Chennai,chills,twitter,0,0.0042,0,True
+mumbai local me travel karna is a severe headeche,2026-10-19 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+"my whole family caught something, mainly severe nausea and rash, hope it's not serious",2026-10-20 00:00:00,Chennai,nausea,instagram,1,0.9961,1,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2026-10-20 00:00:00,Chennai,fatigue,twitter,0,0.0042,0,True
+horror film dekh ke chills aa gaye boss,2026-10-20 00:00:00,Chennai,chills,twitter,0,0.0042,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-20 00:00:00,Chennai,fever,instagram,0,0.0039,0,True
+"sick burn dude, he did not see that coming",2026-10-20 00:00:00,Chennai,sick,twitter,0,0.0043,0,True
+that horror movie gave me actual chills,2026-10-20 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+nauseating how bad this new policy in Chennai is,2026-10-20 00:00:00,Chennai,headache,twitter,0,0.0038,0,False
+traffic in Chennai today was a real headache,2026-10-20 00:00:00,Chennai,headache,reddit,0,0.0044,0,True
+gold feever swept the mining town in the story,2026-10-20 00:00:00,Chennai,fever,reddit,0,0.0036,0,False
+mumbai local me travel karna is a severe headache,2026-10-20 00:00:00,Chennai,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Chennai completely,2026-10-20 00:00:00,Chennai,fever,instagram,0,0.0047,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-21 00:00:00,Chennai,rash,instagram,0,0.0025,0,True
+world cup fever has taken over Chennai completely,2026-10-21 00:00:00,Chennai,fever,twitter,0,0.0047,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-21 00:00:00,Chennai,sick,reddit,0,0.0045,0,False
+"sickk burn dude, he did not see that coming",2026-10-21 00:00:00,Chennai,sick,twitter,0,0.0064,0,False
+mumbai local me travel karna is a severe headache,2026-10-22 00:00:00,Chennai,headache,twitter,0,0.0055,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-22 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-22 00:00:00,Chennai,rash,twitter,0,0.0025,0,False
+"sick burn dude, he did not see that coming",2026-10-22 00:00:00,Chennai,sick,reddit,0,0.0043,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-22 00:00:00,Chennai,nausea,reddit,0,0.0044,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-22 00:00:00,Chennai,headache,instagram,0,0.0031,0,False
+"missed work again because of headache and joint pain, seems like half the neighborhood is down",2026-10-01 00:00:00,Chennai,headache,reddit,1,0.9949,1,False
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and body ache",2026-10-01 00:00:00,Chennai,body ache,reddit,1,0.9981,1,False
+Bieber fever hit the whole school this week,2026-10-01 00:00:00,Chennai,pain,instagram,0,0.0043,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-01 00:00:00,Chennai,nausea,instagram,0,0.0031,0,False
+her voice in that song gives me chills every time,2026-10-01 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+nauseating how bad this new policy in Chennai is,2026-10-01 00:00:00,Chennai,cough,instagram,0,0.0038,0,False
+this project has been such a headache all month,2026-10-01 00:00:00,Chennai,headache,reddit,0,0.0052,0,True
+mumbai local me travel karna is a severe headache,2026-10-01 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+"world cup fever has hit me, but I also have a real sore throat and body ache",2026-10-01 00:00:00,Chennai,body ache,reddit,0,0.0037,0,True
+world cup feverr has taken over Chennai completely,2026-10-02 00:00:00,Chennai,fever,instagram,0,0.0047,0,True
+traffic in Chennai today was a real headache,2026-10-02 00:00:00,Chennai,headache,instagram,0,0.0044,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-02 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-02 00:00:00,Chennai,chills,instagram,0,0.0025,0,False
+her voice in that song gives me chillss every time,2026-10-02 00:00:00,Chennai,chills,reddit,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2026-10-02 00:00:00,Chennai,fever,twitter,0,0.0006,0,True
+"world cup fever has hit me, but I also have a real sore throat and nausea",2026-10-03 00:00:00,Chennai,nausea,reddit,0,0.0007,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-03 00:00:00,Chennai,headache,reddit,0,0.0032,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-03 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+dealing with the landlord is a total headache,2026-10-04 00:00:00,Chennai,headache,instagram,0,0.005,0,True
+"I got fever watching this, that movie was so intense",2026-10-04 00:00:00,Chennai,pain,twitter,0,0.0032,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-04 00:00:00,Chennai,sick,reddit,0,0.0045,0,False
+traffic in Chennai today was a real headache,2026-10-04 00:00:00,Chennai,headache,instagram,0,0.0044,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-04 00:00:00,Chennai,cough,instagram,0,0.0044,0,False
+horror film dekh ke chills aa gaye boss,2026-10-04 00:00:00,Chennai,chills,twitter,0,0.0042,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-04 00:00:00,Chennai,cough,reddit,0,0.0031,0,False
+"oh great, another 'hedache' of a Monday in Chennai",2026-10-04 00:00:00,Chennai,headache,twitter,0,0.0078,0,False
+"emergency room wait was 4 hours, doctor said lots of fatigue cases this week",2026-10-05 00:00:00,Chennai,fatigue,reddit,1,0.9975,1,False
+anyone else's kid coming home from school with headache? ours has had it 3 days,2026-10-05 00:00:00,Chennai,headache,reddit,1,0.9941,1,False
+that horror movie gave me actual chils,2026-10-05 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+her voice in that song gives me chillsa every time,2026-10-05 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2026-10-05 00:00:00,Chennai,fatigue,twitter,0,0.0042,0,True
+this project has been such a hedache all month,2026-10-05 00:00:00,Chennai,headache,twitter,0,0.0052,0,False
+her voice in that song gives me chills every time,2026-10-05 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-05 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"I got fever watching this, that movie was so intense",2026-10-05 00:00:00,Chennai,fever,instagram,0,0.0032,0,False
+"I got feever watching this, that movie was so intense",2026-10-05 00:00:00,Chennai,fever,reddit,0,0.0032,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-05 00:00:00,Chennai,headache,reddit,0,0.0032,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-05 00:00:00,Chennai,cough,twitter,0,0.0044,0,False
+traffic in Chennai today was a real headache,2026-10-06 00:00:00,Chennai,headache,instagram,0,0.0044,0,True
+that horror movie gave me actual chills,2026-10-07 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+Bieber fever hit the whole school this week,2026-10-07 00:00:00,Chennai,pain,instagram,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-07 00:00:00,Chennai,rash,instagram,0,0.0025,0,False
+"I got fever watching this, that movie was so intense",2026-10-07 00:00:00,Chennai,pain,instagram,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-07 00:00:00,Chennai,pain,reddit,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2026-10-07 00:00:00,Chennai,body ache,twitter,0,0.0037,0,True
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2026-10-08 00:00:00,Chennai,headache,twitter,0,0.0006,0,True
+mumbai local me travel karna is a severe headache,2026-10-08 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-08 00:00:00,Chennai,cough,twitter,0,0.0031,0,False
+traffic in Chennai today was a real headache,2026-10-08 00:00:00,Chennai,headache,twitter,0,0.0044,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-09 00:00:00,Chennai,cough,twitter,0,0.0032,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-09 00:00:00,Chennai,headache,twitter,0,0.0031,0,False
+"that new song is so sick, on repeat all day",2026-10-09 00:00:00,Chennai,sick,reddit,0,0.0039,0,False
+traffic in Chennai today was a real headache,2026-10-09 00:00:00,Chennai,headache,reddit,0,0.0044,0,True
+coughh coughh sure Chennai traffic is 'fine' today,2026-10-09 00:00:00,Chennai,cough,instagram,0,0.0044,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-09 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"sickk burn dude, he did not see that coming",2026-10-09 00:00:00,Chennai,sick,instagram,0,0.0064,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-10 00:00:00,Chennai,rash,instagram,0,0.0025,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-10 00:00:00,Chennai,cough,instagram,0,0.0044,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-10 00:00:00,Chennai,headache,twitter,0,0.0032,0,False
+nauseaating how bad this new policy in Chennai is,2026-10-10 00:00:00,Chennai,nausea,reddit,0,0.0067,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-10 00:00:00,Chennai,sick,twitter,0,0.0045,0,False
+that horror movie gave me actual chils,2026-10-11 00:00:00,Chennai,chills,twitter,0,0.0037,0,False
+"kya sickk beat hai bhai, loop pe chal raha hai",2026-10-11 00:00:00,Chennai,sick,twitter,0,0.0063,0,False
+"world cup fever has hit me, but I also have a real sore throat and vomiting",2026-10-11 00:00:00,Chennai,vomiting,instagram,0,0.0014,0,True
+dealing with the landlord is a total headache,2026-10-12 00:00:00,Chennai,headache,twitter,0,0.005,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-12 00:00:00,Chennai,fever,twitter,0,0.0039,0,True
+"oh great, another 'hedache' of a Monday in Chennai",2026-10-12 00:00:00,Chennai,headache,reddit,0,0.0078,0,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2026-10-12 00:00:00,Chennai,fever,twitter,0,0.0009,0,True
+her voice in that song gives me chillss every time,2026-10-13 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and loss of appetitee",2026-10-13 00:00:00,Chennai,loss of appetite,instagram,0,0.0011,0,True
+her voice in that song gives me chills every time,2026-10-13 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+nauseating how bad this new policy in Chennai is,2026-10-13 00:00:00,Chennai,nausea,instagram,0,0.0038,0,False
+gold fever swept the mining town in the story,2026-10-13 00:00:00,Chennai,pain,twitter,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2026-10-13 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+that horror movie gave me actual chills,2026-10-13 00:00:00,Chennai,chills,twitter,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2026-10-13 00:00:00,Chennai,nausea,instagram,0,0.0007,0,True
+Bieber fever hit the whole school this week,2026-10-13 00:00:00,Chennai,fever,instagram,0,0.0043,0,True
+"been in bed for two days straight with shortness of breath, worst I've felt in years",2026-10-14 00:00:00,Chennai,shortness of breath,twitter,1,0.9968,1,False
+"vomiting jaise feeling hai aur high rash hai, joints paining like crazy",2026-10-14 00:00:00,Chennai,rash,reddit,1,0.9981,1,False
+world cup fever has taken over Chennai completely,2026-10-14 00:00:00,Chennai,pain,instagram,0,0.0047,0,True
+"oh great, another 'headeche' of a Monday in Chennai",2026-10-14 00:00:00,Chennai,headache,instagram,0,0.0078,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-14 00:00:00,Chennai,fever,instagram,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2026-10-14 00:00:00,Chennai,sick,reddit,0,0.0039,0,False
+nauseating how bad this new policy in Chennai is,2026-10-14 00:00:00,Chennai,cough,twitter,0,0.0038,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-14 00:00:00,Chennai,cough,reddit,0,0.0031,0,False
+dealing with the landlord is a total headache,2026-10-14 00:00:00,Chennai,headache,reddit,0,0.005,0,True
+horror film dekh ke chills aa gaye boss,2026-10-14 00:00:00,Chennai,chills,instagram,0,0.0042,0,True
+gale me kharas hai aur mild fatigue lag raha hai,2026-10-15 00:00:00,Chennai,fatigue,twitter,1,0.9982,1,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-15 00:00:00,Chennai,fever,instagram,0,0.0039,0,True
+world cup fever has taken over Chennai completely,2026-10-15 00:00:00,Chennai,fever,twitter,0,0.0047,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-15 00:00:00,Chennai,cough,twitter,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-15 00:00:00,Chennai,body ache,twitter,0,0.0025,0,False
+that horror movie gave me actual chills,2026-10-15 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+traffic in Chennai today was a real headache,2026-10-15 00:00:00,Chennai,headache,twitter,0,0.0044,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2026-10-15 00:00:00,Chennai,shortness of breath,twitter,0,0.0044,0,True
+"that new song is so sick, on repeat all day",2026-10-15 00:00:00,Chennai,sick,instagram,0,0.0039,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-15 00:00:00,Chennai,headache,instagram,0,0.0031,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2026-10-16 00:00:00,Chennai,vomiting,reddit,0,0.0021,0,True
+"world cup fever has hit me, but I also have a real sore throat and cough",2026-10-16 00:00:00,Chennai,cough,reddit,0,0.0006,0,True
+gold fever swept the mining town in the story,2026-10-16 00:00:00,Chennai,pain,twitter,0,0.0036,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-16 00:00:00,Chennai,cough,instagram,0,0.0032,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-16 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+that horror movie gave me actual chills,2026-10-16 00:00:00,Chennai,chills,twitter,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and chills",2026-10-16 00:00:00,Chennai,chills,twitter,0,0.0011,0,True
+dost ki shadi ka feever chadha hai sabpe,2026-10-17 00:00:00,Chennai,fever,twitter,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-17 00:00:00,Chennai,body ache,twitter,0,0.0025,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-17 00:00:00,Chennai,headache,twitter,0,0.0044,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-17 00:00:00,Chennai,nausea,reddit,0,0.0031,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-17 00:00:00,Chennai,rash,reddit,0,0.0025,0,True
+mumbai local me travel karna is a severe headache,2026-10-17 00:00:00,Chennai,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Chennai completely,2026-10-17 00:00:00,Chennai,fever,twitter,0,0.0047,0,True
+"missed work again because of headache and joint pain, seems like half the neighborhood is down",2026-10-18 00:00:00,Chennai,headache,twitter,1,0.9949,1,False
+world cup fever has taken over Chennai completely,2026-10-18 00:00:00,Chennai,pain,twitter,0,0.0047,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2026-10-18 00:00:00,Chennai,body ache,instagram,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-18 00:00:00,Chennai,nausea,twitter,0,0.0025,0,False
+that horror movie gave me actual chills,2026-10-18 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+"sickk burn dude, he did not see that coming",2026-10-18 00:00:00,Chennai,sick,twitter,0,0.0064,0,False
+mumbai local me travel karna is a severe headache,2026-10-18 00:00:00,Chennai,headache,instagram,0,0.0055,0,False
+horror film dekh ke chills aa gaye boss,2026-10-18 00:00:00,Chennai,chills,reddit,0,0.0042,0,True
+gold fever swept the mining town in the story,2026-10-18 00:00:00,Chennai,fever,reddit,0,0.0036,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-19 00:00:00,Chennai,sore throat,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Chennai is,2026-10-19 00:00:00,Chennai,nausea,reddit,0,0.0038,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-19 00:00:00,Chennai,sick,reddit,0,0.0045,0,False
+this project has been such a headache all month,2026-10-19 00:00:00,Chennai,headache,instagram,0,0.0052,0,True
+her voice in that song gives me chillss every time,2026-10-19 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+"I got fever watching this, that movie was so intense",2026-10-19 00:00:00,Chennai,fever,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-19 00:00:00,Chennai,headache,twitter,0,0.005,0,True
+this project has been such a headach all month,2026-10-19 00:00:00,Chennai,headache,reddit,0,0.0052,0,False
+"bachhe ko high shortness of breath hai do din se, cold syrup de diya hai",2026-10-20 00:00:00,Chennai,shortness of breath,instagram,1,0.9969,1,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-20 00:00:00,Chennai,pain,reddit,0,0.0039,0,True
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2026-10-20 00:00:00,Chennai,diarrhea,twitter,0,0.001,0,True
+gold fever swept the mining town in the story,2026-10-20 00:00:00,Chennai,pain,reddit,0,0.0036,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-20 00:00:00,Chennai,rash,reddit,0,0.0025,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-20 00:00:00,Chennai,headache,twitter,0,0.0031,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-20 00:00:00,Chennai,nausea,instagram,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-20 00:00:00,Chennai,nausea,twitter,0,0.0025,0,False
+"I got fever watching this, that movie was so intense",2026-10-20 00:00:00,Chennai,pain,reddit,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-20 00:00:00,Chennai,headache,instagram,0,0.005,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-20 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2026-10-21 00:00:00,Chennai,nausea,instagram,0,0.0007,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-21 00:00:00,Chennai,cough,twitter,0,0.0044,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-21 00:00:00,Chennai,headache,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2026-10-21 00:00:00,Chennai,fever,twitter,0,0.0043,0,True
+her voice in that song gives me chills every time,2026-10-21 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and chills",2026-10-21 00:00:00,Chennai,chills,reddit,0,0.0011,0,True
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2026-10-21 00:00:00,Chennai,sore throat,twitter,0,0.003,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-22 00:00:00,Chennai,shortness of breath,twitter,0,0.0025,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-22 00:00:00,Chennai,rash,twitter,0,0.0025,0,True
+"oh great, another 'headeche' of a Monday in Chennai",2026-10-22 00:00:00,Chennai,headache,instagram,0,0.0078,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-22 00:00:00,Chennai,pain,instagram,0,0.0039,0,True
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2026-10-22 00:00:00,Chennai,chills,twitter,0,0.0012,0,True
+world cup fever has taken over Chennai completely,2026-10-23 00:00:00,Chennai,pain,twitter,0,0.0047,0,True
+her voice in that song gives me chills every time,2026-10-23 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-23 00:00:00,Chennai,nausea,instagram,0,0.0031,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-23 00:00:00,Chennai,loss of appetite,instagram,0,0.0025,0,False
+"so many people at work have sore throatt this week, feels like something is going around",2026-10-24 00:00:00,Chennai,sore throat,reddit,1,0.9959,1,False
+Bieber fever hit the whole school this week,2026-10-24 00:00:00,Chennai,pain,twitter,0,0.0043,0,True
+traffic in Chennai today was a real headache,2026-10-24 00:00:00,Chennai,headache,reddit,0,0.0044,0,True
+world cup fever has taken over Chennai completely,2026-10-24 00:00:00,Chennai,fever,reddit,0,0.0047,0,True
+nauseating how bad this new policy in Chennai is,2026-10-24 00:00:00,Chennai,nausea,twitter,0,0.0038,0,False
+"sick burn dude, he did not see that coming",2026-10-24 00:00:00,Chennai,sick,twitter,0,0.0043,0,True
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2026-10-24 00:00:00,Chennai,shortness of breath,instagram,0,0.0054,0,True
+"I got feverr watching this, that movie was so intense",2026-10-24 00:00:00,Chennai,fever,twitter,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2026-10-24 00:00:00,Chennai,sore throat,instagram,0,0.0017,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-25 00:00:00,Chennai,diarrhea,reddit,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2026-10-25 00:00:00,Chennai,sick,twitter,0,0.0039,0,False
+nauseating how bad this new policy in Chennai is,2026-10-25 00:00:00,Chennai,nausea,instagram,0,0.0038,0,False
+gold fever swept the mining town in the story,2026-10-25 00:00:00,Chennai,fever,reddit,0,0.0036,0,True
+traffic in Chennai today was a real headache,2026-10-25 00:00:00,Chennai,headache,instagram,0,0.0044,0,True
+nauseaating how bad this new policy in Chennai is,2026-10-25 00:00:00,Chennai,nausea,instagram,0,0.0067,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-25 00:00:00,Chennai,nausea,reddit,0,0.0032,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-26 00:00:00,Chennai,sick,instagram,0,0.0045,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2026-10-26 00:00:00,Chennai,vomiting,reddit,0,0.0021,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-26 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"I got fever watching this, that movie was so intense",2026-10-26 00:00:00,Chennai,pain,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2026-10-26 00:00:00,Chennai,pain,reddit,0,0.0043,0,True
+world cup fever has taken over Chennai completely,2026-10-27 00:00:00,Chennai,fever,reddit,0,0.0047,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-27 00:00:00,Chennai,diarrhea,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Chennai is,2026-10-27 00:00:00,Chennai,cough,twitter,0,0.0038,0,False
+traffic in Chennai today was a real headeche,2026-10-27 00:00:00,Chennai,headache,instagram,0,0.0044,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2026-10-27 00:00:00,Chennai,fatigue,twitter,0,0.002,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2026-10-27 00:00:00,Chennai,rash,reddit,0,0.0017,0,True
+horror film dekh ke chills aa gaye boss,2026-10-28 00:00:00,Chennai,chills,twitter,0,0.0042,0,True
+mumbai local me travel karna is a severe headeche,2026-10-28 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+"my whole family caught something, mainly severe nausea and rash, hope it's not serious",2026-10-29 00:00:00,Chennai,nausea,instagram,1,0.9961,1,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2026-10-29 00:00:00,Chennai,fatigue,twitter,0,0.0042,0,True
+horror film dekh ke chills aa gaye boss,2026-10-29 00:00:00,Chennai,chills,twitter,0,0.0042,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-29 00:00:00,Chennai,fever,instagram,0,0.0039,0,True
+"sick burn dude, he did not see that coming",2026-10-29 00:00:00,Chennai,sick,twitter,0,0.0043,0,True
+that horror movie gave me actual chills,2026-10-29 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+nauseating how bad this new policy in Chennai is,2026-10-29 00:00:00,Chennai,headache,twitter,0,0.0038,0,False
+traffic in Chennai today was a real headache,2026-10-29 00:00:00,Chennai,headache,reddit,0,0.0044,0,True
+gold feever swept the mining town in the story,2026-10-29 00:00:00,Chennai,fever,reddit,0,0.0036,0,False
+mumbai local me travel karna is a severe headache,2026-10-29 00:00:00,Chennai,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Chennai completely,2026-10-29 00:00:00,Chennai,fever,instagram,0,0.0047,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-30 00:00:00,Chennai,rash,instagram,0,0.0025,0,True
+world cup fever has taken over Chennai completely,2026-10-30 00:00:00,Chennai,fever,twitter,0,0.0047,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-30 00:00:00,Chennai,sick,reddit,0,0.0045,0,False
+"sickk burn dude, he did not see that coming",2026-10-30 00:00:00,Chennai,sick,twitter,0,0.0064,0,False
+mumbai local me travel karna is a severe headache,2026-10-31 00:00:00,Chennai,headache,twitter,0,0.0055,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-31 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-31 00:00:00,Chennai,rash,twitter,0,0.0025,0,False
+"sick burn dude, he did not see that coming",2026-10-31 00:00:00,Chennai,sick,reddit,0,0.0043,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-31 00:00:00,Chennai,nausea,reddit,0,0.0044,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-31 00:00:00,Chennai,headache,instagram,0,0.0031,0,False
+"missed work again because of headache and joint pain, seems like half the neighborhood is down",2026-10-01 00:00:00,Chennai,headache,reddit,1,0.9949,1,False
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and body ache",2026-10-01 00:00:00,Chennai,body ache,reddit,1,0.9981,1,False
+Bieber fever hit the whole school this week,2026-10-01 00:00:00,Chennai,pain,instagram,0,0.0043,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-01 00:00:00,Chennai,nausea,instagram,0,0.0031,0,False
+her voice in that song gives me chills every time,2026-10-01 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+nauseating how bad this new policy in Chennai is,2026-10-01 00:00:00,Chennai,cough,instagram,0,0.0038,0,False
+this project has been such a headache all month,2026-10-01 00:00:00,Chennai,headache,reddit,0,0.0052,0,True
+mumbai local me travel karna is a severe headache,2026-10-01 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+"world cup fever has hit me, but I also have a real sore throat and body ache",2026-10-01 00:00:00,Chennai,body ache,reddit,0,0.0037,0,True
+world cup feverr has taken over Chennai completely,2026-10-02 00:00:00,Chennai,fever,instagram,0,0.0047,0,True
+traffic in Chennai today was a real headache,2026-10-02 00:00:00,Chennai,headache,instagram,0,0.0044,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-02 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-02 00:00:00,Chennai,chills,instagram,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-02 00:00:00,Chennai,nausea,instagram,0,0.0032,0,False
+her voice in that song gives me chillss every time,2026-10-02 00:00:00,Chennai,chills,reddit,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2026-10-02 00:00:00,Chennai,fever,twitter,0,0.0006,0,True
+"world cup fever has hit me, but I also have a real sore throat and nausea",2026-10-03 00:00:00,Chennai,nausea,reddit,0,0.0007,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-03 00:00:00,Chennai,headache,reddit,0,0.0032,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-03 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+dealing with the landlord is a total headache,2026-10-04 00:00:00,Chennai,headache,instagram,0,0.005,0,True
+"I got fever watching this, that movie was so intense",2026-10-04 00:00:00,Chennai,pain,twitter,0,0.0032,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-04 00:00:00,Chennai,sick,reddit,0,0.0045,0,False
+traffic in Chennai today was a real headache,2026-10-04 00:00:00,Chennai,headache,instagram,0,0.0044,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-04 00:00:00,Chennai,cough,instagram,0,0.0044,0,False
+horror film dekh ke chills aa gaye boss,2026-10-04 00:00:00,Chennai,chills,twitter,0,0.0042,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-04 00:00:00,Chennai,cough,reddit,0,0.0031,0,False
+"oh great, another 'hedache' of a Monday in Chennai",2026-10-04 00:00:00,Chennai,headache,twitter,0,0.0078,0,False
+"emergency room wait was 4 hours, doctor said lots of fatigue cases this week",2026-10-05 00:00:00,Chennai,fatigue,reddit,1,0.9975,1,False
+anyone else's kid coming home from school with headache? ours has had it 3 days,2026-10-05 00:00:00,Chennai,headache,reddit,1,0.9941,1,False
+that horror movie gave me actual chils,2026-10-05 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+her voice in that song gives me chillsa every time,2026-10-05 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2026-10-05 00:00:00,Chennai,fatigue,twitter,0,0.0042,0,True
+this project has been such a hedache all month,2026-10-05 00:00:00,Chennai,headache,twitter,0,0.0052,0,False
+her voice in that song gives me chills every time,2026-10-05 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-05 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"I got fever watching this, that movie was so intense",2026-10-05 00:00:00,Chennai,fever,instagram,0,0.0032,0,False
+"I got feever watching this, that movie was so intense",2026-10-05 00:00:00,Chennai,fever,reddit,0,0.0032,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-05 00:00:00,Chennai,headache,reddit,0,0.0032,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-05 00:00:00,Chennai,cough,twitter,0,0.0044,0,False
+that horror movie gave me actual chills,2026-10-06 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+"that new song is so sick, on repeat all day",2026-10-06 00:00:00,Chennai,sick,instagram,0,0.0039,0,False
+traffic in Chennai today was a real headache,2026-10-06 00:00:00,Chennai,headache,instagram,0,0.0044,0,True
+that horror movie gave me actual chills,2026-10-07 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+Bieber fever hit the whole school this week,2026-10-07 00:00:00,Chennai,pain,instagram,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-07 00:00:00,Chennai,rash,instagram,0,0.0025,0,False
+"I got fever watching this, that movie was so intense",2026-10-07 00:00:00,Chennai,pain,instagram,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-07 00:00:00,Chennai,pain,reddit,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2026-10-07 00:00:00,Chennai,body ache,twitter,0,0.0037,0,True
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2026-10-08 00:00:00,Chennai,headache,twitter,0,0.0006,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-08 00:00:00,Chennai,headache,twitter,0,0.0044,0,False
+mumbai local me travel karna is a severe headache,2026-10-08 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-08 00:00:00,Chennai,cough,twitter,0,0.0031,0,False
+traffic in Chennai today was a real headache,2026-10-08 00:00:00,Chennai,headache,twitter,0,0.0044,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-09 00:00:00,Chennai,cough,twitter,0,0.0032,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-09 00:00:00,Chennai,headache,twitter,0,0.0031,0,False
+"that new song is so sick, on repeat all day",2026-10-09 00:00:00,Chennai,sick,reddit,0,0.0039,0,False
+traffic in Chennai today was a real headache,2026-10-09 00:00:00,Chennai,headache,reddit,0,0.0044,0,True
+that horror movie gave me actual chills,2026-10-09 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+coughh coughh sure Chennai traffic is 'fine' today,2026-10-09 00:00:00,Chennai,cough,instagram,0,0.0044,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-09 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"sickk burn dude, he did not see that coming",2026-10-09 00:00:00,Chennai,sick,instagram,0,0.0064,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-10 00:00:00,Chennai,rash,instagram,0,0.0025,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-10 00:00:00,Chennai,cough,instagram,0,0.0044,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-10 00:00:00,Chennai,headache,twitter,0,0.0032,0,False
+nauseaating how bad this new policy in Chennai is,2026-10-10 00:00:00,Chennai,nausea,reddit,0,0.0067,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-10 00:00:00,Chennai,sick,twitter,0,0.0045,0,False
+that horror movie gave me actual chils,2026-10-11 00:00:00,Chennai,chills,twitter,0,0.0037,0,False
+gold fever swept the mining town in the story,2026-10-11 00:00:00,Chennai,pain,reddit,0,0.0036,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2026-10-11 00:00:00,Chennai,sick,twitter,0,0.0063,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-11 00:00:00,Chennai,nausea,instagram,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-11 00:00:00,Chennai,pain,reddit,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and vomiting",2026-10-11 00:00:00,Chennai,vomiting,instagram,0,0.0014,0,True
+"I got fever watching this, that movie was so intense",2026-10-11 00:00:00,Chennai,pain,reddit,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-12 00:00:00,Chennai,headache,twitter,0,0.005,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-12 00:00:00,Chennai,fever,twitter,0,0.0039,0,True
+"oh great, another 'hedache' of a Monday in Chennai",2026-10-12 00:00:00,Chennai,headache,reddit,0,0.0078,0,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2026-10-12 00:00:00,Chennai,fever,twitter,0,0.0009,0,True
+her voice in that song gives me chillss every time,2026-10-13 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and loss of appetitee",2026-10-13 00:00:00,Chennai,loss of appetite,instagram,0,0.0011,0,True
+her voice in that song gives me chills every time,2026-10-13 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+nauseating how bad this new policy in Chennai is,2026-10-13 00:00:00,Chennai,nausea,instagram,0,0.0038,0,False
+gold fever swept the mining town in the story,2026-10-13 00:00:00,Chennai,pain,twitter,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2026-10-13 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+that horror movie gave me actual chills,2026-10-13 00:00:00,Chennai,chills,twitter,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2026-10-13 00:00:00,Chennai,nausea,instagram,0,0.0007,0,True
+Bieber fever hit the whole school this week,2026-10-13 00:00:00,Chennai,fever,instagram,0,0.0043,0,True
+"been in bed for two days straight with shortness of breath, worst I've felt in years",2026-10-14 00:00:00,Chennai,shortness of breath,twitter,1,0.9968,1,False
+"vomiting jaise feeling hai aur high rash hai, joints paining like crazy",2026-10-14 00:00:00,Chennai,rash,reddit,1,0.9981,1,False
+world cup fever has taken over Chennai completely,2026-10-14 00:00:00,Chennai,pain,instagram,0,0.0047,0,True
+"oh great, another 'headeche' of a Monday in Chennai",2026-10-14 00:00:00,Chennai,headache,instagram,0,0.0078,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-14 00:00:00,Chennai,fever,instagram,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2026-10-14 00:00:00,Chennai,sick,reddit,0,0.0039,0,False
+nauseating how bad this new policy in Chennai is,2026-10-14 00:00:00,Chennai,cough,twitter,0,0.0038,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-14 00:00:00,Chennai,cough,reddit,0,0.0031,0,False
+dealing with the landlord is a total headache,2026-10-14 00:00:00,Chennai,headache,reddit,0,0.005,0,True
+horror film dekh ke chills aa gaye boss,2026-10-14 00:00:00,Chennai,chills,instagram,0,0.0042,0,True
+gale me kharas hai aur mild fatigue lag raha hai,2026-10-15 00:00:00,Chennai,fatigue,twitter,1,0.9982,1,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-15 00:00:00,Chennai,fever,instagram,0,0.0039,0,True
+world cup fever has taken over Chennai completely,2026-10-15 00:00:00,Chennai,fever,twitter,0,0.0047,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-15 00:00:00,Chennai,cough,twitter,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-15 00:00:00,Chennai,body ache,twitter,0,0.0025,0,False
+that horror movie gave me actual chills,2026-10-15 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+traffic in Chennai today was a real headache,2026-10-15 00:00:00,Chennai,headache,twitter,0,0.0044,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2026-10-15 00:00:00,Chennai,shortness of breath,twitter,0,0.0044,0,True
+"that new song is so sick, on repeat all day",2026-10-15 00:00:00,Chennai,sick,instagram,0,0.0039,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-15 00:00:00,Chennai,headache,instagram,0,0.0031,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2026-10-16 00:00:00,Chennai,vomiting,reddit,0,0.0021,0,True
+"world cup fever has hit me, but I also have a real sore throat and cough",2026-10-16 00:00:00,Chennai,cough,reddit,0,0.0006,0,True
+gold fever swept the mining town in the story,2026-10-16 00:00:00,Chennai,pain,twitter,0,0.0036,0,True
+"oh great, another 'headache' of a Monday in Chennai",2026-10-16 00:00:00,Chennai,cough,instagram,0,0.0032,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-16 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+that horror movie gave me actual chills,2026-10-16 00:00:00,Chennai,chills,twitter,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and chills",2026-10-16 00:00:00,Chennai,chills,twitter,0,0.0011,0,True
+dost ki shadi ka feever chadha hai sabpe,2026-10-17 00:00:00,Chennai,fever,twitter,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-17 00:00:00,Chennai,body ache,twitter,0,0.0025,0,False
+cough cough sure Chennai traffic is 'fine' today,2026-10-17 00:00:00,Chennai,headache,twitter,0,0.0044,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-17 00:00:00,Chennai,nausea,reddit,0,0.0031,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-17 00:00:00,Chennai,rash,reddit,0,0.0025,0,True
+mumbai local me travel karna is a severe headache,2026-10-17 00:00:00,Chennai,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Chennai completely,2026-10-17 00:00:00,Chennai,fever,twitter,0,0.0047,0,True
+"missed work again because of headache and joint pain, seems like half the neighborhood is down",2026-10-18 00:00:00,Chennai,headache,twitter,1,0.9949,1,False
+world cup fever has taken over Chennai completely,2026-10-18 00:00:00,Chennai,pain,twitter,0,0.0047,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2026-10-18 00:00:00,Chennai,body ache,instagram,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-18 00:00:00,Chennai,nausea,twitter,0,0.0025,0,False
+that horror movie gave me actual chills,2026-10-18 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+"sickk burn dude, he did not see that coming",2026-10-18 00:00:00,Chennai,sick,twitter,0,0.0064,0,False
+mumbai local me travel karna is a severe headache,2026-10-18 00:00:00,Chennai,headache,instagram,0,0.0055,0,False
+horror film dekh ke chills aa gaye boss,2026-10-18 00:00:00,Chennai,chills,reddit,0,0.0042,0,True
+gold fever swept the mining town in the story,2026-10-18 00:00:00,Chennai,fever,reddit,0,0.0036,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-19 00:00:00,Chennai,sore throat,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Chennai is,2026-10-19 00:00:00,Chennai,nausea,reddit,0,0.0038,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-19 00:00:00,Chennai,sick,reddit,0,0.0045,0,False
+this project has been such a headache all month,2026-10-19 00:00:00,Chennai,headache,instagram,0,0.0052,0,True
+her voice in that song gives me chillss every time,2026-10-19 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+"I got fever watching this, that movie was so intense",2026-10-19 00:00:00,Chennai,fever,instagram,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-19 00:00:00,Chennai,headache,twitter,0,0.005,0,True
+this project has been such a headach all month,2026-10-19 00:00:00,Chennai,headache,reddit,0,0.0052,0,False
+"bachhe ko high shortness of breath hai do din se, cold syrup de diya hai",2026-10-20 00:00:00,Chennai,shortness of breath,instagram,1,0.9969,1,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-20 00:00:00,Chennai,pain,reddit,0,0.0039,0,True
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2026-10-20 00:00:00,Chennai,diarrhea,twitter,0,0.001,0,True
+gold fever swept the mining town in the story,2026-10-20 00:00:00,Chennai,pain,reddit,0,0.0036,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-20 00:00:00,Chennai,rash,reddit,0,0.0025,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-20 00:00:00,Chennai,headache,twitter,0,0.0031,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-20 00:00:00,Chennai,nausea,instagram,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-20 00:00:00,Chennai,nausea,twitter,0,0.0025,0,False
+"I got fever watching this, that movie was so intense",2026-10-20 00:00:00,Chennai,pain,reddit,0,0.0032,0,False
+dealing with the landlord is a total headache,2026-10-20 00:00:00,Chennai,headache,instagram,0,0.005,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-20 00:00:00,Chennai,nausea,instagram,0,0.0044,0,False
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2026-10-21 00:00:00,Chennai,nausea,instagram,0,0.0007,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-21 00:00:00,Chennai,cough,twitter,0,0.0044,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-21 00:00:00,Chennai,headache,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2026-10-21 00:00:00,Chennai,fever,twitter,0,0.0043,0,True
+her voice in that song gives me chills every time,2026-10-21 00:00:00,Chennai,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and chills",2026-10-21 00:00:00,Chennai,chills,reddit,0,0.0011,0,True
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2026-10-21 00:00:00,Chennai,sore throat,twitter,0,0.003,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-22 00:00:00,Chennai,shortness of breath,twitter,0,0.0025,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-22 00:00:00,Chennai,rash,twitter,0,0.0025,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-22 00:00:00,Chennai,headache,instagram,0,0.0031,0,False
+"oh great, another 'headeche' of a Monday in Chennai",2026-10-22 00:00:00,Chennai,headache,instagram,0,0.0078,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-22 00:00:00,Chennai,pain,instagram,0,0.0039,0,True
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2026-10-22 00:00:00,Chennai,chills,twitter,0,0.0012,0,True
+world cup fever has taken over Chennai completely,2026-10-23 00:00:00,Chennai,pain,twitter,0,0.0047,0,True
+her voice in that song gives me chills every time,2026-10-23 00:00:00,Chennai,chills,twitter,0,0.0035,0,True
+politicians telling lies is giving me a headache in Chennai,2026-10-23 00:00:00,Chennai,nausea,instagram,0,0.0031,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-23 00:00:00,Chennai,loss of appetite,instagram,0,0.0025,0,False
+"so many people at work have sore throatt this week, feels like something is going around",2026-10-24 00:00:00,Chennai,sore throat,reddit,1,0.9959,1,False
+Bieber fever hit the whole school this week,2026-10-24 00:00:00,Chennai,pain,twitter,0,0.0043,0,True
+traffic in Chennai today was a real headache,2026-10-24 00:00:00,Chennai,headache,reddit,0,0.0044,0,True
+world cup fever has taken over Chennai completely,2026-10-24 00:00:00,Chennai,fever,reddit,0,0.0047,0,True
+nauseating how bad this new policy in Chennai is,2026-10-24 00:00:00,Chennai,nausea,twitter,0,0.0038,0,False
+"sick burn dude, he did not see that coming",2026-10-24 00:00:00,Chennai,sick,twitter,0,0.0043,0,True
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2026-10-24 00:00:00,Chennai,shortness of breath,instagram,0,0.0054,0,True
+"I got feverr watching this, that movie was so intense",2026-10-24 00:00:00,Chennai,fever,twitter,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2026-10-24 00:00:00,Chennai,sore throat,instagram,0,0.0017,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-25 00:00:00,Chennai,diarrhea,reddit,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2026-10-25 00:00:00,Chennai,sick,twitter,0,0.0039,0,False
+nauseating how bad this new policy in Chennai is,2026-10-25 00:00:00,Chennai,nausea,instagram,0,0.0038,0,False
+gold fever swept the mining town in the story,2026-10-25 00:00:00,Chennai,fever,reddit,0,0.0036,0,True
+traffic in Chennai today was a real headache,2026-10-25 00:00:00,Chennai,headache,instagram,0,0.0044,0,True
+nauseaating how bad this new policy in Chennai is,2026-10-25 00:00:00,Chennai,nausea,instagram,0,0.0067,0,False
+"oh great, another 'headache' of a Monday in Chennai",2026-10-25 00:00:00,Chennai,nausea,reddit,0,0.0032,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-26 00:00:00,Chennai,sick,instagram,0,0.0045,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2026-10-26 00:00:00,Chennai,vomiting,reddit,0,0.0021,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-26 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"I got fever watching this, that movie was so intense",2026-10-26 00:00:00,Chennai,pain,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2026-10-26 00:00:00,Chennai,pain,reddit,0,0.0043,0,True
+world cup fever has taken over Chennai completely,2026-10-27 00:00:00,Chennai,fever,reddit,0,0.0047,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-27 00:00:00,Chennai,diarrhea,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Chennai is,2026-10-27 00:00:00,Chennai,cough,twitter,0,0.0038,0,False
+traffic in Chennai today was a real headeche,2026-10-27 00:00:00,Chennai,headache,instagram,0,0.0044,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2026-10-27 00:00:00,Chennai,fatigue,twitter,0,0.002,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2026-10-27 00:00:00,Chennai,rash,reddit,0,0.0017,0,True
+horror film dekh ke chills aa gaye boss,2026-10-28 00:00:00,Chennai,chills,twitter,0,0.0042,0,True
+mumbai local me travel karna is a severe headeche,2026-10-28 00:00:00,Chennai,headache,reddit,0,0.0055,0,False
+"my whole family caught something, mainly severe nausea and rash, hope it's not serious",2026-10-29 00:00:00,Chennai,nausea,instagram,1,0.9961,1,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2026-10-29 00:00:00,Chennai,fatigue,twitter,0,0.0042,0,True
+horror film dekh ke chills aa gaye boss,2026-10-29 00:00:00,Chennai,chills,twitter,0,0.0042,0,True
+dost ki shadi ka fever chadha hai sabpe,2026-10-29 00:00:00,Chennai,fever,instagram,0,0.0039,0,True
+"sick burn dude, he did not see that coming",2026-10-29 00:00:00,Chennai,sick,twitter,0,0.0043,0,True
+that horror movie gave me actual chills,2026-10-29 00:00:00,Chennai,chills,reddit,0,0.0037,0,False
+nauseating how bad this new policy in Chennai is,2026-10-29 00:00:00,Chennai,headache,twitter,0,0.0038,0,False
+traffic in Chennai today was a real headache,2026-10-29 00:00:00,Chennai,headache,reddit,0,0.0044,0,True
+gold feever swept the mining town in the story,2026-10-29 00:00:00,Chennai,fever,reddit,0,0.0036,0,False
+mumbai local me travel karna is a severe headache,2026-10-29 00:00:00,Chennai,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Chennai completely,2026-10-29 00:00:00,Chennai,fever,instagram,0,0.0047,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2026-10-30 00:00:00,Chennai,rash,instagram,0,0.0025,0,True
+world cup fever has taken over Chennai completely,2026-10-30 00:00:00,Chennai,fever,twitter,0,0.0047,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2026-10-30 00:00:00,Chennai,sick,reddit,0,0.0045,0,False
+"sickk burn dude, he did not see that coming",2026-10-30 00:00:00,Chennai,sick,twitter,0,0.0064,0,False
+mumbai local me travel karna is a severe headache,2026-10-31 00:00:00,Chennai,headache,twitter,0,0.0055,0,False
+dost ki shadi ka fever chadha hai sabpe,2026-10-31 00:00:00,Chennai,pain,twitter,0,0.0039,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2026-10-31 00:00:00,Chennai,rash,twitter,0,0.0025,0,False
+"sick burn dude, he did not see that coming",2026-10-31 00:00:00,Chennai,sick,reddit,0,0.0043,0,True
+cough cough sure Chennai traffic is 'fine' today,2026-10-31 00:00:00,Chennai,nausea,reddit,0,0.0044,0,False
+politicians telling lies is giving me a headache in Chennai,2026-10-31 00:00:00,Chennai,headache,instagram,0,0.0031,0,False

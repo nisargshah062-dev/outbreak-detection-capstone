@@ -1,0 +1,148 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Chennai clinics report surge in patients with body ache,2026-06-24,Chennai,body ache,gdelt,1,0.9328,1,False
+Scientists confront rising threat of mosquitoes,2026-06-16 00:00:00,Chennai,chikungunya,gdelt,1,0.8172,1,False
+Scientists confront rising threat of mosquitoes,2026-06-16 00:00:00,Chennai,dengue,gdelt,1,0.7999,1,False
+Scientists confront rising threat of mosquitoes,2026-06-16 00:00:00,Chennai,dengue,gdelt,1,0.8584,1,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-02 00:00:00,Chennai,fever,news_api,0,0.02,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-05 00:00:00,Chennai,fever,news_api,0,0.02,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-18 00:00:00,Chennai,fever,news_api,0,0.0232,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-18 00:00:00,Chennai,headache,gdelt,0,0.0212,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-20 00:00:00,Chennai,fever,gdelt,0,0.02,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-21 00:00:00,Chennai,fever,news_api,0,0.0232,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-22 00:00:00,Chennai,fever,gdelt,0,0.0232,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-25 00:00:00,Chennai,fever,gdelt,0,0.0232,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-28 00:00:00,Chennai,fever,gdelt,0,0.02,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-28 00:00:00,Chennai,fever,news_api,0,0.0232,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-30 00:00:00,Chennai,fever,news_api,0,0.02,0,True
+"डॉ . अमरीश सिन्हा : ज्योतिष का आधार अंधविश्वास नहीं , विवेक और आत्मबोध",2026-06-27 00:00:00,Chennai,fever,gdelt,1,0.8584,1,False
+  Thalaivar 173  Title : Countdown Begins As The Name of Rajinikanth Film Set for Grand Unveil,2026-06-23 00:00:00,Chennai,fever,gdelt,1,0.8584,1,False
+A Vijayan Mash Haiku,2026-06-21 00:00:00,Chennai,fever,gdelt,1,0.8584,1,False
+Scientists confront rising threat of mosquitoes,2026-06-16 00:00:00,Chennai,fever,gdelt,1,0.8584,1,False
+"FM silence gets louder as Radio Nasha , Radio One and Fever sign off",2026-06-15 00:00:00,Chennai,fever,gdelt,1,0.5072,1,False
+Nipah scare : Surveillance intensified at State borders - News Today,2026-06-13 00:00:00,Chennai,fever,gdelt,1,0.8584,1,False
+Three Persons Under Nipah Observation in Kerala Kozhikkode,2026-06-13 00:00:00,Chennai,fever,gdelt,1,0.8584,1,False
+Delhi HC seeks Centre response on plea seeking 40 lakh rare disease funding for 3 - year - old girl bone marrow transplant,2026-06-06 00:00:00,Chennai,fever,gdelt,1,0.8364,1,False
+"तीन साल की बच्ची को दुर्लभ बीमारी , दिल्ली हाई कोर्ट ने फंडिग की याचिका पर केंद्र से मांगा जवाब",2026-06-06 00:00:00,Chennai,fever,gdelt,1,0.8584,1,False
+Plea moved in Delhi HC seeking immediate release of rare disease funds for 3 - year - old girl life - saving bone marrow transplant,2026-06-02 00:00:00,Chennai,fever,gdelt,1,0.8364,1,False
+Delhi HC Urged to Release Rs 40 Lakh for Girl Rare Disease Transplant,2026-06-02 00:00:00,Chennai,fever,gdelt,1,0.8364,1,False
+Annamalai seeks meeting with BJP Chief Nitin Nabin amid speculation over future in saffron party | Tamil - nadu,2026-06-01 00:00:00,Chennai,fever,gdelt,1,0.8584,1,False
+"Government approves price hike for 4 medicines , including 2 cancer drugs",2026-06-10 00:00:00,Chennai,malaria,gdelt,1,0.8584,1,False
+Bharathiraja : The Aladdin of Tamil cinema,2026-06-10 00:00:00,Chennai,malaria,gdelt,1,0.8584,1,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-01 00:00:00,Chennai,fever,gdelt,0,0.0232,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-01 00:00:00,Chennai,headache,gdelt,0,0.0212,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-03 00:00:00,Chennai,fever,news_api,0,0.02,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-06 00:00:00,Chennai,fever,news_api,0,0.02,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-19 00:00:00,Chennai,fever,news_api,0,0.0232,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-19 00:00:00,Chennai,headache,gdelt,0,0.0212,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-21 00:00:00,Chennai,fever,gdelt,0,0.02,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-22 00:00:00,Chennai,fever,news_api,0,0.0232,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-23 00:00:00,Chennai,fever,gdelt,0,0.0232,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-26 00:00:00,Chennai,fever,gdelt,0,0.0232,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-29 00:00:00,Chennai,fever,gdelt,0,0.02,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-29 00:00:00,Chennai,fever,news_api,0,0.0232,0,False
+"Government approves price hike for 4 medicines , including 2 cancer drugs",2026-06-10 00:00:00,Chennai,malaria,gdelt,1,0.8986,1,False
+Bharathiraja : The Aladdin of Tamil cinema,2026-06-10 00:00:00,Chennai,malaria,gdelt,1,0.8986,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-05 00:00:00,Chennai,headache,news_api,0,0.01,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-08 00:00:00,Chennai,fever,news_api,0,0.0112,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-12 00:00:00,Chennai,headache,news_api,0,0.01,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-12 00:00:00,Chennai,fever,gdelt,0,0.0112,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-13 00:00:00,Chennai,fever,gdelt,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-16 00:00:00,Chennai,headache,gdelt,0,0.01,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-17 00:00:00,Chennai,fever,gdelt,0,0.009,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-19 00:00:00,Chennai,fever,news_api,0,0.0112,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-20 00:00:00,Chennai,fever,news_api,0,0.0112,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-22 00:00:00,Chennai,headache,news_api,0,0.01,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-23 00:00:00,Chennai,fever,news_api,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-28 00:00:00,Chennai,headache,gdelt,0,0.01,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-28 00:00:00,Chennai,fever,news_api,0,0.0112,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-29 00:00:00,Chennai,fever,news_api,0,0.0112,0,False
+"Government approves price hike for 4 medicines , including 2 cancer drugs",2026-06-10 00:00:00,Chennai,malaria,gdelt,1,0.9035,1,False
+Bharathiraja : The Aladdin of Tamil cinema,2026-06-10 00:00:00,Chennai,malaria,gdelt,1,0.9035,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-04 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-06 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-07 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-07 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-08 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-10 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-14 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-14 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-15 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-16 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-16 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-16 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-17 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-17 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-27 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-28 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-30 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+"ம . பி .: மொஹரம் ஊர்வலத்தின் போது மின்சார கம்பியில் தாஜியா உரசியதில் 3 பேர் பலி , 10 பேர் காயம்| 3 dead , 10 injured as tazia touches power line during Muharram procession in MP",2026-06-26 00:00:00,Chennai,influenza,gdelt,1,0.9035,1,False
+El Nino : समुद्र में तेजी से गोल - गोल क्या घूम रहा ? भारत पर भारी पड़ेंगे तीन महीने ! ,2026-06-18 00:00:00,Chennai,influenza,gdelt,1,0.9035,1,False
+"Rainbow Children Hospital Achieves One of India Longest duration Pediatric ECMO Air Retrievals , Saves 8 - Year - Old Boy After 36 Days on Life Support",2026-06-11 00:00:00,Chennai,influenza,gdelt,1,0.9595,1,False
+初恋の人に会いに行こう 、 インド発のロマコメ映画 「 冴えないボクと映えるキミ 」 9月公開,2026-06-02 00:00:00,Chennai,influenza,gdelt,1,0.9035,1,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-01 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-05 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-07 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-08 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-08 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-09 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-11 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-15 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-17 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-17 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-18 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-18 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-28 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-29 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+"डॉ . अमरीश सिन्हा : ज्योतिष का आधार अंधविश्वास नहीं , विवेक और आत्मबोध",2026-06-27 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+  Thalaivar 173  Title : Countdown Begins As The Name of Rajinikanth Film Set for Grand Unveil,2026-06-23 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+A Vijayan Mash Haiku,2026-06-21 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Scientists confront rising threat of mosquitoes,2026-06-16 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+"FM silence gets louder as Radio Nasha , Radio One and Fever sign off",2026-06-15 00:00:00,Chennai,fever,gdelt,1,0.4989,0,False
+Nipah scare : Surveillance intensified at State borders - News Today,2026-06-13 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Three Persons Under Nipah Observation in Kerala Kozhikkode,2026-06-13 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Delhi HC seeks Centre response on plea seeking 40 lakh rare disease funding for 3 - year - old girl bone marrow transplant,2026-06-06 00:00:00,Chennai,fever,gdelt,1,0.8845,1,False
+"तीन साल की बच्ची को दुर्लभ बीमारी , दिल्ली हाई कोर्ट ने फंडिग की याचिका पर केंद्र से मांगा जवाब",2026-06-06 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Plea moved in Delhi HC seeking immediate release of rare disease funds for 3 - year - old girl life - saving bone marrow transplant,2026-06-02 00:00:00,Chennai,fever,gdelt,1,0.8845,1,False
+Delhi HC Urged to Release Rs 40 Lakh for Girl Rare Disease Transplant,2026-06-02 00:00:00,Chennai,fever,gdelt,1,0.8845,1,False
+Annamalai seeks meeting with BJP Chief Nitin Nabin amid speculation over future in saffron party | Tamil - nadu,2026-06-01 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-02 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-09 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-11 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-15 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-20 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-23 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-25 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-30 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-01 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-04 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-06 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-09 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-11 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-18 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-24 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-29 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+"डॉ . अमरीश सिन्हा : ज्योतिष का आधार अंधविश्वास नहीं , विवेक और आत्मबोध",2026-06-27 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+  Thalaivar 173  Title : Countdown Begins As The Name of Rajinikanth Film Set for Grand Unveil,2026-06-23 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+A Vijayan Mash Haiku,2026-06-21 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Scientists confront rising threat of mosquitoes,2026-06-16 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+"FM silence gets louder as Radio Nasha , Radio One and Fever sign off",2026-06-15 00:00:00,Chennai,fever,gdelt,1,0.4989,0,False
+Nipah scare : Surveillance intensified at State borders - News Today,2026-06-13 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Three Persons Under Nipah Observation in Kerala Kozhikkode,2026-06-13 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Delhi HC seeks Centre response on plea seeking 40 lakh rare disease funding for 3 - year - old girl bone marrow transplant,2026-06-06 00:00:00,Chennai,fever,gdelt,1,0.8845,1,False
+"तीन साल की बच्ची को दुर्लभ बीमारी , दिल्ली हाई कोर्ट ने फंडिग की याचिका पर केंद्र से मांगा जवाब",2026-06-06 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Plea moved in Delhi HC seeking immediate release of rare disease funds for 3 - year - old girl life - saving bone marrow transplant,2026-06-02 00:00:00,Chennai,fever,gdelt,1,0.8845,1,False
+Delhi HC Urged to Release Rs 40 Lakh for Girl Rare Disease Transplant,2026-06-02 00:00:00,Chennai,fever,gdelt,1,0.8845,1,False
+Annamalai seeks meeting with BJP Chief Nitin Nabin amid speculation over future in saffron party | Tamil - nadu,2026-06-01 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+"ம . பி .: மொஹரம் ஊர்வலத்தின் போது மின்சார கம்பியில் தாஜியா உரசியதில் 3 பேர் பலி , 10 பேர் காயம்| 3 dead , 10 injured as tazia touches power line during Muharram procession in MP",2026-06-26 00:00:00,Chennai,influenza,gdelt,1,0.9035,1,False
+El Nino : समुद्र में तेजी से गोल - गोल क्या घूम रहा ? भारत पर भारी पड़ेंगे तीन महीने ! ,2026-06-18 00:00:00,Chennai,influenza,gdelt,1,0.9035,1,False
+"Rainbow Children Hospital Achieves One of India Longest duration Pediatric ECMO Air Retrievals , Saves 8 - Year - Old Boy After 36 Days on Life Support",2026-06-11 00:00:00,Chennai,influenza,gdelt,1,0.9595,1,False
+初恋の人に会いに行こう 、 インド発のロマコメ映画 「 冴えないボクと映えるキミ 」 9月公開,2026-06-02 00:00:00,Chennai,influenza,gdelt,1,0.9035,1,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-01 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-04 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-06-06 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-09 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-11 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-18 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-20 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-06-24 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-06-29 00:00:00,Chennai,fever,news_api,0,0.0105,0,False

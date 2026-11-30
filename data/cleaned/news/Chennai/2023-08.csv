@@ -1,0 +1,66 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-06,Chennai,fever,gdelt,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-07,Chennai,headache,gdelt,0,0.01,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-07,Chennai,fever,gdelt,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-10,Chennai,headache,news_api,0,0.01,0,False
+Local health department monitoring cluster of sore throat in Chennai,2023-08-11,Chennai,sore throat,gdelt,1,0.9887,1,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-17,Chennai,fever,news_api,0,0.009,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2023-08-18,Chennai,fever,gdelt,0,0.0112,0,False
+Health officials in Chennai confirm rise in cough cases,2023-08-19,Chennai,cough,news_api,1,0.9883,1,False
+Local health department monitoring cluster of cough in Chennai,2023-08-20,Chennai,cough,news_api,1,0.9882,1,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-25,Chennai,fever,gdelt,0,0.009,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-26,Chennai,fever,news_api,0,0.009,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-28,Chennai,fever,gdelt,0,0.009,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2023-08-28,Chennai,fever,news_api,0,0.0112,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-30,Chennai,fever,news_api,0,0.009,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-31,Chennai,fever,news_api,0,0.009,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-06 00:00:00,Chennai,fever,gdelt,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-07 00:00:00,Chennai,headache,gdelt,0,0.01,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-07 00:00:00,Chennai,fever,gdelt,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-10 00:00:00,Chennai,headache,news_api,0,0.01,0,False
+Local health department monitoring cluster of sore throat in Chennai,2023-08-11 00:00:00,Chennai,sore throat,gdelt,1,0.9887,1,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-17 00:00:00,Chennai,fever,news_api,0,0.009,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2023-08-18 00:00:00,Chennai,fever,gdelt,0,0.0112,0,False
+Health officials in Chennai confirm rise in cough cases,2023-08-19 00:00:00,Chennai,cough,news_api,1,0.9883,1,False
+Local health department monitoring cluster of cough in Chennai,2023-08-20 00:00:00,Chennai,cough,news_api,1,0.9882,1,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-25 00:00:00,Chennai,fever,gdelt,0,0.009,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-26 00:00:00,Chennai,fever,news_api,0,0.009,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-28 00:00:00,Chennai,fever,gdelt,0,0.009,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2023-08-28 00:00:00,Chennai,fever,news_api,0,0.0112,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-30 00:00:00,Chennai,fever,news_api,0,0.009,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-31 00:00:00,Chennai,fever,news_api,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-05 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-05 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-09 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-10 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-10 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-18 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-22 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-24 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-25 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-28 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-29 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-29 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-06 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-06 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-11 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-11 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-19 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-23 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-25 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-26 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-29 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-30 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-30 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-06 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-06 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-10 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-11 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-11 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-19 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-23 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-25 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-26 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-29 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2023-08-30 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2023-08-30 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False

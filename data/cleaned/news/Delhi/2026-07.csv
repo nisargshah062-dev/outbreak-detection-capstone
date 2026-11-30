@@ -1,0 +1,419 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Delhi clinics report surge in patients with chills,2026-07-15,Delhi,chills,news_api,1,0.9322,1,False
+Local health department monitoring cluster of chills in Delhi,2026-07-06 00:00:00,Delhi,chills,gdelt,1,0.9364,1,False
+Delhi clinics report surge in patients with chills,2026-07-16 00:00:00,Delhi,chills,news_api,1,0.9322,1,False
+Delhi clinics report surge in patients with chills,2026-07-17 00:00:00,Delhi,chills,news_api,1,0.9322,1,False
+Local health department monitoring cluster of cough in Delhi,2026-07-24 00:00:00,Delhi,cough,gdelt,1,0.9346,1,False
+Dengue risk at home : 5 hidden mosquito breeding grounds youre probably ignoring,2026-07-28 00:00:00,Delhi,chikungunya,gdelt,1,0.8172,1,False
+"UPSC Key - 21st July 2026 : Dengue Vaccine , Right to protest and EPF Scheme",2026-07-21 00:00:00,Delhi,chikungunya,gdelt,1,0.8172,1,False
+"सर्विस लेन का सीवर जाम : दो महीने से राधे कृष्ण अपार्टमेंट में भरा पानी , बीमारी के साए में जीने को मजबूर लोग - dwarka radhe krishna apartment sewer jam 2 months of overflow health risks",2026-07-13 00:00:00,Delhi,chikungunya,gdelt,1,0.9016,1,False
+"Monsoon Disease Update : Delhi Records 212 Dengue , 62 Malaria Cases Till Late July With Zero Fatalities",2026-07-29 00:00:00,Delhi,chikungunya,gdelt,1,0.8118,1,False
+Dengue risk at home : 5 hidden mosquito breeding grounds youre probably ignoring,2026-07-28 00:00:00,Delhi,chikungunya,gdelt,1,0.7999,1,False
+"UPSC Key - 21st July 2026 : Dengue Vaccine , Right to protest and EPF Scheme",2026-07-21 00:00:00,Delhi,chikungunya,gdelt,1,0.7999,1,False
+10 Monsoon Diseases To Watch Out For And How To Prevent Them,2026-07-20 00:00:00,Delhi,chikungunya,gdelt,1,0.7999,1,False
+"सर्विस लेन का सीवर जाम : दो महीने से राधे कृष्ण अपार्टमेंट में भरा पानी , बीमारी के साए में जीने को मजबूर लोग - dwarka radhe krishna apartment sewer jam 2 months of overflow health risks",2026-07-13 00:00:00,Delhi,chikungunya,gdelt,1,0.8878,1,False
+"Monsoon Disease Update : Delhi Records 212 Dengue , 62 Malaria Cases Till Late July With Zero Fatalities",2026-07-29 00:00:00,Delhi,chikungunya,gdelt,1,0.9138,1,False
+Dengue risk at home : 5 hidden mosquito breeding grounds youre probably ignoring,2026-07-28 00:00:00,Delhi,chikungunya,gdelt,1,0.8584,1,False
+"UPSC Key - 21st July 2026 : Dengue Vaccine , Right to protest and EPF Scheme",2026-07-21 00:00:00,Delhi,chikungunya,gdelt,1,0.8584,1,False
+10 Monsoon Diseases To Watch Out For And How To Prevent Them,2026-07-20 00:00:00,Delhi,chikungunya,gdelt,1,0.8584,1,False
+"सर्विस लेन का सीवर जाम : दो महीने से राधे कृष्ण अपार्टमेंट में भरा पानी , बीमारी के साए में जीने को मजबूर लोग - dwarka radhe krishna apartment sewer jam 2 months of overflow health risks",2026-07-13 00:00:00,Delhi,chikungunya,gdelt,1,0.9615,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-08 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-09 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-11 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-13 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Local health department monitoring cluster of muscle pain in Delhi,2026-07-14 00:00:00,Delhi,muscle pain,gdelt,1,0.981,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-15 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-17 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-18 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-19 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-21 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-25 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-26 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-29 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+"H1N1 cases rise in Delhi - NCR amid monsoon , seasonal transition : Doctors",2026-07-31 00:00:00,Delhi,influenza,gdelt,1,0.9424,1,False
+H1N1 Cases Rise in Delhi - NCR During Monsoon : Doctors,2026-07-31 00:00:00,Delhi,influenza,gdelt,1,0.9424,1,False
+India among regions at highest risk as Strait of Hormuz closure threatens global marine biodiversity,2026-07-29 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"2 Covid Cases in AP over Past Month , Variant Not of Concern : Nadda",2026-07-28 00:00:00,Delhi,influenza,gdelt,1,0.938,1,False
+Chas Freeman 欧美主导世界的时代已终结 - 博客,2026-07-25 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+மாணவர்கள் போராட்டம் :  பல ஆண்டுகளாக நீட் தேர்வுக்கு ஆதரவாக குரல் கொடுத்திருக்கிறேன் ... - அண்ணாமலை | Annamalai has commented on the NEET exam question paper leak and the student protests . ,2026-07-22 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"Health Matters newsletter : Health , politics and access",2026-07-22 00:00:00,Delhi,influenza,gdelt,1,0.9615,1,False
+"Health Matters newsletter : Health , politics and access",2026-07-21 00:00:00,Delhi,influenza,gdelt,1,0.9615,1,False
+फ्लू वायरस मानव कोशिकाओं को कैसे नियंत्रित करता है ? नई स्टडी में हुआ खुलासा,2026-07-21 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+"Covid - 19 cases in India : Doctors say no need to panic , but dont ignore symptoms like fever , cough and body ache",2026-07-14 00:00:00,Delhi,influenza,gdelt,1,0.9191,1,False
+"புற்றுநோய் இந்தியா : பாதிப்பு , சிகிச்சை மற்றும் விழிப்புணர்வு",2026-07-06 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+जानवरों से इंसानों में फैलती हैं ये जानलेवा बीमारियां | These deadly diseases spread from animals to humans . ,2026-07-05 00:00:00,Delhi,influenza,gdelt,1,0.8584,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-09 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-10 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-12 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-14 00:00:00,Delhi,fever,news_api,0,0.0223,0,True
+Local health department monitoring cluster of muscle pain in Delhi,2026-07-15 00:00:00,Delhi,muscle pain,gdelt,1,0.981,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-16 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-18 00:00:00,Delhi,fever,gdelt,0,0.0292,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-20 00:00:00,Delhi,fever,news_api,0,0.0292,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-22 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-27 00:00:00,Delhi,headache,gdelt,0,0.0221,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-30 00:00:00,Delhi,headache,news_api,0,0.0221,0,False
+"Dengue Vaccine Rollout : Ahead of dengue vaccine rollout , all 4 strains found in circulation | India News",2026-07-29 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+India : Modi Grapples With Cockroach Movement Fallout,2026-07-29 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Monsoon Disease Update : Delhi Records 212 Dengue , 62 Malaria Cases Till Late July With Zero Fatalities",2026-07-29 00:00:00,Delhi,dengue,gdelt,1,0.953,1,False
+"Inspired By Indore Waste Management System , Delhi Lieutenant Governor Orders Pilot Project To Cut Landfill Garbage",2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.8852,1,False
+बयानों की आग में झुलसता भारत : क्या शब्दों से बढ़ रही है देश की मुश्किलें ? ,2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Dengue risk at home : 5 hidden mosquito breeding grounds youre probably ignoring,2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Delhi waste management : इंदौर से सीखेगी दिल्ली , सोर्स पर ही अब कचरा होगा अलग",2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.8852,1,False
+Monsoon Foot Care Tips : 8 Steps to Protect Feet from Cracked Heels & Dirt,2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Delhi L - G directs MC officials to prepare air pollution plan for winter,2026-07-27 00:00:00,Delhi,dengue,gdelt,1,0.953,1,False
+India Approves First Dengue Vaccine QDENGA ; Know Benefits & Side Effects,2026-07-27 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Dengue Vaccine Details ; QDENGA Impact , Benefits And Available Countries",2026-07-26 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Bonded by Buddhism : Jha takes spirituality to diplomatic heights,2026-07-25 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+UPSC Weekly Current Affairs Quiz ( July 19 – July 25 ) ,2026-07-25 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Abhijit Dipke family emotional after Dharmendra Pradhan resignation,2026-07-25 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"CJP Protest : ఢిల్లీ నిరసనలు .. అపరిశుభ్రత , వ్యాధుల బెడద",2026-07-25 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Gujarat Rain Update : Ahmedabad - Rajkot Highway Closed,2026-07-24 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+  Qdenga  - డెంగ్యూ టీకాను తీసుకోవచ్చు : డిసిజిఐ,2026-07-24 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+AIIMS NORCET 11 Recruitment 2026 Notification Out ; Apply Online Till August 13 For Nursing Officer Posts,2026-07-24 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Cracked Heels Treatment ; Monsoon Foot Care Routine Guide & Tips,2026-07-24 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+TN Ministers renew anti - NEET stand - News Today | First with the news,2026-07-23 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"जंतर - मंतर : पुलिस ने सब तोड़ दिया फिर भी हौसला , छात्रों का विरोध प्रदर्शन जारी",2026-07-22 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Health Matters newsletter : Health , politics and access",2026-07-22 00:00:00,Delhi,dengue,gdelt,1,0.9811,1,False
+"UPSC Key - 21st July 2026 : Dengue Vaccine , Right to protest and EPF Scheme",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+ડેન્ગ્યુ વિરોધી  કયૂડેંગા  વેકિસનને મળી મંજુરી,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"India first dengue vaccine , who can get  Qdenga  and how it works",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Health Matters newsletter : Health , politics and access",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9811,1,False
+India approves its first Dengue Vaccine  QDENGA  after DCGI clearance,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+India Approves Its First Dengue Vaccine,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+National Nuggets - The Shillong Times,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Panama courts India support to safeguard Canal neutrality amid shifting global trade routes,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+India approves first dengue vaccine for people aged four to 60,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"The Hindu Morning Digest : July 21 , 2026",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+India approves first dengue vaccine . ,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"जहाज पर हमला , CJP मार्च में हिंसा : 21 जुलाई की मुख्य खबरें",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"भारत को मिली अपनी पहली Dengue Vaccine , जानिए कीमत , डोज और फायदों से जुड़ी हर जरूरी डिटेल - india gets first dengue vaccine qdenga price eligibility dose regimen and all details",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+డెంగీపై బ్రహ్మాస్త్రం .. క్యుడెంగా | Qdenga Dengue Vaccine Approved In India First Dengue Prevention Vaccine Takeda,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Divya Bhaskar Morning News Brief CJP Parliament March sonam Wangchuk protest,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"DCGI approves Takeda QDENGA , India first dengue vaccine",2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"देश को मिली पहली डेंगू वैक्सीन  क्यूडेंगा , सीडीएससीओ ने दी मंजूरी , साफ - सफाई रखने की सलाह",2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+India approves first dengue vaccine QDENGA for people aged 4 - 60 years,2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+10 Monsoon Diseases To Watch Out For And How To Prevent Them,2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+DCGI Approves India First Dengue Vaccine QDENGA,2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Takeda Biopharmaceuticals gets DCGI nod for dengue vaccine QDENGA,2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"अब केवल मानसून की बीमारी नहीं रहा डेंगू ! मामूली वायरल बुखार समझकर न करें इग्नोर , बरतें ये सावधानियां - dengue is no more monsoon disease know its care and precautions at home",2026-07-18 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Will Hasina Return to Bangladesh ? - ChinaTechNews . com,2026-07-16 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Will Sheikh Hasina Return to Bangladesh ? ,2026-07-16 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Doctors Share 8 Essential Tips to Stay Healthy During the Monsoon,2026-07-14 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"सर्विस लेन का सीवर जाम : दो महीने से राधे कृष्ण अपार्टमेंट में भरा पानी , बीमारी के साए में जीने को मजबूर लोग - dwarka radhe krishna apartment sewer jam 2 months of overflow health risks",2026-07-13 00:00:00,Delhi,dengue,gdelt,1,0.9811,1,False
+"9 deaths in 6 days , 18 since May : A wave of maternal deaths in Rajasthan that no one is talking about",2026-07-13 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Burning Lemon Peels And Cloves : Unlocking the Secrets of Burning Lemon Peels and Cloves : A Timeless Ritual |,2026-07-12 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"  I was  Naked and Afraid , the jungle was brutal , but it healed what life and marriage broke inside me : How this girl from Jharkhand overcame obstacles to become a star",2026-07-11 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"औषधीय गुणों की खान हैं ये हरी पत्तियां , डाइट में शामिल करते ही दूर भाग जाएंगी आधी से ज्यादा बीमारियां - six medicinal leaves for healthy lifestyle know benefits",2026-07-10 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"মসলাযুক্ত খাবারে অরুচি , কারাগারে নিজেই নিজের রান্না করতে আদালতের দ্বারস্থ কয়েদি ! ",2026-07-10 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Waded through Mumbai rainwater ? BMC issues leptospirosis advisory Symptoms , crucial 72 - hour window & more",2026-07-09 00:00:00,Delhi,dengue,gdelt,1,0.8616,1,False
+"देहरादून में 11 से 15 जुलाई तक लोक संवर्धन पर्व : अल्पसंख्यक कारीगरों का भव्य मेला , 160 स्टॉल लगेंगे",2026-07-09 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+  He will always be remembered : Jay Shah mourns Shapoor Zadran passing,2026-07-08 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Rainfall deficit comes down to 12 % as July witnesses above - normal rainfall : Govt,2026-07-08 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"PMO reviews El Nino impact , urges ministries to work with states on preparedness measures",2026-07-07 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"अल नीनो के संभावित असर को लेकर पीएमओ की उच्चस्तरीय समीक्षा बैठक , तैयारियों का लिया गया जायजा",2026-07-07 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Ex - Afghanistan pacer Shapoor Zadran passes away at 38 after prolonged illness,2026-07-07 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"H1N1 cases rise in Delhi - NCR amid monsoon , seasonal transition : Doctors",2026-07-31 00:00:00,Delhi,influenza,gdelt,1,0.9722,1,False
+H1N1 Cases Rise in Delhi - NCR During Monsoon : Doctors,2026-07-31 00:00:00,Delhi,influenza,gdelt,1,0.9722,1,False
+India among regions at highest risk as Strait of Hormuz closure threatens global marine biodiversity,2026-07-29 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+"2 Covid Cases in AP over Past Month , Variant Not of Concern : Nadda",2026-07-28 00:00:00,Delhi,influenza,gdelt,1,0.9662,1,False
+Chas Freeman 欧美主导世界的时代已终结 - 博客,2026-07-25 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+மாணவர்கள் போராட்டம் :  பல ஆண்டுகளாக நீட் தேர்வுக்கு ஆதரவாக குரல் கொடுத்திருக்கிறேன் ... - அண்ணாமலை | Annamalai has commented on the NEET exam question paper leak and the student protests . ,2026-07-22 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+फ्लू वायरस मानव कोशिकाओं को कैसे नियंत्रित करता है ? नई स्टडी में हुआ खुलासा,2026-07-21 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+"Covid - 19 cases in India : Doctors say no need to panic , but dont ignore symptoms like fever , cough and body ache",2026-07-14 00:00:00,Delhi,influenza,gdelt,1,0.9503,1,False
+"புற்றுநோய் இந்தியா : பாதிப்பு , சிகிச்சை மற்றும் விழிப்புணர்வு",2026-07-06 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+जानवरों से इंसानों में फैलती हैं ये जानलेवा बीमारियां | These deadly diseases spread from animals to humans . ,2026-07-05 00:00:00,Delhi,influenza,gdelt,1,0.8986,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-01 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-08 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-09 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-14 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-16 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-20 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-21 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Schools in Delhi report increased absences linked to body ache,2026-07-22 00:00:00,Delhi,body ache,gdelt,1,0.9909,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-24 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+"Dengue Vaccine Rollout : Ahead of dengue vaccine rollout , all 4 strains found in circulation | India News",2026-07-29 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+India : Modi Grapples With Cockroach Movement Fallout,2026-07-29 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Monsoon Disease Update : Delhi Records 212 Dengue , 62 Malaria Cases Till Late July With Zero Fatalities",2026-07-29 00:00:00,Delhi,dengue,gdelt,1,0.9542,1,False
+"Inspired By Indore Waste Management System , Delhi Lieutenant Governor Orders Pilot Project To Cut Landfill Garbage",2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.8845,1,False
+बयानों की आग में झुलसता भारत : क्या शब्दों से बढ़ रही है देश की मुश्किलें ? ,2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Dengue risk at home : 5 hidden mosquito breeding grounds youre probably ignoring,2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Delhi waste management : इंदौर से सीखेगी दिल्ली , सोर्स पर ही अब कचरा होगा अलग",2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.8845,1,False
+Monsoon Foot Care Tips : 8 Steps to Protect Feet from Cracked Heels & Dirt,2026-07-28 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Delhi L - G directs MC officials to prepare air pollution plan for winter,2026-07-27 00:00:00,Delhi,dengue,gdelt,1,0.9542,1,False
+India Approves First Dengue Vaccine QDENGA ; Know Benefits & Side Effects,2026-07-27 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Dengue Vaccine Details ; QDENGA Impact , Benefits And Available Countries",2026-07-26 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Bonded by Buddhism : Jha takes spirituality to diplomatic heights,2026-07-25 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+UPSC Weekly Current Affairs Quiz ( July 19 – July 25 ) ,2026-07-25 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Abhijit Dipke family emotional after Dharmendra Pradhan resignation,2026-07-25 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"CJP Protest : ఢిల్లీ నిరసనలు .. అపరిశుభ్రత , వ్యాధుల బెడద",2026-07-25 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Gujarat Rain Update : Ahmedabad - Rajkot Highway Closed,2026-07-24 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+  Qdenga  - డెంగ్యూ టీకాను తీసుకోవచ్చు : డిసిజిఐ,2026-07-24 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+AIIMS NORCET 11 Recruitment 2026 Notification Out ; Apply Online Till August 13 For Nursing Officer Posts,2026-07-24 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Cracked Heels Treatment ; Monsoon Foot Care Routine Guide & Tips,2026-07-24 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+TN Ministers renew anti - NEET stand - News Today | First with the news,2026-07-23 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"जंतर - मंतर : पुलिस ने सब तोड़ दिया फिर भी हौसला , छात्रों का विरोध प्रदर्शन जारी",2026-07-22 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Health Matters newsletter : Health , politics and access",2026-07-22 00:00:00,Delhi,dengue,gdelt,1,0.9822,1,False
+"UPSC Key - 21st July 2026 : Dengue Vaccine , Right to protest and EPF Scheme",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+ડેન્ગ્યુ વિરોધી  કયૂડેંગા  વેકિસનને મળી મંજુરી,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"India first dengue vaccine , who can get  Qdenga  and how it works",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Health Matters newsletter : Health , politics and access",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9822,1,False
+India approves its first Dengue Vaccine  QDENGA  after DCGI clearance,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+India Approves Its First Dengue Vaccine,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+National Nuggets - The Shillong Times,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Panama courts India support to safeguard Canal neutrality amid shifting global trade routes,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+India approves first dengue vaccine for people aged four to 60,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"The Hindu Morning Digest : July 21 , 2026",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+India approves first dengue vaccine . ,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"जहाज पर हमला , CJP मार्च में हिंसा : 21 जुलाई की मुख्य खबरें",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"भारत को मिली अपनी पहली Dengue Vaccine , जानिए कीमत , डोज और फायदों से जुड़ी हर जरूरी डिटेल - india gets first dengue vaccine qdenga price eligibility dose regimen and all details",2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+డెంగీపై బ్రహ్మాస్త్రం .. క్యుడెంగా | Qdenga Dengue Vaccine Approved In India First Dengue Prevention Vaccine Takeda,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Divya Bhaskar Morning News Brief CJP Parliament March sonam Wangchuk protest,2026-07-21 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"DCGI approves Takeda QDENGA , India first dengue vaccine",2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"देश को मिली पहली डेंगू वैक्सीन  क्यूडेंगा , सीडीएससीओ ने दी मंजूरी , साफ - सफाई रखने की सलाह",2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+India approves first dengue vaccine QDENGA for people aged 4 - 60 years,2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+10 Monsoon Diseases To Watch Out For And How To Prevent Them,2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+DCGI Approves India First Dengue Vaccine QDENGA,2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Takeda Biopharmaceuticals gets DCGI nod for dengue vaccine QDENGA,2026-07-20 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"अब केवल मानसून की बीमारी नहीं रहा डेंगू ! मामूली वायरल बुखार समझकर न करें इग्नोर , बरतें ये सावधानियां - dengue is no more monsoon disease know its care and precautions at home",2026-07-18 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Will Hasina Return to Bangladesh ? - ChinaTechNews . com,2026-07-16 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Will Sheikh Hasina Return to Bangladesh ? ,2026-07-16 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Doctors Share 8 Essential Tips to Stay Healthy During the Monsoon,2026-07-14 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"सर्विस लेन का सीवर जाम : दो महीने से राधे कृष्ण अपार्टमेंट में भरा पानी , बीमारी के साए में जीने को मजबूर लोग - dwarka radhe krishna apartment sewer jam 2 months of overflow health risks",2026-07-13 00:00:00,Delhi,dengue,gdelt,1,0.9822,1,False
+"9 deaths in 6 days , 18 since May : A wave of maternal deaths in Rajasthan that no one is talking about",2026-07-13 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Burning Lemon Peels And Cloves : Unlocking the Secrets of Burning Lemon Peels and Cloves : A Timeless Ritual |,2026-07-12 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"  I was  Naked and Afraid , the jungle was brutal , but it healed what life and marriage broke inside me : How this girl from Jharkhand overcame obstacles to become a star",2026-07-11 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"औषधीय गुणों की खान हैं ये हरी पत्तियां , डाइट में शामिल करते ही दूर भाग जाएंगी आधी से ज्यादा बीमारियां - six medicinal leaves for healthy lifestyle know benefits",2026-07-10 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"মসলাযুক্ত খাবারে অরুচি , কারাগারে নিজেই নিজের রান্না করতে আদালতের দ্বারস্থ কয়েদি ! ",2026-07-10 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Waded through Mumbai rainwater ? BMC issues leptospirosis advisory Symptoms , crucial 72 - hour window & more",2026-07-09 00:00:00,Delhi,dengue,gdelt,1,0.901,1,False
+"देहरादून में 11 से 15 जुलाई तक लोक संवर्धन पर्व : अल्पसंख्यक कारीगरों का भव्य मेला , 160 स्टॉल लगेंगे",2026-07-09 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+  He will always be remembered : Jay Shah mourns Shapoor Zadran passing,2026-07-08 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Rainfall deficit comes down to 12 % as July witnesses above - normal rainfall : Govt,2026-07-08 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"PMO reviews El Nino impact , urges ministries to work with states on preparedness measures",2026-07-07 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"अल नीनो के संभावित असर को लेकर पीएमओ की उच्चस्तरीय समीक्षा बैठक , तैयारियों का लिया गया जायजा",2026-07-07 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Ex - Afghanistan pacer Shapoor Zadran passes away at 38 after prolonged illness,2026-07-07 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"H1N1 cases rise in Delhi - NCR amid monsoon , seasonal transition : Doctors",2026-07-31 00:00:00,Delhi,influenza,gdelt,1,0.9734,1,False
+H1N1 Cases Rise in Delhi - NCR During Monsoon : Doctors,2026-07-31 00:00:00,Delhi,influenza,gdelt,1,0.9734,1,False
+India among regions at highest risk as Strait of Hormuz closure threatens global marine biodiversity,2026-07-29 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+"2 Covid Cases in AP over Past Month , Variant Not of Concern : Nadda",2026-07-28 00:00:00,Delhi,influenza,gdelt,1,0.9687,1,False
+Chas Freeman 欧美主导世界的时代已终结 - 博客,2026-07-25 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+மாணவர்கள் போராட்டம் :  பல ஆண்டுகளாக நீட் தேர்வுக்கு ஆதரவாக குரல் கொடுத்திருக்கிறேன் ... - அண்ணாமலை | Annamalai has commented on the NEET exam question paper leak and the student protests . ,2026-07-22 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+फ्लू वायरस मानव कोशिकाओं को कैसे नियंत्रित करता है ? नई स्टडी में हुआ खुलासा,2026-07-21 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+"Covid - 19 cases in India : Doctors say no need to panic , but dont ignore symptoms like fever , cough and body ache",2026-07-14 00:00:00,Delhi,influenza,gdelt,1,0.952,1,False
+"புற்றுநோய் இந்தியா : பாதிப்பு , சிகிச்சை மற்றும் விழிப்புணர்வு",2026-07-06 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+जानवरों से इंसानों में फैलती हैं ये जानलेवा बीमारियां | These deadly diseases spread from animals to humans . ,2026-07-05 00:00:00,Delhi,influenza,gdelt,1,0.9035,1,False
+Health officials in Delhi confirm rise in shortness of breath cases,2026-07-04 00:00:00,Delhi,shortness of breath,gdelt,1,0.9882,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-04 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-05 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-07 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-09 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-13 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-15 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-17 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-17 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-17 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-19 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-20 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-21 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-22 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-24 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-26 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-27 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+"Monsoon Disease Update : Delhi Records 212 Dengue , 62 Malaria Cases Till Late July With Zero Fatalities",2026-07-29 00:00:00,Delhi,chikungunya,gdelt,1,0.9542,1,False
+Dengue risk at home : 5 hidden mosquito breeding grounds youre probably ignoring,2026-07-28 00:00:00,Delhi,chikungunya,gdelt,1,0.9035,1,False
+"UPSC Key - 21st July 2026 : Dengue Vaccine , Right to protest and EPF Scheme",2026-07-21 00:00:00,Delhi,chikungunya,gdelt,1,0.9035,1,False
+10 Monsoon Diseases To Watch Out For And How To Prevent Them,2026-07-20 00:00:00,Delhi,chikungunya,gdelt,1,0.9035,1,False
+"सर्विस लेन का सीवर जाम : दो महीने से राधे कृष्ण अपार्टमेंट में भरा पानी , बीमारी के साए में जीने को मजबूर लोग - dwarka radhe krishna apartment sewer jam 2 months of overflow health risks",2026-07-13 00:00:00,Delhi,chikungunya,gdelt,1,0.9822,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-01 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-01 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Health officials in Delhi confirm rise in shortness of breath cases,2026-07-05 00:00:00,Delhi,shortness of breath,gdelt,1,0.9882,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-06 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-08 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-10 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-14 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-16 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-18 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-18 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-18 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-20 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-22 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-23 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-25 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-28 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+"H1N1 cases rise in Delhi - NCR amid monsoon , seasonal transition : Doctors",2026-07-31 00:00:00,Delhi,fever,gdelt,1,0.9734,1,False
+H1N1 Cases Rise in Delhi - NCR During Monsoon : Doctors,2026-07-31 00:00:00,Delhi,fever,gdelt,1,0.9734,1,False
+Monsoon Road Trip Checklist ; Rainy Season Travel Safety Guide,2026-07-30 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+priyanka mockery of cow urine reflects the congress party anti hindu mindset - Prabhasakshi latest news in hindi,2026-07-30 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+HC refuses to stay HPV vaccine administration,2026-07-30 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+ORS vs coconut water vs energy drinks : Which one actually rehydrates you ? ,2026-07-30 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+BEHIND Rs 53 CRORE SMOKESCREEN - The Shillong Times,2026-07-30 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+India : Modi Grapples With Cockroach Movement Fallout,2026-07-29 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+曼晚 ： 马雷斯卡目前缺兵少将 ， 或许能在亚洲行挖掘出新主力,2026-07-29 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+6th ANNIVERSARY OF NEP 2020 : Coding must reach every child in the AI era,2026-07-29 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Monsoon Sinusitis Update ; Causes Symptoms Treatment Prevention Tips ENT Specialist Advice,2026-07-29 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"कौन हैं प्रोफेसर वी कामकोटि , गौमूत्र पर क्या कहा था ? क्यों मचा है इतना बवाल",2026-07-28 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  The head nun caned me 10 times on my hand when I was six years old : Archana Puran Singh opens up on traumatic school punishment,2026-07-28 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"UN disaster risk official praises Mizoram disaster preparedness , offers global support",2026-07-28 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+India tiger numbers are rising . Protecting their pathways is next,2026-07-28 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Delhi Water supply : गंदे पानी से लोग परेशान , बच्चे बीमार , गंदा खाना और पानी टाइफाइड संक्रमण की बड़ी वजहों में",2026-07-28 00:00:00,Delhi,fever,gdelt,1,0.8845,1,False
+"Indian Coast Guard : Coast Guard airlifts ailing seafarer from ship off Gujarat coast despite rough seas , adverse weather | India News",2026-07-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Want to stay healthy during the rainy season ? Ward off infections with these simple daily habits,2026-07-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Calm returns to Jantar Mantar after 36 - day NEET protest ends - News Today,2026-07-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  This is Just the Beginning : CJP Founder Abhijeet Dipke Outlines Future Amid Calls to Protest in Punjab – TheIndiaPost,2026-07-27 00:00:00,Delhi,fever,gdelt,1,0.6066,1,False
+ट्रिप से लौटकर कहीं अस्पताल न जाना पड़े ! हेपेटाइटिस A और E से बचने के लिए गांठ बांध लें ये बातें - world hepatitis day 2026 dont let your vacation end in the hospital essential steps to avoid hepatitis a and e,2026-07-27 00:00:00,Delhi,fever,gdelt,1,0.9595,1,False
+  This is just the beginning : Dipke vows to continue campaign,2026-07-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+ఇది ఆరంభమే | Abhijit Deepke Student Protest After Dharmendra Pradhan Resignation Cockroach Janata Party Education Reform Movement,2026-07-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Monsoon Sinusitis Infection ; Symptoms , Treatment & Prevention",2026-07-27 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Calm Returns To Jantar Mantar After 36 - Day NEET Protest Ends ; Dipke , Wangchuk Recuperate",2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Calm Returns to Jantar Mantar After 36 - day NEET Protest Ends ; Dipke , Wangchuk Recuperate",2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Calm returns to Jantar Mantar after 36 - day NEET protest ends ; Dipke , Wangchuk recuperate",2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"सावधान ! जिसे आप  मामूली मोच  समझ रहे हैं , कहीं वह हड्डियों की कोई गंभीर बीमारी तो नहीं ? - that minor sprain might not be a sprain at all 4 red flags doctors want you to know",2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"  आलोचकों ने हमें और बेहतर बनाया , CJP की जीत के बाद दिपके का पहला Video | abhijeet - dipke - cjp - movement - message - after - dharmendra - pradhan - resignation",2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Hell is empty and all the devils are in my social media feed – The Irish Times,2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  Yeh Dil Maange More : Kargil hero Capt Vikram Batra brother captures 24 - yr - old life and sacrifice through his new book,2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.6066,1,False
+jantar mantar protest ends what did abhijeet dipke say - Prabhasakshi latest news in hindi,2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  This is just a beginning : CJP founder Abhijeet Dipke thanks supporters after 37 - day protest,2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  This is just the beginning : CJP founder Dipke thanks supporters for  huge victory of youth  ,2026-07-26 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Shabana Azmi को हुआ स्वाइन फ्लू , H1N1 वायरस से संक्रमित , सोशल मीडिया पर छात्रों से कही ये बड़ी बात",2026-07-25 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+UPSC Weekly Current Affairs Quiz ( July 19 – July 25 ) ,2026-07-25 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+SZO upozorava : Virus Zapadnog Nila hara Evropom,2026-07-25 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+CJP Leader Abhijeet Dipke Diagnosed With Typhoid Amid NEET Paper Leak Protest In Delhi : Know About His Health Condition,2026-07-25 00:00:00,Delhi,fever,gdelt,1,0.9654,1,False
+"Shabana Azmi diagnosed with swine flu , expresses solidarity after missing student protest in Mumbai :  I continue to be inspired by your courage  ",2026-07-25 00:00:00,Delhi,fever,gdelt,1,0.901,1,False
+"CJP Protest Dharmendra Pradhan – अभिजीत दिपके यांना टायफॉइड झाल्याचे निदान , स्वत : व्हिडीओ शेअर करत दिली माहिती",2026-07-25 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Chas Freeman 欧美主导世界的时代已终结 - 博客,2026-07-25 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Shabana Azmi diagnosed with swine flu , misses protest after doctors advise complete bed rest",2026-07-24 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Bollywood Roundup : Shabana Azmi , Raj Kundra , Tanushree Dutta , and more ... ",2026-07-24 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Infectious diseases amid large crowd compound difficulties for CJP protesters at Jantar Mantar,2026-07-24 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  Still Feeling Weak : CJP Founder Abhijeet Dipke Heads Back To Jantar Mantar After  Night Full Of IVs & Blood Tests  ,2026-07-24 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Is your bone pain serious ? 5 facts you should know about,2026-07-24 00:00:00,Delhi,fever,gdelt,1,0.937,1,False
+Subhajit Karmakar Kolkata Health Tragedy : Wedding Day Medical Emergency,2026-07-24 00:00:00,Delhi,fever,gdelt,1,0.9707,1,False
+"CJP Jantar Mantar Protest Live Updates : Govt has agreed to our request to hold talks at Constitution Club today , says CJP ; over 200 taken into preventive custody , cops call them  bad characters  ",2026-07-24 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Jalandhar Pawani bags 6 more medals in latest victory lap,2026-07-24 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Kolkata Vascular EDS Victim Story ; Subhajit Karmakar Genetic Rare Disease,2026-07-24 00:00:00,Delhi,fever,gdelt,1,0.8668,1,False
+ماضی کی گزرگاہیں ، لاہور کا اصل تاریخی ورثہ - Pakistan,2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Kareena Kapoor Khan voices support for protesting students : They deserve a system they can trust,2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Salman Khan urges students to go back home , says PM will take action against those responsible for paper leak",2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Salman Khan urges Sonam Wangchuk to end hunger strike after PM Modi promises strict action against culprits of paper leak,2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Ananya Panday lauds Gen Z : A generation that no longer willing to accept,2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"At 13 , swimming prodigy Pawani Bhatia makes Jalandhar proud with her victory run",2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+অসুস্থ হয়ে হাসপাতালে অভিজিৎ দীপকে,2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"जंतर - मंतर से बड़ी खबर , अभिजीत दीपके की तबीयत बिगड़ी , तेज बुखार और फूड पॉइजनिंग के बाद प्रदर्शन स्थल से हटे",2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"  माफ करना , आराम चाहिए ...; तबीयत बिगड़ने पर जंतर - मंतर से हटे अभिजीत दीपके - cjp chief abhijit dipke leaves jantar mantar protest due to illness",2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Abhijeet Dipke :  माफ करा , आज थोडा आराम करतोय ..., अभिजीत दिपकेच्या ट्विटनं लक्ष वेधलं , नेमकं काय घडलं ? ",2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+揭露湖北省安陆市洗脑班迫害法轮功纪实,2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Adil Hussain on current political climate : Politicians did not land from Mars,2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+ప్రశ్నిస్తాం .. పోరాడతాం ! ,2026-07-23 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"With stethoscopes and first - aid kits , volunteer doctors stand by protesters at Jantar Mantar",2026-07-22 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Naseeruddin Shah condemns crackdown on protestors at Jantar Mantar,2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Anurag Kashyap says Gen Alpha is ready to vote , and is asking questions",2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"వర్షాకాలంలో రోగనిరోధక శక్తికి కాలిఫోర్నియా బాదం .. - Andhra Prabha | Telugu News Daily , Latest Telugu News , Latest తెలుగు వార్తలు and LIVE Updates | Breaking News in AP and Telangana",2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ಟಿವಿಯಲ್ಲಿ ಅಜ್ಜಿಯ ಅಂತಿಮ ದರ್ಶನ ಪಡೆದ ಪ್ರಜ್ವಲ್ ರೇವಣ್ಣ | Udayavani - Latest Kannada News , Udayavani Newspaper",2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ನಾಯಕರ ಹಿಂದೆಯೇ ಶಾಸಕರೂ ದಿಲ್ಲಿಗೆ ! | Udayavani - Latest Kannada News , Udayavani Newspaper",2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ಐಎಎಸ್ ಅಧಿಕಾರಿ ಎಸ್‌ . ಎಸ್‌ . ನಕುಲ್ ಮುಖ್ಯಮಂತ್ರಿಗಳ ಕಾರ್ಯದರ್ಶಿ | Udayavani - Latest Kannada News , Udayavani Newspaper",2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ಕೊಲೆಗಡುಕರ ಬಿಟ್ಟು ಟ್ವೀಟ್‌ ಹಿಂದೆ ಬೀಳುವ ಸರಕಾರದ ನಡೆ ಅರಾಜಕತೆ : ಹೈಕೋರ್ಟ್‌ | Udayavani - Latest Kannada News , Udayavani Newspaper",2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ವಿರೋಧಕ್ಕೆ ಹೆದರಿ  ಯೋಜನೆ  ಗಳ ಕೈಬಿಡಲ್ಲ : ಸಿಎಂ | Udayavani - Latest Kannada News , Udayavani Newspaper",2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ಮೇಕೆದಾಟು ನೀರಿನ ಯೋಜನೆ , ತ . ನಾಡು ಆಕ್ಷೇಪ ಸಲ್ಲ : ಖಂಡ್ರೆ | Udayavani - Latest Kannada News , Udayavani Newspaper",2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"भारत को मिली अपनी पहली Dengue Vaccine , जानिए कीमत , डोज और फायदों से जुड़ी हर जरूरी डिटेल - india gets first dengue vaccine qdenga price eligibility dose regimen and all details",2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+డెంగీపై బ్రహ్మాస్త్రం .. క్యుడెంగా | Qdenga Dengue Vaccine Approved In India First Dengue Prevention Vaccine Takeda,2026-07-21 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Hema Malini reacts to CJP protest , tells them not to  mislead  students",2026-07-20 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+இந்தியாவின் முதல் டெங்கி தடுப்பூசி : கியூடெங்கா ஒப்புதல்,2026-07-20 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+10 Monsoon Diseases To Watch Out For And How To Prevent Them,2026-07-20 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+不肖業者 「 製毒油 」 害慘2萬人 ！ 終身肌肉萎縮 、 神經病變 | ETtoday國際新聞,2026-07-20 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+玩高空滑索 「 墜落4層樓 」 恐怖畫面曝 ！ 安全鎖突爆開 印度男命危 | ETtoday國際新聞,2026-07-20 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"स्मिता पाटिल की मौत से पहले आंखों से निकलने लगा था खून , जया बच्चन ने की मदद की कोशिश , ऐसे थे आखिरी घंटे , Entertainment Hindi News",2026-07-20 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"  When I get home , my whole body ache : extreme heat saps health and wages of India poorest workers",2026-07-20 00:00:00,Delhi,fever,gdelt,1,0.9718,1,False
+One in five Indian women now lives with PMOS : Why is it rising ? ,2026-07-20 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"যেমনি নাচায় তেমনি নাচে , পুতুলের কী দোষ",2026-07-19 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ਟੈਟੂ ਦੇ ਸ਼ੌਕ ਨੇ ਦੇ ਦਿੱਤਾ ਜ਼ਿੰਦਗੀ ਭਰ ਦਾ ਦਰਦ , ਕਾਨਪੁਰ ਦੀ ਮਹਿਲਾ ਨੇ ਦਿੱਲੀ  ਚ ਬਣਵਾਇਆ ਟੈਟੂ , ਹੋਈ HIV ਪਾਜ਼ੀਟਿਵ - Tattoo hobby caused lifelong pain Kanpur woman got tattooed in Delhi tested HIV positive",2026-07-19 00:00:00,Delhi,fever,gdelt,1,0.9257,1,False
+"Omicron RF . 5 variant of coronavirus detected in Andhra , govt says no need to panic",2026-07-19 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"AP Corona Cases : ఏపీలో కరోనా అలర్ట్ .. నెల్లూరు , ఎన్టీఆర్ జిల్లాల్లో",2026-07-19 00:00:00,Delhi,fever,gdelt,1,0.9687,1,False
+"Delhi CM Rekha Gupta Inaugurates 45 New Ayushman Arogya Mandirs , Plans 1 , 100 Centres",2026-07-19 00:00:00,Delhi,fever,gdelt,1,0.6828,1,False
+Tharoor : Kerala Backs Argentina in World Cup Final,2026-07-18 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Vishal Dadlani , Prakash Raj lash out at government for  forcefully  removing Sonam Wangchuk from protest site",2026-07-18 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"बॉलीवुड के पहले सुपरस्टार थे राजेश खन्ना , लड़कियां खून से लिखती थीं प्रेम पत्र",2026-07-18 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"अब केवल मानसून की बीमारी नहीं रहा डेंगू ! मामूली वायरल बुखार समझकर न करें इग्नोर , बरतें ये सावधानियां - dengue is no more monsoon disease know its care and precautions at home",2026-07-18 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Screening zones , special menus : Hotels ready to play ball as Argentina take on Spain for FIFA glory",2026-07-17 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Widow denied insurance claim over  missing  ECG report of husband , wins Rs 14 . 6 lakh | Legal News",2026-07-17 00:00:00,Delhi,fever,gdelt,1,0.979,1,False
+మళ్లీ కరోనా భయాలు,2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+ICAR is trailblazer of India agricultural transformation : Shivraj Singh Chouhan,2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Shweta Tiwari extends support to Sonam Wangchuk cause , slams CJP for using him to push their agenda ; Rajat Dalal also shares his views",2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Ask the expert : Change in vaginal discharge may be infection,2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Shweta Tiwari backs Sonam Wangchuk , slams CJP over agenda",2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ICAR to cap rice , wheat area under crop diversification plan ; forms 52 task teams for 2047 roadmap",2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Indian fans will miss The Odyssey IMAX 70mm vision . What are different options to watch biggest film of the year starring Matt Damon , Anne Hathaway , Zendaya , Tom Holland",2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.6087,1,False
+"Double Weather Attack in NCR : Yellow Alert for Heat and Humidity Today , Heavy Rain Expected on July 18 - 19 , Noida News in Hindi",2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Will Hasina Return to Bangladesh ? - ChinaTechNews . com,2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Will Sheikh Hasina Return to Bangladesh ? ,2026-07-16 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"वृषभ राशिफल 16 जुलाई : वृषभ राशि आज उत्साह में न लें धन से जुड़ा फैसला , पढ़ें आज का राशिफल",2026-07-15 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Cooling centers open in Lansing , East Lansing – Lansing City Pulse",2026-07-14 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Man develops food poisoning after eating expired Maggi bought from Vishal Mega Mart ; court imposes Rs 2 . 8 lakh penalty,2026-07-14 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Covid - 19 cases in India : Doctors say no need to panic , but dont ignore symptoms like fever , cough and body ache",2026-07-14 00:00:00,Delhi,fever,gdelt,1,0.952,1,False
+Doctors Share 8 Essential Tips to Stay Healthy During the Monsoon,2026-07-14 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"81st edition of Fit India Sundays on Cycle partners with Chartered Accountants in nationwide celebration , cycle remains the hero amidst FIFA fever",2026-07-12 00:00:00,Delhi,fever,gdelt,1,0.4989,0,False
+"सीजन बदला है तो खाना भी बदलिए , आयुर्वेद के अनुसार ये है मॉनसून की परफेक्ट थाली - perfect monsoon diet thali tips as per ayurveda",2026-07-12 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Bollywood Actor Rajesh Sharma Insect Bite ; Kolkata Hospital Update,2026-07-12 00:00:00,Delhi,fever,gdelt,1,0.9362,1,False
+  Her melodies will continue to enchant listeners in years to come : PM Modi expresses grief on passing of veteran singer S Janaki,2026-07-12 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Pari - Daily Excelsior,2026-07-12 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Pakistan Wanted to Break Kashmir , RAW Agents Broke Bangladesh ; Operation Ganga Part - 2",2026-07-12 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  Irreparable loss to nation artistic heritage : VP Radhakrishnan mourns passing of veteran singer S Janaki,2026-07-12 00:00:00,Delhi,fever,gdelt,1,0.9365,1,False
+Bollywood Actor Insect Bite | Kolkata Health Alert ; Insect Prevention Tips,2026-07-12 00:00:00,Delhi,fever,gdelt,1,0.9573,1,False
+  Irreparable loss to nation artistic heritage : VP Radhakrishnan mourns passing of veteran singer S Janaki,2026-07-11 00:00:00,Delhi,fever,gdelt,1,0.9365,1,False
+Operation Ganga : Kashmir Hijack Plot Ignited ; Indira Gandhi Mission Start,2026-07-11 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Christopher Nolan , Tom Holland Arrive In Mumbai For The Odyssey India Premiere",2026-07-10 00:00:00,Delhi,fever,gdelt,1,0.901,1,False
+"  किमोथेरापी  राक्षसजस्तै हो भन्ने सोच हाम्रो समाजमा छ , त्यो भ्रम रहेछ – Online Khabar",2026-07-10 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+170 नेशनल - इंटरनेशनल फुटबॉल खिलाड़ी और 7 सरकारी कोच ... बेटियों ने अलखपुरा को बनाया हरियाणा का  मिनी ब्राजील  - alakhpura village called haryana mini brazil 170 international and national players seven government coach,2026-07-10 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"फौजी की शूटिंग के दौरान बिगड़ी राजेश शर्मा की तबीयत , AICWA ने की उच्चस्तरीय जांच की मांग | rajesh - sharma - health - aicwa - demands - probe - prabhas - fauji - set - ramoji - film - city",2026-07-10 00:00:00,Delhi,fever,gdelt,1,0.9822,1,False
+"Christopher Nolan The Odyssey tickets resell for ₹47000 , premium tickets in IMAX venues sold out for weeks",2026-07-10 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Bihar Mithun Story ; Rare Disease Neurofibroma - NF1 Gene,2026-07-10 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+TV actor Dipika Kakar says she had side effects during cancer immunotherapy : What survivors must know,2026-07-10 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  Exciting that Norway is coming into news in this way : Norway Ambassador to India leads  Viking Row  celebration at embassy,2026-07-09 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Waded through Mumbai rainwater ? BMC issues leptospirosis advisory Symptoms , crucial 72 - hour window & more",2026-07-09 00:00:00,Delhi,fever,gdelt,1,0.901,1,False
+AICWA Demands High - Level Probe Into Rajesh Sharma Health Emergency During Prabha Fauji Shoot,2026-07-09 00:00:00,Delhi,fever,gdelt,1,0.9831,1,False
+Rajesh Sharma hospitalised after possible insect bite during Prabha film shoot ; actress Sudipa shares update | Entertainment,2026-07-09 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Prabhas ਦੀ ਫਿਲਮ ਦੇ ਸੈੱਟ  ਤੇ ਵਾਪਰਿਆ ਹਾਦਸਾ , ਅਦਾਕਾਰ ਰਾਜੇਸ਼ ਸ਼ਰਮਾ ਨੂੰ ਜ਼ਹਿਰੀਲੇ ਕੀੜੇ ਨੇ ਕੱਟਿਆ , ਡਾਕਟਰ ਬੋਲੇ - ਅਜੇ ਖ਼ਤਰਾ ਹੈ ... - Accident on the set of Prabhas film actor Rajesh Sharma bitten by poisonous insect doctors said There is still danger",2026-07-08 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+J - K : CRPF 84Bn provides health services to devotees of Amarnath Yatra,2026-07-08 00:00:00,Delhi,fever,gdelt,1,0.9822,1,False
+CRPF Mobile Health Camp Boosts Amarnath Yatra 2026 Safety,2026-07-08 00:00:00,Delhi,fever,gdelt,1,0.9822,1,False
+Union Ministry of Health & Family Welfare organized National Multistakeholder Consultation on National Action Plan for Prevention and Control of Zoonoses on the occasion of World Zoonoses Day,2026-07-07 00:00:00,Delhi,fever,gdelt,1,0.9822,1,False
+"Union Health Ministry launches learning resource package , E - learning modules to strengthen zoonotic disease surveillance and response",2026-07-07 00:00:00,Delhi,fever,gdelt,1,0.9822,1,False
+"Eknath Shinde Latest News , हाथ में ड्रिप , सामने लैपटॉप , बीमारी में भी महाराष्ट्र की चिंता , अस्पताल से सामने आई एकनाथ शिंदे की पहली तस्वीर - eknath shinde meeting from hospital over maharashtra mumbai pune rains - Politics News",2026-07-06 00:00:00,Delhi,fever,gdelt,1,0.951,1,False
+जानवरों से इंसानों में फैलती हैं ये जानलेवा बीमारियां | These deadly diseases spread from animals to humans . ,2026-07-05 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"ਗੋਆ ਦਾ ਹੈਲਥ ਸਿਸਟਮ ਢਹਿ - ਢੇਰੀ , ਪੰਜਾਬ ਤੋਂ ਸਿੱਖਿਆ ਲੈ ਕੇ ਸੀਐਮ 10 ਲੱਖ ਦਾ ਹੈਲਥ ਇੰਸ਼ੋਰੈਂਸ ਦੇਣ - ਕੇਜਰੀਵਾਲ",2026-07-05 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Our India headache - and how to cure it,2026-07-05 00:00:00,Delhi,fever,gdelt,1,0.7711,1,False
+The secret weapon mosquitoes are using to win the war against humans : evading insecticides,2026-07-30 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+The pests that live with us,2026-07-30 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"Monsoon Disease Update : Delhi Records 212 Dengue , 62 Malaria Cases Till Late July With Zero Fatalities",2026-07-29 00:00:00,Delhi,malaria,gdelt,1,0.9542,1,False
+"Inspired By Indore Waste Management System , Delhi Lieutenant Governor Orders Pilot Project To Cut Landfill Garbage",2026-07-28 00:00:00,Delhi,malaria,gdelt,1,0.8845,1,False
+बयानों की आग में झुलसता भारत : क्या शब्दों से बढ़ रही है देश की मुश्किलें ? ,2026-07-28 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Dengue risk at home : 5 hidden mosquito breeding grounds youre probably ignoring,2026-07-28 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"Delhi waste management : इंदौर से सीखेगी दिल्ली , सोर्स पर ही अब कचरा होगा अलग",2026-07-28 00:00:00,Delhi,malaria,gdelt,1,0.8845,1,False
+Delhi L - G directs MC officials to prepare air pollution plan for winter,2026-07-27 00:00:00,Delhi,malaria,gdelt,1,0.9542,1,False
+Indian scientists may have found a way to stop malaria,2026-07-26 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Study unveils medicinal value of mangroves in Goa,2026-07-25 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"CJP Protest : ఢిల్లీ నిరసనలు .. అపరిశుభ్రత , వ్యాధుల బెడద",2026-07-25 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Gujarat Rain Update : Ahmedabad - Rajkot Highway Closed,2026-07-24 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+AIIMS NORCET 11 Recruitment 2026 Notification Out ; Apply Online Till August 13 For Nursing Officer Posts,2026-07-24 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Links 7 / 19 / 2026 | naked capitalism,2026-07-19 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"ਉਹ ਰਾਜਕੁਮਾਰੀ ਜਿਸਨੇ ਬਣਵਾਇਆ ਭਾਰਤ ਦਾ ਪਹਿਲਾ AIIMS , 16 ਸਾਲ ਰਹੀ ਗਾਂਧੀ ਜੀ ਦੀ ਸੈਕਟਰੀ ; ਪੜ੍ਹੋ ਅੰਮ੍ਰਿਤ ਕੌਰ ਦੀ ਅਣਸੁਣੀ ਕਹਾਣੀ - Princess Amritsar Kaur built Indias first AIIMS was Gandhis secretary for 16 years Read the untold story | ਉਹ ਰਾਜਕੁਮਾਰੀ ਜਿਸਨੇ ਬਣਵਾਇਆ ਭ...",2026-07-19 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+جنک فوڈ - ایکسپریس اردو,2026-07-16 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"सर्विस लेन का सीवर जाम : दो महीने से राधे कृष्ण अपार्टमेंट में भरा पानी , बीमारी के साए में जीने को मजबूर लोग - dwarka radhe krishna apartment sewer jam 2 months of overflow health risks",2026-07-13 00:00:00,Delhi,malaria,gdelt,1,0.9822,1,False
+"9 deaths in 6 days , 18 since May : A wave of maternal deaths in Rajasthan that no one is talking about",2026-07-13 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+crashed cargo pilot and engineer funeral prayer,2026-07-12 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+"औषधीय गुणों की खान हैं ये हरी पत्तियां , डाइट में शामिल करते ही दूर भाग जाएंगी आधी से ज्यादा बीमारियां - six medicinal leaves for healthy lifestyle know benefits",2026-07-10 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Delhi clinics report surge in patients with vomiting,2026-07-07 00:00:00,Delhi,vomiting,gdelt,1,0.991,1,False
+Health officials in Delhi confirm rise in fever cases,2026-07-08 00:00:00,Delhi,fever,gdelt,1,0.9872,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-09 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-11 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-20 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-24 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Health officials in Delhi confirm rise in fever cases,2026-07-29 00:00:00,Delhi,fever,news_api,1,0.9872,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-06 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi clinics report surge in patients with vomiting,2026-07-16 00:00:00,Delhi,vomiting,gdelt,1,0.991,1,False
+Health officials in Delhi confirm rise in fever cases,2026-07-17 00:00:00,Delhi,fever,gdelt,1,0.9872,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-29 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-07-06 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi clinics report surge in patients with vomiting,2026-07-16 00:00:00,Delhi,vomiting,gdelt,1,0.991,1,False
+Health officials in Delhi confirm rise in fever cases,2026-07-17 00:00:00,Delhi,fever,gdelt,1,0.9872,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-18 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-20 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-07-26 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-07-29 00:00:00,Delhi,fever,news_api,0,0.0097,0,True

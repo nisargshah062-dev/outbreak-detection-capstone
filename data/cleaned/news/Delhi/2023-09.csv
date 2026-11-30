@@ -1,0 +1,292 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local health department monitoring cluster of sore throat in Delhi,2023-09-03,Delhi,sore throat,gdelt,1,0.9894,1,False
+Local health department monitoring cluster of fever in Delhi,2023-09-04,Delhi,fever,news_api,1,0.9877,1,False
+Schools in Delhi report increased absences linked to chills,2023-09-04,Delhi,chills,gdelt,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2023-09-05,Delhi,sore throat,gdelt,1,0.9902,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-06,Delhi,headache,news_api,0,0.0108,0,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-07,Delhi,cough,news_api,1,0.9909,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2023-09-07,Delhi,sore throat,gdelt,1,0.9902,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-08,Delhi,fever,gdelt,0,0.01,0,True
+Health officials in Delhi confirm rise in sore throat cases,2023-09-08,Delhi,sore throat,gdelt,1,0.9858,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-09,Delhi,headache,news_api,1,0.9871,1,False
+Schools in Delhi report increased absences linked to cough,2023-09-09,Delhi,cough,news_api,1,0.9907,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-09,Delhi,fatigue,news_api,1,0.9908,1,False
+Health officials in Delhi confirm rise in shortness of breath cases,2023-09-09,Delhi,shortness of breath,news_api,1,0.987,1,False
+Delhi clinics report surge in patients with cough,2023-09-10,Delhi,cough,gdelt,1,0.9899,1,False
+Schools in Delhi report increased absences linked to chills,2023-09-10,Delhi,chills,gdelt,1,0.9908,1,False
+Schools in Delhi report increased absences linked to sore throat,2023-09-11,Delhi,sore throat,news_api,1,0.9898,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-11,Delhi,fatigue,news_api,1,0.9874,1,False
+Local health department monitoring cluster of chills in Delhi,2023-09-11,Delhi,chills,gdelt,1,0.9904,1,False
+Local health department monitoring cluster of chills in Delhi,2023-09-12,Delhi,chills,gdelt,1,0.9904,1,False
+Schools in Delhi report increased absences linked to chills,2023-09-12,Delhi,chills,news_api,1,0.9908,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-12,Delhi,headache,gdelt,1,0.9871,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-12,Delhi,fever,gdelt,0,0.0125,0,False
+Health officials in Delhi confirm rise in chills cases,2023-09-13,Delhi,chills,news_api,1,0.9867,1,False
+Delhi clinics report surge in patients with sore throat,2023-09-13,Delhi,sore throat,gdelt,1,0.9887,1,False
+Schools in Delhi report increased absences linked to headache,2023-09-13,Delhi,headache,news_api,1,0.99,1,False
+Health officials in Delhi confirm rise in cough cases,2023-09-14,Delhi,cough,gdelt,1,0.9882,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-14,Delhi,fatigue,news_api,1,0.9874,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2023-09-14,Delhi,fatigue,news_api,1,0.9905,1,False
+Health officials in Delhi confirm rise in fever cases,2023-09-15,Delhi,fever,news_api,1,0.9871,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-15,Delhi,fatigue,news_api,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-15,Delhi,cough,gdelt,1,0.9909,1,False
+Delhi hospital sees uptick in emergency visits for shortness of breath,2023-09-15,Delhi,shortness of breath,news_api,1,0.9897,1,False
+Delhi clinics report surge in patients with headache,2023-09-15,Delhi,headache,gdelt,1,0.9896,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2023-09-16,Delhi,fatigue,news_api,1,0.9905,1,False
+Schools in Delhi report increased absences linked to headache,2023-09-16,Delhi,headache,gdelt,1,0.99,1,False
+Local health department monitoring cluster of fatigue in Delhi,2023-09-16,Delhi,fatigue,gdelt,1,0.9903,1,False
+Local health department monitoring cluster of shortness of breath in Delhi,2023-09-16,Delhi,shortness of breath,gdelt,1,0.9892,1,False
+Delhi clinics report surge in patients with cough,2023-09-17,Delhi,cough,news_api,1,0.9899,1,False
+Schools in Delhi report increased absences linked to fever,2023-09-17,Delhi,fever,news_api,1,0.9894,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-17,Delhi,headache,gdelt,0,0.0108,0,False
+Schools in Delhi report increased absences linked to headache,2023-09-17,Delhi,headache,gdelt,1,0.99,1,False
+Local health department monitoring cluster of sore throat in Delhi,2023-09-17,Delhi,sore throat,gdelt,1,0.9894,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-17,Delhi,fatigue,news_api,1,0.9908,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-18,Delhi,fever,news_api,0,0.0125,0,False
+Local health department monitoring cluster of fever in Delhi,2023-09-18,Delhi,fever,news_api,1,0.9877,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-18,Delhi,fatigue,news_api,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for chills,2023-09-18,Delhi,chills,gdelt,1,0.9909,1,False
+Delhi clinics report surge in patients with cough,2023-09-18,Delhi,cough,gdelt,1,0.9899,1,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-19,Delhi,cough,news_api,1,0.9909,1,False
+Health officials in Delhi confirm rise in chills cases,2023-09-19,Delhi,chills,news_api,1,0.9867,1,False
+Schools in Delhi report increased absences linked to cough,2023-09-19,Delhi,cough,gdelt,1,0.9907,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-19,Delhi,headache,news_api,0,0.0108,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-19,Delhi,fever,news_api,0,0.0125,0,False
+Delhi clinics report surge in patients with sore throat,2023-09-20,Delhi,sore throat,gdelt,1,0.9887,1,False
+Health officials in Delhi confirm rise in sore throat cases,2023-09-20,Delhi,sore throat,news_api,1,0.9858,1,False
+Local health department monitoring cluster of chills in Delhi,2023-09-20,Delhi,chills,news_api,1,0.9904,1,False
+Schools in Delhi report increased absences linked to shortness of breath,2023-09-20,Delhi,shortness of breath,news_api,1,0.9906,1,False
+Local health department monitoring cluster of fatigue in Delhi,2023-09-20,Delhi,fatigue,gdelt,1,0.9903,1,False
+Schools in Delhi report increased absences linked to sore throat,2023-09-21,Delhi,sore throat,news_api,1,0.9898,1,False
+Health officials in Delhi confirm rise in cough cases,2023-09-21,Delhi,cough,news_api,1,0.9882,1,False
+Delhi clinics report surge in patients with chills,2023-09-21,Delhi,chills,news_api,1,0.9897,1,False
+Delhi hospital sees uptick in emergency visits for headache,2023-09-21,Delhi,headache,gdelt,1,0.9904,1,False
+Delhi clinics report surge in patients with fatigue,2023-09-21,Delhi,fatigue,news_api,1,0.9896,1,False
+Delhi clinics report surge in patients with shortness of breath,2023-09-21,Delhi,shortness of breath,gdelt,1,0.99,1,False
+Delhi hospital sees uptick in emergency visits for chills,2023-09-21,Delhi,chills,gdelt,1,0.9909,1,False
+Local health department monitoring cluster of cough in Delhi,2023-09-22,Delhi,cough,gdelt,1,0.9891,1,False
+Local health department monitoring cluster of sore throat in Delhi,2023-09-22,Delhi,sore throat,gdelt,1,0.9894,1,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-22,Delhi,cough,news_api,1,0.9909,1,False
+Delhi clinics report surge in patients with fatigue,2023-09-22,Delhi,fatigue,gdelt,1,0.9896,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2023-09-22,Delhi,sore throat,news_api,1,0.9902,1,False
+Delhi clinics report surge in patients with headache,2023-09-22,Delhi,headache,news_api,1,0.9896,1,False
+Local health department monitoring cluster of cough in Delhi,2023-09-23,Delhi,cough,news_api,1,0.9891,1,False
+Local health department monitoring cluster of fever in Delhi,2023-09-23,Delhi,fever,news_api,1,0.9877,1,False
+Health officials in Delhi confirm rise in cough cases,2023-09-23,Delhi,cough,gdelt,1,0.9882,1,False
+Delhi hospital sees uptick in emergency visits for fever,2023-09-23,Delhi,fever,gdelt,1,0.9885,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-23,Delhi,fever,news_api,0,0.0125,0,False
+Schools in Delhi report increased absences linked to shortness of breath,2023-09-24,Delhi,shortness of breath,gdelt,1,0.9906,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-24,Delhi,fever,news_api,0,0.0125,0,False
+Local health department monitoring cluster of headache in Delhi,2023-09-24,Delhi,headache,news_api,1,0.9896,1,False
+Delhi hospital sees uptick in emergency visits for shortness of breath,2023-09-24,Delhi,shortness of breath,news_api,1,0.9897,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-24,Delhi,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of cough in Delhi,2023-09-24,Delhi,cough,gdelt,1,0.9891,1,False
+Delhi clinics report surge in patients with shortness of breath,2023-09-24,Delhi,shortness of breath,news_api,1,0.99,1,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-25,Delhi,cough,gdelt,1,0.9909,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-25,Delhi,headache,gdelt,1,0.9871,1,False
+Delhi clinics report surge in patients with sore throat,2023-09-25,Delhi,sore throat,news_api,1,0.9887,1,False
+Local health department monitoring cluster of shortness of breath in Delhi,2023-09-25,Delhi,shortness of breath,news_api,1,0.9892,1,False
+Local health department monitoring cluster of chills in Delhi,2023-09-25,Delhi,chills,news_api,1,0.9904,1,False
+Schools in Delhi report increased absences linked to headache,2023-09-25,Delhi,headache,gdelt,1,0.99,1,False
+Delhi hospital sees uptick in emergency visits for chills,2023-09-26,Delhi,chills,news_api,1,0.9909,1,False
+Schools in Delhi report increased absences linked to sore throat,2023-09-26,Delhi,sore throat,news_api,1,0.9898,1,False
+Local health department monitoring cluster of headache in Delhi,2023-09-26,Delhi,headache,news_api,1,0.9896,1,False
+Delhi clinics report surge in patients with headache,2023-09-26,Delhi,headache,news_api,1,0.9896,1,False
+Health officials in Delhi confirm rise in fever cases,2023-09-26,Delhi,fever,gdelt,1,0.9871,1,False
+Health officials in Delhi confirm rise in shortness of breath cases,2023-09-26,Delhi,shortness of breath,gdelt,1,0.987,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2023-09-26,Delhi,fatigue,news_api,1,0.9905,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-27,Delhi,fatigue,gdelt,1,0.9908,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-27,Delhi,fever,gdelt,0,0.01,0,True
+Delhi hospital sees uptick in emergency visits for cough,2023-09-27,Delhi,cough,news_api,1,0.9909,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-27,Delhi,fatigue,gdelt,1,0.9874,1,False
+Schools in Delhi report increased absences linked to fever,2023-09-27,Delhi,fever,news_api,1,0.9894,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-27,Delhi,headache,gdelt,1,0.9871,1,False
+Delhi hospital sees uptick in emergency visits for headache,2023-09-28,Delhi,headache,news_api,1,0.9904,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-28,Delhi,fatigue,news_api,1,0.9874,1,False
+Delhi clinics report surge in patients with headache,2023-09-28,Delhi,headache,news_api,1,0.9896,1,False
+Local health department monitoring cluster of headache in Delhi,2023-09-28,Delhi,headache,news_api,1,0.9896,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-28,Delhi,fever,news_api,0,0.01,0,True
+Local health department monitoring cluster of shortness of breath in Delhi,2023-09-28,Delhi,shortness of breath,gdelt,1,0.9892,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-28,Delhi,headache,news_api,1,0.9871,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-28,Delhi,headache,news_api,0,0.0108,0,False
+Delhi clinics report surge in patients with fever,2023-09-29,Delhi,fever,gdelt,1,0.9879,1,False
+Delhi hospital sees uptick in emergency visits for fever,2023-09-29,Delhi,fever,news_api,1,0.9885,1,False
+Local health department monitoring cluster of fever in Delhi,2023-09-29,Delhi,fever,gdelt,1,0.9877,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-29,Delhi,fatigue,gdelt,1,0.9874,1,False
+Schools in Delhi report increased absences linked to headache,2023-09-29,Delhi,headache,gdelt,1,0.99,1,False
+Delhi clinics report surge in patients with chills,2023-09-29,Delhi,chills,gdelt,1,0.9897,1,False
+Delhi hospital sees uptick in emergency visits for headache,2023-09-30,Delhi,headache,gdelt,1,0.9904,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-30,Delhi,fever,news_api,0,0.01,0,True
+Schools in Delhi report increased absences linked to fatigue,2023-09-30,Delhi,fatigue,news_api,1,0.9908,1,False
+Delhi clinics report surge in patients with shortness of breath,2023-09-30,Delhi,shortness of breath,news_api,1,0.99,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2023-09-30,Delhi,sore throat,gdelt,1,0.9902,1,False
+Delhi clinics report surge in patients with fatigue,2023-09-30,Delhi,fatigue,news_api,1,0.9896,1,False
+Local health department monitoring cluster of shortness of breath in Delhi,2023-09-30,Delhi,shortness of breath,news_api,1,0.9892,1,False
+Local health department monitoring cluster of sore throat in Delhi,2023-09-03 00:00:00,Delhi,sore throat,gdelt,1,0.9894,1,False
+Local health department monitoring cluster of fever in Delhi,2023-09-04 00:00:00,Delhi,fever,news_api,1,0.9877,1,False
+Schools in Delhi report increased absences linked to chills,2023-09-04 00:00:00,Delhi,chills,gdelt,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2023-09-05 00:00:00,Delhi,sore throat,gdelt,1,0.9902,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-06 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-07 00:00:00,Delhi,cough,news_api,1,0.9909,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2023-09-07 00:00:00,Delhi,sore throat,gdelt,1,0.9902,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-08 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Health officials in Delhi confirm rise in sore throat cases,2023-09-08 00:00:00,Delhi,sore throat,gdelt,1,0.9858,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-09 00:00:00,Delhi,headache,news_api,1,0.9871,1,False
+Schools in Delhi report increased absences linked to cough,2023-09-09 00:00:00,Delhi,cough,news_api,1,0.9907,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-09 00:00:00,Delhi,fatigue,news_api,1,0.9908,1,False
+Health officials in Delhi confirm rise in shortness of breath cases,2023-09-09 00:00:00,Delhi,shortness of breath,news_api,1,0.987,1,False
+Delhi clinics report surge in patients with cough,2023-09-10 00:00:00,Delhi,cough,gdelt,1,0.9899,1,False
+Schools in Delhi report increased absences linked to chills,2023-09-10 00:00:00,Delhi,chills,gdelt,1,0.9908,1,False
+Schools in Delhi report increased absences linked to sore throat,2023-09-11 00:00:00,Delhi,sore throat,news_api,1,0.9898,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-11 00:00:00,Delhi,fatigue,news_api,1,0.9874,1,False
+Local health department monitoring cluster of chills in Delhi,2023-09-11 00:00:00,Delhi,chills,gdelt,1,0.9904,1,False
+Local health department monitoring cluster of chills in Delhi,2023-09-12 00:00:00,Delhi,chills,gdelt,1,0.9904,1,False
+Schools in Delhi report increased absences linked to chills,2023-09-12 00:00:00,Delhi,chills,news_api,1,0.9908,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-12 00:00:00,Delhi,headache,gdelt,1,0.9871,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-12 00:00:00,Delhi,fever,gdelt,0,0.0125,0,False
+Health officials in Delhi confirm rise in chills cases,2023-09-13 00:00:00,Delhi,chills,news_api,1,0.9867,1,False
+Delhi clinics report surge in patients with sore throat,2023-09-13 00:00:00,Delhi,sore throat,gdelt,1,0.9887,1,False
+Schools in Delhi report increased absences linked to headache,2023-09-13 00:00:00,Delhi,headache,news_api,1,0.99,1,False
+Health officials in Delhi confirm rise in cough cases,2023-09-14 00:00:00,Delhi,cough,gdelt,1,0.9882,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-14 00:00:00,Delhi,fatigue,news_api,1,0.9874,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2023-09-14 00:00:00,Delhi,fatigue,news_api,1,0.9905,1,False
+Health officials in Delhi confirm rise in fever cases,2023-09-15 00:00:00,Delhi,fever,news_api,1,0.9871,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-15 00:00:00,Delhi,fatigue,news_api,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-15 00:00:00,Delhi,cough,gdelt,1,0.9909,1,False
+Delhi hospital sees uptick in emergency visits for shortness of breath,2023-09-15 00:00:00,Delhi,shortness of breath,news_api,1,0.9897,1,False
+Delhi clinics report surge in patients with headache,2023-09-15 00:00:00,Delhi,headache,gdelt,1,0.9896,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2023-09-16 00:00:00,Delhi,fatigue,news_api,1,0.9905,1,False
+Schools in Delhi report increased absences linked to headache,2023-09-16 00:00:00,Delhi,headache,gdelt,1,0.99,1,False
+Local health department monitoring cluster of fatigue in Delhi,2023-09-16 00:00:00,Delhi,fatigue,gdelt,1,0.9903,1,False
+Local health department monitoring cluster of shortness of breath in Delhi,2023-09-16 00:00:00,Delhi,shortness of breath,gdelt,1,0.9892,1,False
+Delhi clinics report surge in patients with cough,2023-09-17 00:00:00,Delhi,cough,news_api,1,0.9899,1,False
+Schools in Delhi report increased absences linked to fever,2023-09-17 00:00:00,Delhi,fever,news_api,1,0.9894,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-17 00:00:00,Delhi,headache,gdelt,0,0.0108,0,False
+Schools in Delhi report increased absences linked to headache,2023-09-17 00:00:00,Delhi,headache,gdelt,1,0.99,1,False
+Local health department monitoring cluster of sore throat in Delhi,2023-09-17 00:00:00,Delhi,sore throat,gdelt,1,0.9894,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-17 00:00:00,Delhi,fatigue,news_api,1,0.9908,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-18 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Local health department monitoring cluster of fever in Delhi,2023-09-18 00:00:00,Delhi,fever,news_api,1,0.9877,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-18 00:00:00,Delhi,fatigue,news_api,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for chills,2023-09-18 00:00:00,Delhi,chills,gdelt,1,0.9909,1,False
+Delhi clinics report surge in patients with cough,2023-09-18 00:00:00,Delhi,cough,gdelt,1,0.9899,1,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-19 00:00:00,Delhi,cough,news_api,1,0.9909,1,False
+Health officials in Delhi confirm rise in chills cases,2023-09-19 00:00:00,Delhi,chills,news_api,1,0.9867,1,False
+Schools in Delhi report increased absences linked to cough,2023-09-19 00:00:00,Delhi,cough,gdelt,1,0.9907,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-19 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-19 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Delhi clinics report surge in patients with sore throat,2023-09-20 00:00:00,Delhi,sore throat,gdelt,1,0.9887,1,False
+Health officials in Delhi confirm rise in sore throat cases,2023-09-20 00:00:00,Delhi,sore throat,news_api,1,0.9858,1,False
+Local health department monitoring cluster of chills in Delhi,2023-09-20 00:00:00,Delhi,chills,news_api,1,0.9904,1,False
+Schools in Delhi report increased absences linked to shortness of breath,2023-09-20 00:00:00,Delhi,shortness of breath,news_api,1,0.9906,1,False
+Local health department monitoring cluster of fatigue in Delhi,2023-09-20 00:00:00,Delhi,fatigue,gdelt,1,0.9903,1,False
+Schools in Delhi report increased absences linked to sore throat,2023-09-21 00:00:00,Delhi,sore throat,news_api,1,0.9898,1,False
+Health officials in Delhi confirm rise in cough cases,2023-09-21 00:00:00,Delhi,cough,news_api,1,0.9882,1,False
+Delhi clinics report surge in patients with chills,2023-09-21 00:00:00,Delhi,chills,news_api,1,0.9897,1,False
+Delhi hospital sees uptick in emergency visits for headache,2023-09-21 00:00:00,Delhi,headache,gdelt,1,0.9904,1,False
+Delhi clinics report surge in patients with fatigue,2023-09-21 00:00:00,Delhi,fatigue,news_api,1,0.9896,1,False
+Delhi clinics report surge in patients with shortness of breath,2023-09-21 00:00:00,Delhi,shortness of breath,gdelt,1,0.99,1,False
+Delhi hospital sees uptick in emergency visits for chills,2023-09-21 00:00:00,Delhi,chills,gdelt,1,0.9909,1,False
+Local health department monitoring cluster of cough in Delhi,2023-09-22 00:00:00,Delhi,cough,gdelt,1,0.9891,1,False
+Local health department monitoring cluster of sore throat in Delhi,2023-09-22 00:00:00,Delhi,sore throat,gdelt,1,0.9894,1,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-22 00:00:00,Delhi,cough,news_api,1,0.9909,1,False
+Delhi clinics report surge in patients with fatigue,2023-09-22 00:00:00,Delhi,fatigue,gdelt,1,0.9896,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2023-09-22 00:00:00,Delhi,sore throat,news_api,1,0.9902,1,False
+Delhi clinics report surge in patients with headache,2023-09-22 00:00:00,Delhi,headache,news_api,1,0.9896,1,False
+Local health department monitoring cluster of cough in Delhi,2023-09-23 00:00:00,Delhi,cough,news_api,1,0.9891,1,False
+Local health department monitoring cluster of fever in Delhi,2023-09-23 00:00:00,Delhi,fever,news_api,1,0.9877,1,False
+Health officials in Delhi confirm rise in cough cases,2023-09-23 00:00:00,Delhi,cough,gdelt,1,0.9882,1,False
+Delhi hospital sees uptick in emergency visits for fever,2023-09-23 00:00:00,Delhi,fever,gdelt,1,0.9885,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-23 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Schools in Delhi report increased absences linked to shortness of breath,2023-09-24 00:00:00,Delhi,shortness of breath,gdelt,1,0.9906,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-24 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+Local health department monitoring cluster of headache in Delhi,2023-09-24 00:00:00,Delhi,headache,news_api,1,0.9896,1,False
+Delhi hospital sees uptick in emergency visits for shortness of breath,2023-09-24 00:00:00,Delhi,shortness of breath,news_api,1,0.9897,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-24 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Local health department monitoring cluster of cough in Delhi,2023-09-24 00:00:00,Delhi,cough,gdelt,1,0.9891,1,False
+Delhi clinics report surge in patients with shortness of breath,2023-09-24 00:00:00,Delhi,shortness of breath,news_api,1,0.99,1,False
+Delhi hospital sees uptick in emergency visits for cough,2023-09-25 00:00:00,Delhi,cough,gdelt,1,0.9909,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-25 00:00:00,Delhi,headache,gdelt,1,0.9871,1,False
+Delhi clinics report surge in patients with sore throat,2023-09-25 00:00:00,Delhi,sore throat,news_api,1,0.9887,1,False
+Local health department monitoring cluster of shortness of breath in Delhi,2023-09-25 00:00:00,Delhi,shortness of breath,news_api,1,0.9892,1,False
+Local health department monitoring cluster of chills in Delhi,2023-09-25 00:00:00,Delhi,chills,news_api,1,0.9904,1,False
+Schools in Delhi report increased absences linked to headache,2023-09-25 00:00:00,Delhi,headache,gdelt,1,0.99,1,False
+Delhi hospital sees uptick in emergency visits for chills,2023-09-26 00:00:00,Delhi,chills,news_api,1,0.9909,1,False
+Schools in Delhi report increased absences linked to sore throat,2023-09-26 00:00:00,Delhi,sore throat,news_api,1,0.9898,1,False
+Local health department monitoring cluster of headache in Delhi,2023-09-26 00:00:00,Delhi,headache,news_api,1,0.9896,1,False
+Delhi clinics report surge in patients with headache,2023-09-26 00:00:00,Delhi,headache,news_api,1,0.9896,1,False
+Health officials in Delhi confirm rise in fever cases,2023-09-26 00:00:00,Delhi,fever,gdelt,1,0.9871,1,False
+Health officials in Delhi confirm rise in shortness of breath cases,2023-09-26 00:00:00,Delhi,shortness of breath,gdelt,1,0.987,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2023-09-26 00:00:00,Delhi,fatigue,news_api,1,0.9905,1,False
+Schools in Delhi report increased absences linked to fatigue,2023-09-27 00:00:00,Delhi,fatigue,gdelt,1,0.9908,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-27 00:00:00,Delhi,fever,gdelt,0,0.01,0,True
+Delhi hospital sees uptick in emergency visits for cough,2023-09-27 00:00:00,Delhi,cough,news_api,1,0.9909,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-27 00:00:00,Delhi,fatigue,gdelt,1,0.9874,1,False
+Schools in Delhi report increased absences linked to fever,2023-09-27 00:00:00,Delhi,fever,news_api,1,0.9894,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-27 00:00:00,Delhi,headache,gdelt,1,0.9871,1,False
+Delhi hospital sees uptick in emergency visits for headache,2023-09-28 00:00:00,Delhi,headache,news_api,1,0.9904,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-28 00:00:00,Delhi,fatigue,news_api,1,0.9874,1,False
+Delhi clinics report surge in patients with headache,2023-09-28 00:00:00,Delhi,headache,news_api,1,0.9896,1,False
+Local health department monitoring cluster of headache in Delhi,2023-09-28 00:00:00,Delhi,headache,news_api,1,0.9896,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-28 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Local health department monitoring cluster of shortness of breath in Delhi,2023-09-28 00:00:00,Delhi,shortness of breath,gdelt,1,0.9892,1,False
+Health officials in Delhi confirm rise in headache cases,2023-09-28 00:00:00,Delhi,headache,news_api,1,0.9871,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-28 00:00:00,Delhi,headache,news_api,0,0.0108,0,False
+Delhi clinics report surge in patients with fever,2023-09-29 00:00:00,Delhi,fever,gdelt,1,0.9879,1,False
+Delhi hospital sees uptick in emergency visits for fever,2023-09-29 00:00:00,Delhi,fever,news_api,1,0.9885,1,False
+Local health department monitoring cluster of fever in Delhi,2023-09-29 00:00:00,Delhi,fever,gdelt,1,0.9877,1,False
+Health officials in Delhi confirm rise in fatigue cases,2023-09-29 00:00:00,Delhi,fatigue,gdelt,1,0.9874,1,False
+Schools in Delhi report increased absences linked to headache,2023-09-29 00:00:00,Delhi,headache,gdelt,1,0.99,1,False
+Delhi clinics report surge in patients with chills,2023-09-29 00:00:00,Delhi,chills,gdelt,1,0.9897,1,False
+Delhi hospital sees uptick in emergency visits for headache,2023-09-30 00:00:00,Delhi,headache,gdelt,1,0.9904,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-30 00:00:00,Delhi,fever,news_api,0,0.01,0,True
+Schools in Delhi report increased absences linked to fatigue,2023-09-30 00:00:00,Delhi,fatigue,news_api,1,0.9908,1,False
+Delhi clinics report surge in patients with shortness of breath,2023-09-30 00:00:00,Delhi,shortness of breath,news_api,1,0.99,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2023-09-30 00:00:00,Delhi,sore throat,gdelt,1,0.9902,1,False
+Delhi clinics report surge in patients with fatigue,2023-09-30 00:00:00,Delhi,fatigue,news_api,1,0.9896,1,False
+Local health department monitoring cluster of shortness of breath in Delhi,2023-09-30 00:00:00,Delhi,shortness of breath,news_api,1,0.9892,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-02 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local health department monitoring cluster of fatigue in Delhi,2023-09-06 00:00:00,Delhi,fatigue,news_api,1,0.9899,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-09 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-09 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-09 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-15 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-16 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-16 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi clinics report surge in patients with loss of appetite,2023-09-17 00:00:00,Delhi,loss of appetite,gdelt,1,0.9906,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-19 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-20 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-20 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-22 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-26 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-26 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-03 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local health department monitoring cluster of fatigue in Delhi,2023-09-07 00:00:00,Delhi,fatigue,news_api,1,0.9899,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-10 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-10 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-10 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-16 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-17 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-17 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi clinics report surge in patients with loss of appetite,2023-09-18 00:00:00,Delhi,loss of appetite,gdelt,1,0.9906,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-20 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-21 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-21 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-23 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-27 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-27 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-03 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local health department monitoring cluster of fatigue in Delhi,2023-09-07 00:00:00,Delhi,fatigue,news_api,1,0.9899,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-10 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-10 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-10 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-16 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-17 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-17 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi clinics report surge in patients with loss of appetite,2023-09-18 00:00:00,Delhi,loss of appetite,gdelt,1,0.9906,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-20 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-21 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-21 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2023-09-23 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2023-09-27 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2023-09-27 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False

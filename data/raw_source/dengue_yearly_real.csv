@@ -1,0 +1,16 @@
+date,location,disease,cases,resolution,source_url
+2019-01-01,Mumbai,dengue,193245,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2019-01-01,Delhi,dengue,193245,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2019-01-01,Bengaluru,dengue,193245,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2019-01-01,Kolkata,dengue,193245,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2019-01-01,Chennai,dengue,193245,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2020-01-01,Mumbai,dengue,44585,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2020-01-01,Delhi,dengue,44585,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2020-01-01,Bengaluru,dengue,44585,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2020-01-01,Kolkata,dengue,44585,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2020-01-01,Chennai,dengue,44585,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2021-01-01,Mumbai,dengue,205243,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2021-01-01,Delhi,dengue,205243,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2021-01-01,Bengaluru,dengue,205243,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2021-01-01,Kolkata,dengue,205243,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f
+2021-01-01,Chennai,dengue,205243,yearly_national,https://www.data.gov.in/resource/4541b8ec-8b23-4882-b4bc-e7ad6e7a9b4f

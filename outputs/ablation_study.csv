@@ -1,0 +1,6 @@
+Modality,Precision,Recall,F1-Score,AUC,Optimal_Threshold
+Trend-Only,0.547,0.624,0.583,0.871,0.227
+Social-Only,0.324,0.39,0.354,0.76,0.187
+News-Only,0.146,0.747,0.244,0.684,0.08
+DAI-Only,0.579,0.635,0.606,0.883,0.289
+Multimodal (All),0.618,0.606,0.612,0.887,0.301

@@ -1,0 +1,120 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local health department monitoring cluster of muscle pain in Kolkata,2026-04-07,Kolkata,muscle pain,news_api,1,0.9387,1,False
+Kolkata clinics report surge in patients with nausea,2026-04-09 00:00:00,Kolkata,nausea,gdelt,1,0.9375,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2026-04-01 00:00:00,Kolkata,sore throat,gdelt,1,0.9749,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-01 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2026-04-01 00:00:00,Kolkata,sore throat,gdelt,1,0.9813,1,False
+Local health department monitoring cluster of headache in Kolkata,2026-04-01 00:00:00,Kolkata,headache,news_api,1,0.9801,1,False
+Health officials in Kolkata confirm rise in cough cases,2026-04-02 00:00:00,Kolkata,cough,news_api,1,0.9744,1,False
+Kolkata hospital sees uptick in emergency visits for fatigue,2026-04-02 00:00:00,Kolkata,fatigue,news_api,1,0.9809,1,False
+Local health department monitoring cluster of cough in Kolkata,2026-04-02 00:00:00,Kolkata,cough,news_api,1,0.9782,1,False
+Health officials in Kolkata confirm rise in fever cases,2026-04-02 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2026-04-03 00:00:00,Kolkata,chills,news_api,1,0.9804,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2026-04-03 00:00:00,Kolkata,headache,gdelt,1,0.9819,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-03 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Schools in Kolkata report increased absences linked to shortness of breath,2026-04-03 00:00:00,Kolkata,shortness of breath,news_api,1,0.9816,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-04 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-04 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-04 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-05 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-05 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-06 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-06 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-06 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-07 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-07 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-08 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-08 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-08 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-09 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-09 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-09 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-10 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-10 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-11 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-11 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-12 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-12 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-13 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-14 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-14 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-15 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-15 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-16 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-23 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-23 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-29 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Health officials in Kolkata confirm rise in headache cases,2026-04-01 00:00:00,Kolkata,headache,news_api,1,0.9778,1,False
+Health officials in Kolkata confirm rise in sore throat cases,2026-04-01 00:00:00,Kolkata,sore throat,gdelt,1,0.9744,1,False
+Health officials in Kolkata confirm rise in cough cases,2026-04-01 00:00:00,Kolkata,cough,news_api,1,0.9744,1,False
+Kolkata hospital sees uptick in emergency visits for cough,2026-04-01 00:00:00,Kolkata,cough,news_api,1,0.9809,1,False
+Local health department monitoring cluster of sore throat in Kolkata,2026-04-02 00:00:00,Kolkata,sore throat,gdelt,1,0.9749,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-02 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata hospital sees uptick in emergency visits for sore throat,2026-04-02 00:00:00,Kolkata,sore throat,gdelt,1,0.9813,1,False
+Local health department monitoring cluster of headache in Kolkata,2026-04-02 00:00:00,Kolkata,headache,news_api,1,0.9801,1,False
+Health officials in Kolkata confirm rise in cough cases,2026-04-03 00:00:00,Kolkata,cough,news_api,1,0.9744,1,False
+Kolkata hospital sees uptick in emergency visits for fatigue,2026-04-03 00:00:00,Kolkata,fatigue,news_api,1,0.9809,1,False
+Local health department monitoring cluster of cough in Kolkata,2026-04-03 00:00:00,Kolkata,cough,news_api,1,0.9782,1,False
+Health officials in Kolkata confirm rise in fever cases,2026-04-03 00:00:00,Kolkata,fever,gdelt,1,0.9745,1,False
+Kolkata hospital sees uptick in emergency visits for chills,2026-04-04 00:00:00,Kolkata,chills,news_api,1,0.9804,1,False
+Kolkata hospital sees uptick in emergency visits for headache,2026-04-04 00:00:00,Kolkata,headache,gdelt,1,0.9819,1,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-04 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Schools in Kolkata report increased absences linked to shortness of breath,2026-04-04 00:00:00,Kolkata,shortness of breath,news_api,1,0.9816,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-05 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-05 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-06 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-06 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-07 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-07 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-07 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-09 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-10 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-10 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-10 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-11 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-11 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-12 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-13 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-14 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-15 00:00:00,Kolkata,fever,news_api,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-16 00:00:00,Kolkata,fever,news_api,0,0.0208,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-16 00:00:00,Kolkata,headache,news_api,0,0.0191,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-17 00:00:00,Kolkata,headache,gdelt,0,0.0191,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-24 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-24 00:00:00,Kolkata,fever,gdelt,0,0.0221,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-30 00:00:00,Kolkata,fever,gdelt,0,0.0208,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-04 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-10 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-13 00:00:00,Kolkata,headache,gdelt,0,0.0101,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-19 00:00:00,Kolkata,fever,news_api,0,0.01,0,True
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-23 00:00:00,Kolkata,fever,gdelt,0,0.01,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-30 00:00:00,Kolkata,headache,news_api,0,0.0101,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-05 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-18 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-25 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-26 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-29 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata hospital sees uptick in emergency visits for headache,2026-04-29 00:00:00,Kolkata,headache,news_api,1,0.9895,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-06 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-19 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-26 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-27 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-30 00:00:00,Kolkata,fever,news_api,0,0.0105,0,True
+Kolkata hospital sees uptick in emergency visits for headache,2026-04-30 00:00:00,Kolkata,headache,news_api,1,0.9895,1,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-01 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-02 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-05 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-06 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-08 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-28 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-30 00:00:00,Kolkata,headache,news_api,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-10 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-11 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-14 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-15 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-17 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-10 00:00:00,Kolkata,fever,gdelt,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-11 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Kolkata,2026-04-14 00:00:00,Kolkata,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Kolkata this quarter,2026-04-15 00:00:00,Kolkata,fever,news_api,0,0.0133,0,False
+Kolkata council calls new zoning rule a 'headache' for developers,2026-04-17 00:00:00,Kolkata,headache,gdelt,0,0.0098,0,False

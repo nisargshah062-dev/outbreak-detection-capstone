@@ -1,0 +1,99 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-01,Chennai,fever,gdelt,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-06,Chennai,headache,gdelt,0,0.01,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-06,Chennai,fever,news_api,0,0.0112,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-08,Chennai,fever,gdelt,0,0.0112,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-11,Chennai,fever,news_api,0,0.009,0,True
+Schools in Chennai report increased absences linked to fever,2025-01-12,Chennai,fever,news_api,1,0.9889,1,False
+Chennai hospital sees uptick in emergency visits for body ache,2025-01-14,Chennai,body ache,news_api,1,0.9911,1,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-19,Chennai,fever,news_api,0,0.0112,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-20,Chennai,fever,gdelt,0,0.0112,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-22,Chennai,fever,gdelt,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-27,Chennai,headache,news_api,0,0.01,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-28,Chennai,fever,gdelt,0,0.009,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-29,Chennai,fever,news_api,0,0.009,0,True
+Schools in Chennai report increased absences linked to fever,2025-01-30,Chennai,fever,gdelt,1,0.9889,1,False
+Health officials in Chennai confirm rise in rash cases,2025-01-30,Chennai,rash,gdelt,1,0.9873,1,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-01 00:00:00,Chennai,fever,gdelt,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-06 00:00:00,Chennai,headache,gdelt,0,0.01,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-06 00:00:00,Chennai,fever,news_api,0,0.0112,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-08 00:00:00,Chennai,fever,gdelt,0,0.0112,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-11 00:00:00,Chennai,fever,news_api,0,0.009,0,True
+Schools in Chennai report increased absences linked to fever,2025-01-12 00:00:00,Chennai,fever,news_api,1,0.9889,1,False
+Chennai hospital sees uptick in emergency visits for body ache,2025-01-14 00:00:00,Chennai,body ache,news_api,1,0.9911,1,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-19 00:00:00,Chennai,fever,news_api,0,0.0112,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-20 00:00:00,Chennai,fever,gdelt,0,0.0112,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-22 00:00:00,Chennai,fever,gdelt,0,0.009,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-27 00:00:00,Chennai,headache,news_api,0,0.01,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-28 00:00:00,Chennai,fever,gdelt,0,0.009,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-29 00:00:00,Chennai,fever,news_api,0,0.009,0,True
+Schools in Chennai report increased absences linked to fever,2025-01-30 00:00:00,Chennai,fever,gdelt,1,0.9889,1,False
+Health officials in Chennai confirm rise in rash cases,2025-01-30 00:00:00,Chennai,rash,gdelt,1,0.9873,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-01 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-01 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-04 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-04 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-07 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-11 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-14 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-01 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-02 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-02 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-05 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-05 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-08 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-12 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-15 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-03 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-05 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-06 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-10 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-10 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-12 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-12 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-19 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-21 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-25 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-26 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-01 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-02 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-03 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-03 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-03 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-04 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-04 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-05 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-08 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-12 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-14 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-15 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-19 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-19 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-21 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-21 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-28 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-30 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-01 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-01 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-01 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-02 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-02 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-03 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-03 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-03 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-04 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-04 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-04 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-05 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-05 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-05 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-08 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-12 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-14 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-15 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-19 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-19 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2025-01-21 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2025-01-21 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-28 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2025-01-30 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False

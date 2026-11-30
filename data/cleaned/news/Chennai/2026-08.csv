@@ -1,0 +1,206 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-02,Chennai,fever,news_api,0,0.02,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-02 00:00:00,Chennai,fever,news_api,0,0.02,0,True
+గండాన్ని దాటిన చెన్నై లవ్ స్టోరీ,2026-08-01 00:00:00,Chennai,fever,gdelt,1,0.8584,1,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-03 00:00:00,Chennai,fever,news_api,0,0.02,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-02 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-03 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-01 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-03 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-04 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+ลืมอะไรไม่ลืม ! สาวปวดท้อง 96 วันหลังผ่ามดลูก รู้ต้นเหตุช็อก ! หมอลืมของสุดอันตรายไว้,2026-08-04 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+"The poorest 20 % in urban India see higher child mortality and disease prevalence than their rural counterparts , illustrating the limited access to healthcare",2026-08-03 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+గండాన్ని దాటిన చెన్నై లవ్ స్టోరీ,2026-08-01 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Chennai hospital sees uptick in emergency visits for nausea,2026-08-01 00:00:00,Chennai,nausea,news_api,1,0.9919,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-01 00:00:00,Chennai,vomiting,news_api,1,0.9888,1,False
+Health officials in Chennai confirm rise in body ache cases,2026-08-01 00:00:00,Chennai,body ache,news_api,1,0.9885,1,False
+Chennai hospital sees uptick in emergency visits for loss of appetite,2026-08-01 00:00:00,Chennai,loss of appetite,gdelt,1,0.9915,1,False
+Chennai hospital sees uptick in emergency visits for vomiting,2026-08-02 00:00:00,Chennai,vomiting,news_api,1,0.9922,1,False
+Schools in Chennai report increased absences linked to vomiting,2026-08-02 00:00:00,Chennai,vomiting,gdelt,1,0.9916,1,False
+Chennai hospital sees uptick in emergency visits for fever,2026-08-02 00:00:00,Chennai,fever,gdelt,1,0.9907,1,False
+Chennai clinics report surge in patients with rash,2026-08-02 00:00:00,Chennai,rash,gdelt,1,0.9912,1,False
+Chennai clinics report surge in patients with body ache,2026-08-03 00:00:00,Chennai,body ache,news_api,1,0.9908,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-03 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local health department monitoring cluster of body ache in Chennai,2026-08-03 00:00:00,Chennai,body ache,gdelt,1,0.9907,1,False
+Local health department monitoring cluster of body ache in Chennai,2026-08-04 00:00:00,Chennai,body ache,gdelt,1,0.9907,1,False
+Chennai clinics report surge in patients with nausea,2026-08-04 00:00:00,Chennai,nausea,gdelt,1,0.9911,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-04 00:00:00,Chennai,vomiting,gdelt,1,0.9888,1,False
+Chennai hospital sees uptick in emergency visits for muscle pain,2026-08-05 00:00:00,Chennai,muscle pain,news_api,1,0.9914,1,False
+Health officials in Chennai confirm rise in loss of appetite cases,2026-08-05 00:00:00,Chennai,loss of appetite,news_api,1,0.9892,1,False
+Schools in Chennai report increased absences linked to loss of appetite,2026-08-05 00:00:00,Chennai,loss of appetite,gdelt,1,0.9917,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-06 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-06 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-07 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-07 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-08 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-08 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-09 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-09 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-10 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-10 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-10 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-11 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-11 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-12 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-12 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-13 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-13 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-14 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-14 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-15 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-15 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-16 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-16 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-18 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-18 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-19 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-23 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-25 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-26 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-26 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-27 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-29 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai hospital sees uptick in emergency visits for body ache,2026-08-01 00:00:00,Chennai,body ache,gdelt,1,0.9913,1,False
+Schools in Chennai report increased absences linked to body ache,2026-08-01 00:00:00,Chennai,body ache,news_api,1,0.9914,1,False
+Local health department monitoring cluster of rash in Chennai,2026-08-02 00:00:00,Chennai,rash,news_api,1,0.9903,1,False
+Chennai clinics report surge in patients with headache,2026-08-02 00:00:00,Chennai,headache,news_api,1,0.9904,1,False
+Schools in Chennai report increased absences linked to fever,2026-08-03 00:00:00,Chennai,fever,gdelt,1,0.9897,1,False
+Schools in Chennai report increased absences linked to loss of appetite,2026-08-03 00:00:00,Chennai,loss of appetite,gdelt,1,0.9917,1,False
+Local health department monitoring cluster of nausea in Chennai,2026-08-03 00:00:00,Chennai,nausea,news_api,1,0.9895,1,False
+Schools in Chennai report increased absences linked to muscle pain,2026-08-04 00:00:00,Chennai,muscle pain,gdelt,1,0.9914,1,False
+Local health department monitoring cluster of vomiting in Chennai,2026-08-04 00:00:00,Chennai,vomiting,gdelt,1,0.9899,1,False
+Health officials in Chennai confirm rise in rash cases,2026-08-04 00:00:00,Chennai,rash,gdelt,1,0.9889,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-05 00:00:00,Chennai,vomiting,gdelt,1,0.9888,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-05 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Chennai clinics report surge in patients with nausea,2026-08-05 00:00:00,Chennai,nausea,gdelt,1,0.9911,1,False
+Local health department monitoring cluster of nausea in Chennai,2026-08-05 00:00:00,Chennai,nausea,news_api,1,0.9895,1,False
+Health officials in Chennai confirm rise in nausea cases,2026-08-06 00:00:00,Chennai,nausea,news_api,1,0.9884,1,False
+Health officials in Chennai confirm rise in muscle pain cases,2026-08-06 00:00:00,Chennai,muscle pain,news_api,1,0.9899,1,False
+Schools in Chennai report increased absences linked to rash,2026-08-06 00:00:00,Chennai,rash,news_api,1,0.9916,1,False
+Local health department monitoring cluster of body ache in Chennai,2026-08-07 00:00:00,Chennai,body ache,gdelt,1,0.9907,1,False
+Health officials in Chennai confirm rise in rash cases,2026-08-07 00:00:00,Chennai,rash,news_api,1,0.9889,1,False
+Chennai hospital sees uptick in emergency visits for headache,2026-08-07 00:00:00,Chennai,headache,news_api,1,0.9911,1,False
+Schools in Chennai report increased absences linked to vomiting,2026-08-07 00:00:00,Chennai,vomiting,news_api,1,0.9916,1,False
+Schools in Chennai report increased absences linked to rash,2026-08-07 00:00:00,Chennai,rash,gdelt,1,0.9916,1,False
+Chennai hospital sees uptick in emergency visits for body ache,2026-08-08 00:00:00,Chennai,body ache,gdelt,1,0.9913,1,False
+Schools in Chennai report increased absences linked to headache,2026-08-08 00:00:00,Chennai,headache,news_api,1,0.9909,1,False
+Chennai hospital sees uptick in emergency visits for headache,2026-08-08 00:00:00,Chennai,headache,news_api,1,0.9911,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-08 00:00:00,Chennai,vomiting,gdelt,1,0.9888,1,False
+Health officials in Chennai confirm rise in loss of appetite cases,2026-08-09 00:00:00,Chennai,loss of appetite,news_api,1,0.9892,1,False
+Chennai clinics report surge in patients with nausea,2026-08-09 00:00:00,Chennai,nausea,gdelt,1,0.9911,1,False
+Schools in Chennai report increased absences linked to headache,2026-08-09 00:00:00,Chennai,headache,news_api,1,0.9909,1,False
+Chennai hospital sees uptick in emergency visits for nausea,2026-08-10 00:00:00,Chennai,nausea,news_api,1,0.9919,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-10 00:00:00,Chennai,vomiting,news_api,1,0.9888,1,False
+Health officials in Chennai confirm rise in body ache cases,2026-08-10 00:00:00,Chennai,body ache,news_api,1,0.9885,1,False
+Chennai hospital sees uptick in emergency visits for loss of appetite,2026-08-10 00:00:00,Chennai,loss of appetite,gdelt,1,0.9915,1,False
+Chennai hospital sees uptick in emergency visits for vomiting,2026-08-11 00:00:00,Chennai,vomiting,news_api,1,0.9922,1,False
+Schools in Chennai report increased absences linked to vomiting,2026-08-11 00:00:00,Chennai,vomiting,gdelt,1,0.9916,1,False
+Chennai hospital sees uptick in emergency visits for fever,2026-08-11 00:00:00,Chennai,fever,gdelt,1,0.9907,1,False
+Chennai clinics report surge in patients with rash,2026-08-11 00:00:00,Chennai,rash,gdelt,1,0.9912,1,False
+Chennai clinics report surge in patients with body ache,2026-08-12 00:00:00,Chennai,body ache,news_api,1,0.9908,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-12 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local health department monitoring cluster of body ache in Chennai,2026-08-12 00:00:00,Chennai,body ache,gdelt,1,0.9907,1,False
+Local health department monitoring cluster of body ache in Chennai,2026-08-13 00:00:00,Chennai,body ache,gdelt,1,0.9907,1,False
+Chennai clinics report surge in patients with nausea,2026-08-13 00:00:00,Chennai,nausea,gdelt,1,0.9911,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-13 00:00:00,Chennai,vomiting,gdelt,1,0.9888,1,False
+Chennai hospital sees uptick in emergency visits for muscle pain,2026-08-14 00:00:00,Chennai,muscle pain,news_api,1,0.9914,1,False
+Health officials in Chennai confirm rise in loss of appetite cases,2026-08-14 00:00:00,Chennai,loss of appetite,news_api,1,0.9892,1,False
+Schools in Chennai report increased absences linked to loss of appetite,2026-08-14 00:00:00,Chennai,loss of appetite,gdelt,1,0.9917,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-15 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-16 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-16 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-17 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-17 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-18 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-19 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-19 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-19 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-20 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-20 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-21 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-21 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-22 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-22 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-23 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-23 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-24 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-24 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-25 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-27 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-27 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-28 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+ลืมอะไรไม่ลืม ! สาวปวดท้อง 96 วันหลังผ่ามดลูก รู้ต้นเหตุช็อก ! หมอลืมของสุดอันตรายไว้,2026-08-04 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+"The poorest 20 % in urban India see higher child mortality and disease prevalence than their rural counterparts , illustrating the limited access to healthcare",2026-08-03 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+గండాన్ని దాటిన చెన్నై లవ్ స్టోరీ,2026-08-01 00:00:00,Chennai,fever,gdelt,1,0.9035,1,False
+Chennai hospital sees uptick in emergency visits for body ache,2026-08-01 00:00:00,Chennai,body ache,gdelt,1,0.9913,1,False
+Schools in Chennai report increased absences linked to body ache,2026-08-01 00:00:00,Chennai,body ache,news_api,1,0.9914,1,False
+Local health department monitoring cluster of rash in Chennai,2026-08-02 00:00:00,Chennai,rash,news_api,1,0.9903,1,False
+Chennai clinics report surge in patients with headache,2026-08-02 00:00:00,Chennai,headache,news_api,1,0.9904,1,False
+Schools in Chennai report increased absences linked to fever,2026-08-03 00:00:00,Chennai,fever,gdelt,1,0.9897,1,False
+Schools in Chennai report increased absences linked to loss of appetite,2026-08-03 00:00:00,Chennai,loss of appetite,gdelt,1,0.9917,1,False
+Local health department monitoring cluster of nausea in Chennai,2026-08-03 00:00:00,Chennai,nausea,news_api,1,0.9895,1,False
+Schools in Chennai report increased absences linked to muscle pain,2026-08-04 00:00:00,Chennai,muscle pain,gdelt,1,0.9914,1,False
+Local health department monitoring cluster of vomiting in Chennai,2026-08-04 00:00:00,Chennai,vomiting,gdelt,1,0.9899,1,False
+Health officials in Chennai confirm rise in rash cases,2026-08-04 00:00:00,Chennai,rash,gdelt,1,0.9889,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-05 00:00:00,Chennai,vomiting,gdelt,1,0.9888,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-05 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Chennai clinics report surge in patients with nausea,2026-08-05 00:00:00,Chennai,nausea,gdelt,1,0.9911,1,False
+Local health department monitoring cluster of nausea in Chennai,2026-08-05 00:00:00,Chennai,nausea,news_api,1,0.9895,1,False
+Health officials in Chennai confirm rise in nausea cases,2026-08-06 00:00:00,Chennai,nausea,news_api,1,0.9884,1,False
+Health officials in Chennai confirm rise in muscle pain cases,2026-08-06 00:00:00,Chennai,muscle pain,news_api,1,0.9899,1,False
+Schools in Chennai report increased absences linked to rash,2026-08-06 00:00:00,Chennai,rash,news_api,1,0.9916,1,False
+Local health department monitoring cluster of body ache in Chennai,2026-08-07 00:00:00,Chennai,body ache,gdelt,1,0.9907,1,False
+Health officials in Chennai confirm rise in rash cases,2026-08-07 00:00:00,Chennai,rash,news_api,1,0.9889,1,False
+Chennai hospital sees uptick in emergency visits for headache,2026-08-07 00:00:00,Chennai,headache,news_api,1,0.9911,1,False
+Schools in Chennai report increased absences linked to vomiting,2026-08-07 00:00:00,Chennai,vomiting,news_api,1,0.9916,1,False
+Schools in Chennai report increased absences linked to rash,2026-08-07 00:00:00,Chennai,rash,gdelt,1,0.9916,1,False
+Chennai hospital sees uptick in emergency visits for body ache,2026-08-08 00:00:00,Chennai,body ache,gdelt,1,0.9913,1,False
+Schools in Chennai report increased absences linked to headache,2026-08-08 00:00:00,Chennai,headache,news_api,1,0.9909,1,False
+Chennai hospital sees uptick in emergency visits for headache,2026-08-08 00:00:00,Chennai,headache,news_api,1,0.9911,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-08 00:00:00,Chennai,vomiting,gdelt,1,0.9888,1,False
+Health officials in Chennai confirm rise in loss of appetite cases,2026-08-09 00:00:00,Chennai,loss of appetite,news_api,1,0.9892,1,False
+Chennai clinics report surge in patients with nausea,2026-08-09 00:00:00,Chennai,nausea,gdelt,1,0.9911,1,False
+Schools in Chennai report increased absences linked to headache,2026-08-09 00:00:00,Chennai,headache,news_api,1,0.9909,1,False
+Chennai hospital sees uptick in emergency visits for nausea,2026-08-10 00:00:00,Chennai,nausea,news_api,1,0.9919,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-10 00:00:00,Chennai,vomiting,news_api,1,0.9888,1,False
+Health officials in Chennai confirm rise in body ache cases,2026-08-10 00:00:00,Chennai,body ache,news_api,1,0.9885,1,False
+Chennai hospital sees uptick in emergency visits for loss of appetite,2026-08-10 00:00:00,Chennai,loss of appetite,gdelt,1,0.9915,1,False
+Chennai hospital sees uptick in emergency visits for vomiting,2026-08-11 00:00:00,Chennai,vomiting,news_api,1,0.9922,1,False
+Schools in Chennai report increased absences linked to vomiting,2026-08-11 00:00:00,Chennai,vomiting,gdelt,1,0.9916,1,False
+Chennai hospital sees uptick in emergency visits for fever,2026-08-11 00:00:00,Chennai,fever,gdelt,1,0.9907,1,False
+Chennai clinics report surge in patients with rash,2026-08-11 00:00:00,Chennai,rash,gdelt,1,0.9912,1,False
+Chennai clinics report surge in patients with body ache,2026-08-12 00:00:00,Chennai,body ache,news_api,1,0.9908,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-12 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local health department monitoring cluster of body ache in Chennai,2026-08-12 00:00:00,Chennai,body ache,gdelt,1,0.9907,1,False
+Local health department monitoring cluster of body ache in Chennai,2026-08-13 00:00:00,Chennai,body ache,gdelt,1,0.9907,1,False
+Chennai clinics report surge in patients with nausea,2026-08-13 00:00:00,Chennai,nausea,gdelt,1,0.9911,1,False
+Health officials in Chennai confirm rise in vomiting cases,2026-08-13 00:00:00,Chennai,vomiting,gdelt,1,0.9888,1,False
+Chennai hospital sees uptick in emergency visits for muscle pain,2026-08-14 00:00:00,Chennai,muscle pain,news_api,1,0.9914,1,False
+Health officials in Chennai confirm rise in loss of appetite cases,2026-08-14 00:00:00,Chennai,loss of appetite,news_api,1,0.9892,1,False
+Schools in Chennai report increased absences linked to loss of appetite,2026-08-14 00:00:00,Chennai,loss of appetite,gdelt,1,0.9917,1,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-15 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-15 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-16 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-16 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-17 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-17 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-18 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-18 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-19 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-19 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-19 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-20 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-20 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-21 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-21 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-22 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-22 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-23 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-23 00:00:00,Chennai,fever,news_api,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-24 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-24 00:00:00,Chennai,fever,gdelt,0,0.0093,0,True
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-25 00:00:00,Chennai,headache,news_api,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-25 00:00:00,Chennai,fever,news_api,0,0.0093,0,True
+Housing market 'fever' cools slightly in Chennai this quarter,2026-08-27 00:00:00,Chennai,fever,gdelt,0,0.0105,0,False
+Chennai council calls new zoning rule a 'headache' for developers,2026-08-27 00:00:00,Chennai,headache,gdelt,0,0.0087,0,False
+Local team's 'fever pitch' finish stuns fans in Chennai,2026-08-28 00:00:00,Chennai,fever,news_api,0,0.0093,0,True

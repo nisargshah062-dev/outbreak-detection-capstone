@@ -1,0 +1,113 @@
+{
+  "514": {
+    "predicted_class": "No outbreak",
+    "explanation": [
+      {
+        "feature": "relevant_post_count_ewma_dev <= -0.29",
+        "weight": 0.134545313932355
+      },
+      {
+        "feature": "search_index_roc7 <= -0.37",
+        "weight": 0.12269614825112886
+      },
+      {
+        "feature": "search_index_ewma_dev <= -0.40",
+        "weight": 0.09333046939964286
+      },
+      {
+        "feature": "relevant_news_count_ewma_dev <= -0.16",
+        "weight": 0.07457226054180727
+      },
+      {
+        "feature": "-0.73 < dai <= -0.03",
+        "weight": 0.06485647860719487
+      },
+      {
+        "feature": "-0.55 < search_index <= -0.37",
+        "weight": 0.0640475021497817
+      },
+      {
+        "feature": "relevant_news_count <= -0.41",
+        "weight": -0.039453832223321404
+      },
+      {
+        "feature": "-0.72 < spatial_search_index <= -0.36",
+        "weight": -0.03814001333828848
+      }
+    ]
+  },
+  "1571": {
+    "predicted_class": "No outbreak",
+    "explanation": [
+      {
+        "feature": "-0.13 < relevant_post_count_ewma_dev <= 0.27",
+        "weight": -0.06231633129713982
+      },
+      {
+        "feature": "-0.55 < search_index <= -0.37",
+        "weight": 0.059236646605970736
+      },
+      {
+        "feature": "-0.73 < dai <= -0.03",
+        "weight": 0.05587562109568716
+      },
+      {
+        "feature": "spatial_search_index > 0.45",
+        "weight": 0.052375563240969036
+      },
+      {
+        "feature": "-0.37 < search_index_roc7 <= 0.02",
+        "weight": 0.0442395831026709
+      },
+      {
+        "feature": "-0.03 < relevant_news_count_ewma_dev <= -0.00",
+        "weight": -0.04371400703956401
+      },
+      {
+        "feature": "relevant_news_count <= -0.41",
+        "weight": -0.03506787017732645
+      },
+      {
+        "feature": "relevant_post_count <= -0.53",
+        "weight": -0.031619322166979436
+      }
+    ]
+  },
+  "3471": {
+    "predicted_class": "Influenza",
+    "explanation": [
+      {
+        "feature": "dai > 0.76",
+        "weight": 0.0815381003967284
+      },
+      {
+        "feature": "search_index > -0.07",
+        "weight": 0.07368015178128269
+      },
+      {
+        "feature": "search_index_ewma_dev > 0.40",
+        "weight": 0.05650436734941709
+      },
+      {
+        "feature": "search_index_roc7 > 0.44",
+        "weight": 0.05124360631608888
+      },
+      {
+        "feature": "search_index_zscore > 0.77",
+        "weight": 0.044377162083130355
+      },
+      {
+        "feature": "relevant_post_count_ewma_dev > 0.27",
+        "weight": 0.03552874647555678
+      },
+      {
+        "feature": "relevant_post_count > -0.07",
+        "weight": -0.0229555460648887
+      },
+      {
+        "feature": "-0.36 < spatial_search_index <= 0.45",
+        "weight": -0.019457868775232652
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+"Why are flu cases rising during the monsoon ? AIIMS doctor outlines symptoms and preventive measures , Delhi News in Hindi",2026-08-01,Delhi,influenza,gdelt,1,0.9138,1,False
+"Why are flu cases rising during the monsoon ? AIIMS doctor outlines symptoms and preventive measures , Delhi News in Hindi",2026-08-01 00:00:00,Delhi,influenza,gdelt,1,0.9138,1,False
+"Skit on Ram temple hurt Hindu sentiments : BJP , VHP ; Pappu Yadav says protested to  protect Sanatan  ",2026-08-02 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+Typhoid Outbreak Alert ? Doctors Reveal Why Cases Are Rising This Monsoon,2026-08-02 00:00:00,Delhi,dengue,gdelt,1,0.9662,1,False
+Food Storage Tips ; Monsoon Dairy Bakery Vegetables Fungal Prevention Tricks,2026-08-02 00:00:00,Delhi,dengue,gdelt,1,0.8986,1,False
+"Why are flu cases rising during the monsoon ? AIIMS doctor outlines symptoms and preventive measures , Delhi News in Hindi",2026-08-01 00:00:00,Delhi,influenza,gdelt,1,0.953,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-02 00:00:00,Delhi,fever,news_api,0,0.0125,0,False
+"Skit on Ram temple hurt Hindu sentiments : BJP , VHP ; Pappu Yadav says protested to  protect Sanatan  ",2026-08-02 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Typhoid Outbreak Alert ? Doctors Reveal Why Cases Are Rising This Monsoon,2026-08-02 00:00:00,Delhi,dengue,gdelt,1,0.9687,1,False
+Food Storage Tips ; Monsoon Dairy Bakery Vegetables Fungal Prevention Tricks,2026-08-02 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"Why are flu cases rising during the monsoon ? AIIMS doctor outlines symptoms and preventive measures , Delhi News in Hindi",2026-08-01 00:00:00,Delhi,influenza,gdelt,1,0.9542,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-08-03 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+"Insurance company ordered to pay Rs 26 , 882 for wrongly rejecting dengue claim",2026-08-04 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+"India Dengue Season Is Getting Longer , and Kids Are Most at Risk",2026-08-03 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Decoding Monsoon : Why Mosquitoes Explode After Every Rain Shower,2026-08-03 00:00:00,Delhi,dengue,gdelt,1,0.9035,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-08-04 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+"The poorest 20 % in urban India see higher child mortality and disease prevalence than their rural counterparts , illustrating the limited access to healthcare",2026-08-03 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+40℃只是开始 ? 极端高温席卷全球 科学家警告 : 气候灾难或将失控,2026-08-03 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"India Dengue Season Is Getting Longer , and Kids Are Most at Risk",2026-08-03 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+How scientist PM Bhargava made school curricula innovative to cultivate a scientific temper in India,2026-08-03 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+  She has brought pride and honour to Kota : Om Birla hails CWG gold medallist Arundhati Choudhary,2026-08-02 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Fever pitch : How Kota Arundhati punched her way to gold at CWG | Jaipur News,2026-08-02 00:00:00,Delhi,fever,gdelt,1,0.15,0,True
+Om Birla Hails CWG Gold Medallist Arundhati Choudhary,2026-08-02 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Who funded Abhijeet Dipke foreign education ? ,2026-08-02 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Typhoid Outbreak Alert ? Doctors Reveal Why Cases Are Rising This Monsoon,2026-08-02 00:00:00,Delhi,fever,gdelt,1,0.9687,1,False
+  प्रधानमंत्री  की स्पीच से बना Cult Song ... अमिताभ बच्चन की मस्ती और किशोर कुमार की आवाज ने कर दिया अमर - amitabh bachchan my name is anthony gonsalves song sung by kishore kumar based on united kingdom pm speech,2026-08-02 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Why Did Varun Yadav Break Down On Lock Upp 2 ? Farah Khan , Huma Qureshi Call Him Out",2026-08-01 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+I think PM Modi ji will post another video tonight : CJP Abhijeet Dipke,2026-08-01 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+"Why are flu cases rising during the monsoon ? AIIMS doctor outlines symptoms and preventive measures , Delhi News in Hindi",2026-08-01 00:00:00,Delhi,fever,gdelt,1,0.9542,1,False
+"आंदोलन के बाद छत्रपति संभाजीनगर लौटे CJP प्रमुख अभिजीत दीपके की तबीयत बिगड़ी , डॉक्टरों ने दी आराम की सलाह",2026-08-01 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+BSF Constable Back From Congo Isolated at RML Over Suspected Ebola,2026-08-01 00:00:00,Delhi,fever,gdelt,1,0.9035,1,False
+Decoding Monsoon : Why Mosquitoes Explode After Every Rain Shower,2026-08-03 00:00:00,Delhi,malaria,gdelt,1,0.9035,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-02 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi hospital sees uptick in emergency visits for fever,2026-08-02 00:00:00,Delhi,fever,news_api,1,0.9903,1,False
+Delhi clinics report surge in patients with nausea,2026-08-03 00:00:00,Delhi,nausea,news_api,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-08-03 00:00:00,Delhi,loss of appetite,news_api,1,0.9912,1,False
+Delhi clinics report surge in patients with headache,2026-08-06 00:00:00,Delhi,headache,news_api,1,0.9901,1,False
+Health officials in Delhi confirm rise in chills cases,2026-08-09 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-09 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi clinics report surge in patients with shortness of breath,2026-08-10 00:00:00,Delhi,shortness of breath,gdelt,1,0.99,1,False
+Local health department monitoring cluster of chills in Delhi,2026-08-11 00:00:00,Delhi,chills,gdelt,1,0.9892,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-08-11 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Delhi clinics report surge in patients with fever,2026-08-11 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-12 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local health department monitoring cluster of fever in Delhi,2026-08-13 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Local health department monitoring cluster of fever in Delhi,2026-08-14 00:00:00,Delhi,fever,gdelt,1,0.9873,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2026-08-14 00:00:00,Delhi,sore throat,news_api,1,0.991,1,False
+Local health department monitoring cluster of fever in Delhi,2026-08-15 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Health officials in Delhi confirm rise in fever cases,2026-08-16 00:00:00,Delhi,fever,gdelt,1,0.9872,1,False
+Health officials in Delhi confirm rise in chills cases,2026-08-17 00:00:00,Delhi,chills,news_api,1,0.9875,1,False
+Delhi clinics report surge in patients with cough,2026-08-17 00:00:00,Delhi,cough,gdelt,1,0.9912,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-08-17 00:00:00,Delhi,fatigue,gdelt,1,0.9914,1,False
+Local health department monitoring cluster of cough in Delhi,2026-08-18 00:00:00,Delhi,cough,news_api,1,0.9883,1,False
+Health officials in Delhi confirm rise in headache cases,2026-08-18 00:00:00,Delhi,headache,news_api,1,0.9882,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-19 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local health department monitoring cluster of cough in Delhi,2026-08-19 00:00:00,Delhi,cough,gdelt,1,0.9883,1,False
+Health officials in Delhi confirm rise in chills cases,2026-08-19 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Schools in Delhi report increased absences linked to fatigue,2026-08-20 00:00:00,Delhi,fatigue,news_api,1,0.9907,1,False
+Schools in Delhi report increased absences linked to shortness of breath,2026-08-20 00:00:00,Delhi,shortness of breath,gdelt,1,0.9902,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-08-21 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Health officials in Delhi confirm rise in fatigue cases,2026-08-21 00:00:00,Delhi,fatigue,gdelt,1,0.988,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-21 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi clinics report surge in patients with fever,2026-08-22 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-08-22 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Health officials in Delhi confirm rise in cough cases,2026-08-22 00:00:00,Delhi,cough,news_api,1,0.9884,1,False
+Local health department monitoring cluster of shortness of breath in Delhi,2026-08-23 00:00:00,Delhi,shortness of breath,news_api,1,0.9881,1,False
+Delhi clinics report surge in patients with sore throat,2026-08-23 00:00:00,Delhi,sore throat,news_api,1,0.9905,1,False
+Schools in Delhi report increased absences linked to headache,2026-08-23 00:00:00,Delhi,headache,news_api,1,0.9897,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-24 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-08-24 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-25 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-25 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-08-25 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-26 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-08-26 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-27 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-28 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-28 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-29 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-29 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-08-30 00:00:00,Delhi,headache,news_api,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-30 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-30 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-31 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-31 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Delhi council calls new zoning rule a 'headache' for developers,2026-08-31 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-02 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Health officials in Delhi confirm rise in fever cases,2026-08-07 00:00:00,Delhi,fever,news_api,1,0.9872,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-11 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi hospital sees uptick in emergency visits for fever,2026-08-11 00:00:00,Delhi,fever,news_api,1,0.9903,1,False
+Delhi clinics report surge in patients with nausea,2026-08-12 00:00:00,Delhi,nausea,news_api,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-08-12 00:00:00,Delhi,loss of appetite,news_api,1,0.9912,1,False
+Delhi clinics report surge in patients with headache,2026-08-15 00:00:00,Delhi,headache,news_api,1,0.9901,1,False
+Health officials in Delhi confirm rise in chills cases,2026-08-18 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-18 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi clinics report surge in patients with shortness of breath,2026-08-19 00:00:00,Delhi,shortness of breath,gdelt,1,0.99,1,False
+Local health department monitoring cluster of chills in Delhi,2026-08-20 00:00:00,Delhi,chills,gdelt,1,0.9892,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-08-20 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Delhi clinics report surge in patients with fever,2026-08-20 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-21 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local health department monitoring cluster of fever in Delhi,2026-08-22 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Local health department monitoring cluster of fever in Delhi,2026-08-23 00:00:00,Delhi,fever,gdelt,1,0.9873,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2026-08-23 00:00:00,Delhi,sore throat,news_api,1,0.991,1,False
+Local health department monitoring cluster of fever in Delhi,2026-08-24 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Health officials in Delhi confirm rise in fever cases,2026-08-25 00:00:00,Delhi,fever,gdelt,1,0.9872,1,False
+Health officials in Delhi confirm rise in chills cases,2026-08-26 00:00:00,Delhi,chills,news_api,1,0.9875,1,False
+Delhi clinics report surge in patients with cough,2026-08-26 00:00:00,Delhi,cough,gdelt,1,0.9912,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-08-26 00:00:00,Delhi,fatigue,gdelt,1,0.9914,1,False
+Local health department monitoring cluster of cough in Delhi,2026-08-27 00:00:00,Delhi,cough,news_api,1,0.9883,1,False
+Health officials in Delhi confirm rise in headache cases,2026-08-27 00:00:00,Delhi,headache,news_api,1,0.9882,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-28 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local health department monitoring cluster of cough in Delhi,2026-08-28 00:00:00,Delhi,cough,gdelt,1,0.9883,1,False
+Health officials in Delhi confirm rise in chills cases,2026-08-28 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Schools in Delhi report increased absences linked to fatigue,2026-08-29 00:00:00,Delhi,fatigue,news_api,1,0.9907,1,False
+Schools in Delhi report increased absences linked to shortness of breath,2026-08-29 00:00:00,Delhi,shortness of breath,gdelt,1,0.9902,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-08-30 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Health officials in Delhi confirm rise in fatigue cases,2026-08-30 00:00:00,Delhi,fatigue,gdelt,1,0.988,1,False
+Delhi clinics report surge in patients with fever,2026-08-31 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Health officials in Delhi confirm rise in cough cases,2026-08-31 00:00:00,Delhi,cough,news_api,1,0.9884,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-02 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Health officials in Delhi confirm rise in fever cases,2026-08-07 00:00:00,Delhi,fever,news_api,1,0.9872,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-11 00:00:00,Delhi,fever,news_api,0,0.0104,0,False
+Delhi hospital sees uptick in emergency visits for fever,2026-08-11 00:00:00,Delhi,fever,news_api,1,0.9903,1,False
+Delhi clinics report surge in patients with nausea,2026-08-12 00:00:00,Delhi,nausea,news_api,1,0.9908,1,False
+Delhi hospital sees uptick in emergency visits for loss of appetite,2026-08-12 00:00:00,Delhi,loss of appetite,news_api,1,0.9912,1,False
+Delhi clinics report surge in patients with headache,2026-08-15 00:00:00,Delhi,headache,news_api,1,0.9901,1,False
+Health officials in Delhi confirm rise in chills cases,2026-08-18 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-18 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Delhi clinics report surge in patients with shortness of breath,2026-08-19 00:00:00,Delhi,shortness of breath,gdelt,1,0.99,1,False
+Local health department monitoring cluster of chills in Delhi,2026-08-20 00:00:00,Delhi,chills,gdelt,1,0.9892,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-08-20 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Delhi clinics report surge in patients with fever,2026-08-20 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-21 00:00:00,Delhi,fever,news_api,0,0.0097,0,True
+Local health department monitoring cluster of fever in Delhi,2026-08-22 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Local health department monitoring cluster of fever in Delhi,2026-08-23 00:00:00,Delhi,fever,gdelt,1,0.9873,1,False
+Delhi hospital sees uptick in emergency visits for sore throat,2026-08-23 00:00:00,Delhi,sore throat,news_api,1,0.991,1,False
+Local health department monitoring cluster of fever in Delhi,2026-08-24 00:00:00,Delhi,fever,news_api,1,0.9873,1,False
+Health officials in Delhi confirm rise in fever cases,2026-08-25 00:00:00,Delhi,fever,gdelt,1,0.9872,1,False
+Health officials in Delhi confirm rise in chills cases,2026-08-26 00:00:00,Delhi,chills,news_api,1,0.9875,1,False
+Delhi clinics report surge in patients with cough,2026-08-26 00:00:00,Delhi,cough,gdelt,1,0.9912,1,False
+Delhi hospital sees uptick in emergency visits for fatigue,2026-08-26 00:00:00,Delhi,fatigue,gdelt,1,0.9914,1,False
+Local health department monitoring cluster of cough in Delhi,2026-08-27 00:00:00,Delhi,cough,news_api,1,0.9883,1,False
+Health officials in Delhi confirm rise in headache cases,2026-08-27 00:00:00,Delhi,headache,news_api,1,0.9882,1,False
+Local team's 'fever pitch' finish stuns fans in Delhi,2026-08-28 00:00:00,Delhi,fever,gdelt,0,0.0097,0,True
+Local health department monitoring cluster of cough in Delhi,2026-08-28 00:00:00,Delhi,cough,gdelt,1,0.9883,1,False
+Health officials in Delhi confirm rise in chills cases,2026-08-28 00:00:00,Delhi,chills,gdelt,1,0.9875,1,False
+Schools in Delhi report increased absences linked to fatigue,2026-08-29 00:00:00,Delhi,fatigue,news_api,1,0.9907,1,False
+Schools in Delhi report increased absences linked to shortness of breath,2026-08-29 00:00:00,Delhi,shortness of breath,gdelt,1,0.9902,1,False
+Local health department monitoring cluster of sore throat in Delhi,2026-08-30 00:00:00,Delhi,sore throat,news_api,1,0.9879,1,False
+Health officials in Delhi confirm rise in fatigue cases,2026-08-30 00:00:00,Delhi,fatigue,gdelt,1,0.988,1,False
+Housing market 'fever' cools slightly in Delhi this quarter,2026-08-30 00:00:00,Delhi,fever,gdelt,0,0.0104,0,False
+Delhi clinics report surge in patients with fever,2026-08-31 00:00:00,Delhi,fever,news_api,1,0.9892,1,False
+Delhi council calls new zoning rule a 'headache' for developers,2026-08-31 00:00:00,Delhi,headache,gdelt,0,0.0093,0,False
+Health officials in Delhi confirm rise in cough cases,2026-08-31 00:00:00,Delhi,cough,news_api,1,0.9884,1,False

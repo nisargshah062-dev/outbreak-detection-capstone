@@ -1,0 +1,586 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local health department monitoring cluster of sore throat in Mumbai,2025-09-06,Mumbai,sore throat,gdelt,1,0.9355,1,False
+Mumbai clinics report surge in patients with rash,2025-09-12,Mumbai,rash,gdelt,1,0.9336,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-13,Mumbai,rash,news_api,1,0.9394,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-14,Mumbai,rash,gdelt,1,0.9381,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2025-09-15,Mumbai,vomiting,gdelt,1,0.9396,1,False
+Health officials in Mumbai confirm rise in headache cases,2025-09-16,Mumbai,headache,news_api,1,0.9164,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-17,Mumbai,muscle pain,gdelt,1,0.9317,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-18,Mumbai,headache,news_api,1,0.9322,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-18,Mumbai,muscle pain,gdelt,1,0.9367,1,False
+Mumbai clinics report surge in patients with headache,2025-09-19,Mumbai,headache,gdelt,1,0.9287,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-19,Mumbai,body ache,gdelt,1,0.9321,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-20,Mumbai,rash,gdelt,1,0.9327,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-20,Mumbai,body ache,news_api,1,0.9386,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-21,Mumbai,nausea,news_api,1,0.9413,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-21,Mumbai,headache,gdelt,1,0.9349,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-22,Mumbai,body ache,gdelt,1,0.9371,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-23,Mumbai,vomiting,news_api,1,0.9328,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-23,Mumbai,body ache,news_api,1,0.9229,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-24,Mumbai,loss of appetite,gdelt,1,0.9335,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-24,Mumbai,nausea,gdelt,1,0.9343,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-24,Mumbai,muscle pain,gdelt,1,0.9382,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-24,Mumbai,fever,news_api,1,0.9227,1,False
+Health officials in Mumbai confirm rise in rash cases,2025-09-25,Mumbai,rash,news_api,1,0.9217,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-25,Mumbai,muscle pain,gdelt,1,0.9317,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-26,Mumbai,loss of appetite,gdelt,1,0.9201,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-26,Mumbai,vomiting,news_api,1,0.9219,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-26,Mumbai,loss of appetite,news_api,1,0.938,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-27,Mumbai,loss of appetite,gdelt,1,0.9317,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-28,Mumbai,nausea,gdelt,1,0.922,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-29,Mumbai,fever,news_api,1,0.9068,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-29,Mumbai,fever,news_api,1,0.9211,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-29,Mumbai,vomiting,gdelt,1,0.9383,1,False
+Mumbai clinics report surge in patients with fever,2025-09-07 00:00:00,Mumbai,fever,gdelt,1,0.9182,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-13 00:00:00,Mumbai,nausea,news_api,1,0.9355,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-14 00:00:00,Mumbai,nausea,news_api,1,0.92,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-15 00:00:00,Mumbai,muscle pain,gdelt,1,0.939,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-16 00:00:00,Mumbai,fever,news_api,1,0.9215,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-17 00:00:00,Mumbai,vomiting,news_api,1,0.9331,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-17 00:00:00,Mumbai,headache,gdelt,1,0.9344,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-17 00:00:00,Mumbai,fever,news_api,1,0.9204,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-18 00:00:00,Mumbai,vomiting,gdelt,1,0.9355,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-18 00:00:00,Mumbai,loss of appetite,news_api,1,0.9314,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-19 00:00:00,Mumbai,loss of appetite,news_api,1,0.939,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-19 00:00:00,Mumbai,muscle pain,news_api,1,0.9363,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-19 00:00:00,Mumbai,nausea,gdelt,1,0.9347,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-20 00:00:00,Mumbai,muscle pain,news_api,1,0.9218,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-21 00:00:00,Mumbai,rash,gdelt,1,0.941,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-22 00:00:00,Mumbai,loss of appetite,news_api,1,0.9308,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-23 00:00:00,Mumbai,fever,news_api,1,0.9056,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-25 00:00:00,Mumbai,fever,news_api,1,0.9249,1,False
+Health officials in Mumbai confirm rise in rash cases,2025-09-25 00:00:00,Mumbai,rash,gdelt,1,0.9202,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-26 00:00:00,Mumbai,rash,news_api,1,0.9368,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-26 00:00:00,Mumbai,body ache,news_api,1,0.9386,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-26 00:00:00,Mumbai,vomiting,gdelt,1,0.9352,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2025-09-27 00:00:00,Mumbai,vomiting,news_api,1,0.9407,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-27 00:00:00,Mumbai,muscle pain,news_api,1,0.9354,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-28 00:00:00,Mumbai,body ache,news_api,1,0.9215,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-28 00:00:00,Mumbai,headache,gdelt,1,0.9303,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-28 00:00:00,Mumbai,loss of appetite,news_api,1,0.9325,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-29 00:00:00,Mumbai,nausea,gdelt,1,0.9391,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-30 00:00:00,Mumbai,rash,news_api,1,0.9369,1,False
+Schools in Mumbai report increased absences linked to body ache,2025-09-30 00:00:00,Mumbai,body ache,news_api,1,0.9351,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-30 00:00:00,Mumbai,body ache,news_api,1,0.9338,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-30 00:00:00,Mumbai,vomiting,news_api,1,0.92,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-07 00:00:00,Mumbai,muscle pain,gdelt,1,0.9338,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-13 00:00:00,Mumbai,body ache,news_api,1,0.9369,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-14 00:00:00,Mumbai,fever,news_api,1,0.9063,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-15 00:00:00,Mumbai,muscle pain,gdelt,1,0.9382,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-16 00:00:00,Mumbai,rash,news_api,1,0.9407,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-17 00:00:00,Mumbai,vomiting,news_api,1,0.9314,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-17 00:00:00,Mumbai,headache,gdelt,1,0.9342,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-17 00:00:00,Mumbai,fever,news_api,1,0.9164,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-18 00:00:00,Mumbai,vomiting,gdelt,1,0.9306,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-18 00:00:00,Mumbai,loss of appetite,news_api,1,0.9377,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-19 00:00:00,Mumbai,nausea,news_api,1,0.931,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-19 00:00:00,Mumbai,body ache,news_api,1,0.9276,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-20 00:00:00,Mumbai,muscle pain,news_api,1,0.9163,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-22 00:00:00,Mumbai,loss of appetite,news_api,1,0.9326,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-22 00:00:00,Mumbai,muscle pain,gdelt,1,0.9357,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2025-09-23 00:00:00,Mumbai,vomiting,gdelt,1,0.9388,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-24 00:00:00,Mumbai,rash,news_api,1,0.9386,1,False
+Health officials in Mumbai confirm rise in rash cases,2025-09-24 00:00:00,Mumbai,rash,gdelt,1,0.9183,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-24 00:00:00,Mumbai,body ache,gdelt,1,0.9378,1,False
+Mumbai clinics report surge in patients with headache,2025-09-25 00:00:00,Mumbai,headache,gdelt,1,0.9263,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-25 00:00:00,Mumbai,fever,news_api,1,0.9246,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-25 00:00:00,Mumbai,nausea,gdelt,1,0.9409,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2025-09-26 00:00:00,Mumbai,nausea,gdelt,1,0.9388,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-26 00:00:00,Mumbai,body ache,news_api,1,0.9216,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-26 00:00:00,Mumbai,rash,news_api,1,0.9321,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-27 00:00:00,Mumbai,fever,news_api,1,0.9221,1,False
+Mumbai clinics report surge in patients with fever,2025-09-28 00:00:00,Mumbai,fever,gdelt,1,0.9163,1,False
+Mumbai clinics report surge in patients with rash,2025-09-29 00:00:00,Mumbai,rash,news_api,1,0.9318,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-29 00:00:00,Mumbai,vomiting,gdelt,1,0.9384,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-29 00:00:00,Mumbai,loss of appetite,news_api,1,0.9223,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-30 00:00:00,Mumbai,muscle pain,gdelt,1,0.9319,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-30 00:00:00,Mumbai,nausea,gdelt,1,0.921,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2025-09-07 00:00:00,Mumbai,sore throat,gdelt,1,0.9383,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-13 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9332,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-14 00:00:00,Mumbai,body ache,news_api,1,0.9398,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-16 00:00:00,Mumbai,headache,news_api,1,0.9323,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-16 00:00:00,Mumbai,vomiting,gdelt,1,0.9184,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-17 00:00:00,Mumbai,rash,news_api,1,0.9354,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-17 00:00:00,Mumbai,nausea,news_api,1,0.9208,1,False
+Mumbai clinics report surge in patients with headache,2025-09-19 00:00:00,Mumbai,headache,gdelt,1,0.9298,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-19 00:00:00,Mumbai,vomiting,gdelt,1,0.9368,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-19 00:00:00,Mumbai,rash,gdelt,1,0.9387,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-20 00:00:00,Mumbai,loss of appetite,news_api,1,0.9193,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-21 00:00:00,Mumbai,body ache,gdelt,1,0.9378,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-22 00:00:00,Mumbai,fever,gdelt,1,0.9238,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-22 00:00:00,Mumbai,headache,gdelt,1,0.9341,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-22 00:00:00,Mumbai,rash,news_api,1,0.9421,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-23 00:00:00,Mumbai,fever,news_api,1,0.9264,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-23 00:00:00,Mumbai,vomiting,news_api,1,0.9356,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-23 00:00:00,Mumbai,muscle pain,gdelt,1,0.924,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-24 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9347,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-24 00:00:00,Mumbai,nausea,news_api,1,0.9369,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-24 00:00:00,Mumbai,nausea,news_api,1,0.9356,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-25 00:00:00,Mumbai,muscle pain,gdelt,1,0.9377,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2025-09-25 00:00:00,Mumbai,nausea,news_api,1,0.9376,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-26 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9394,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-27 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9374,1,False
+Mumbai clinics report surge in patients with fever,2025-09-27 00:00:00,Mumbai,fever,news_api,1,0.9203,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-28 00:00:00,Mumbai,nausea,news_api,1,0.9423,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-29 00:00:00,Mumbai,muscle pain,news_api,1,0.9348,1,False
+Mumbai clinics report surge in patients with rash,2025-09-29 00:00:00,Mumbai,rash,gdelt,1,0.9351,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-30 00:00:00,Mumbai,fever,news_api,1,0.9062,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-30 00:00:00,Mumbai,muscle pain,news_api,1,0.9333,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-30 00:00:00,Mumbai,vomiting,gdelt,1,0.9389,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2025-09-07 00:00:00,Mumbai,sore throat,gdelt,1,0.9355,1,False
+Mumbai clinics report surge in patients with rash,2025-09-13 00:00:00,Mumbai,rash,gdelt,1,0.9336,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-14 00:00:00,Mumbai,rash,news_api,1,0.9394,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-15 00:00:00,Mumbai,rash,gdelt,1,0.9381,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2025-09-16 00:00:00,Mumbai,vomiting,gdelt,1,0.9396,1,False
+Health officials in Mumbai confirm rise in headache cases,2025-09-17 00:00:00,Mumbai,headache,news_api,1,0.9164,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-18 00:00:00,Mumbai,muscle pain,gdelt,1,0.9317,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-19 00:00:00,Mumbai,headache,news_api,1,0.9322,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-19 00:00:00,Mumbai,muscle pain,gdelt,1,0.9367,1,False
+Mumbai clinics report surge in patients with headache,2025-09-20 00:00:00,Mumbai,headache,gdelt,1,0.9287,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-20 00:00:00,Mumbai,body ache,gdelt,1,0.9321,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-21 00:00:00,Mumbai,rash,gdelt,1,0.9327,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-21 00:00:00,Mumbai,body ache,news_api,1,0.9386,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-22 00:00:00,Mumbai,nausea,news_api,1,0.9413,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-22 00:00:00,Mumbai,headache,gdelt,1,0.9349,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-23 00:00:00,Mumbai,body ache,gdelt,1,0.9371,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-24 00:00:00,Mumbai,vomiting,news_api,1,0.9328,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-24 00:00:00,Mumbai,body ache,news_api,1,0.9229,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-25 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9335,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-25 00:00:00,Mumbai,nausea,gdelt,1,0.9343,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-25 00:00:00,Mumbai,muscle pain,gdelt,1,0.9382,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-25 00:00:00,Mumbai,fever,news_api,1,0.9227,1,False
+Health officials in Mumbai confirm rise in rash cases,2025-09-26 00:00:00,Mumbai,rash,news_api,1,0.9217,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-26 00:00:00,Mumbai,muscle pain,gdelt,1,0.9317,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-27 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9201,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-27 00:00:00,Mumbai,vomiting,news_api,1,0.9219,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-27 00:00:00,Mumbai,loss of appetite,news_api,1,0.938,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-28 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9317,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-29 00:00:00,Mumbai,nausea,gdelt,1,0.922,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-30 00:00:00,Mumbai,fever,news_api,1,0.9068,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-30 00:00:00,Mumbai,fever,news_api,1,0.9211,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-30 00:00:00,Mumbai,vomiting,gdelt,1,0.9383,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2025-09-07 00:00:00,Mumbai,sore throat,gdelt,1,0.9348,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-14 00:00:00,Mumbai,loss of appetite,news_api,1,0.9313,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-16 00:00:00,Mumbai,vomiting,news_api,1,0.9228,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-17 00:00:00,Mumbai,rash,gdelt,1,0.934,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-17 00:00:00,Mumbai,muscle pain,gdelt,1,0.9376,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-18 00:00:00,Mumbai,muscle pain,news_api,1,0.924,1,False
+Mumbai clinics report surge in patients with headache,2025-09-19 00:00:00,Mumbai,headache,gdelt,1,0.9273,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-19 00:00:00,Mumbai,vomiting,gdelt,1,0.9325,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-20 00:00:00,Mumbai,nausea,gdelt,1,0.9251,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-20 00:00:00,Mumbai,loss of appetite,news_api,1,0.924,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-21 00:00:00,Mumbai,body ache,gdelt,1,0.9392,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-21 00:00:00,Mumbai,headache,gdelt,1,0.9324,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-22 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9333,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-22 00:00:00,Mumbai,fever,news_api,1,0.9236,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-23 00:00:00,Mumbai,body ache,news_api,1,0.9318,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-23 00:00:00,Mumbai,muscle pain,gdelt,1,0.9388,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-23 00:00:00,Mumbai,fever,news_api,1,0.9251,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-23 00:00:00,Mumbai,vomiting,news_api,1,0.9328,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-24 00:00:00,Mumbai,fever,gdelt,1,0.9086,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-25 00:00:00,Mumbai,fever,news_api,1,0.9173,1,False
+Schools in Mumbai report increased absences linked to body ache,2025-09-25 00:00:00,Mumbai,body ache,gdelt,1,0.9331,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-25 00:00:00,Mumbai,loss of appetite,news_api,1,0.9388,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2025-09-25 00:00:00,Mumbai,nausea,news_api,1,0.9388,1,False
+Health officials in Mumbai confirm rise in headache cases,2025-09-26 00:00:00,Mumbai,headache,news_api,1,0.9174,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-26 00:00:00,Mumbai,rash,gdelt,1,0.9395,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-26 00:00:00,Mumbai,muscle pain,news_api,1,0.9328,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-26 00:00:00,Mumbai,nausea,gdelt,1,0.9344,1,False
+Mumbai clinics report surge in patients with rash,2025-09-26 00:00:00,Mumbai,rash,news_api,1,0.9343,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-27 00:00:00,Mumbai,vomiting,gdelt,1,0.9385,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-28 00:00:00,Mumbai,nausea,gdelt,1,0.9396,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-29 00:00:00,Mumbai,headache,gdelt,1,0.9346,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-29 00:00:00,Mumbai,nausea,news_api,1,0.9331,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-29 00:00:00,Mumbai,muscle pain,gdelt,1,0.9315,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-30 00:00:00,Mumbai,body ache,gdelt,1,0.9243,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-30 00:00:00,Mumbai,body ache,news_api,1,0.9391,1,False
+Mumbai clinics report surge in patients with fever,2025-09-07 00:00:00,Mumbai,fever,gdelt,1,0.9199,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-13 00:00:00,Mumbai,nausea,news_api,1,0.9339,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-14 00:00:00,Mumbai,nausea,news_api,1,0.9212,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-15 00:00:00,Mumbai,muscle pain,gdelt,1,0.9357,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-16 00:00:00,Mumbai,fever,news_api,1,0.9197,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-17 00:00:00,Mumbai,vomiting,news_api,1,0.9361,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-17 00:00:00,Mumbai,headache,gdelt,1,0.9343,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-17 00:00:00,Mumbai,fever,news_api,1,0.9184,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-18 00:00:00,Mumbai,vomiting,gdelt,1,0.9335,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-18 00:00:00,Mumbai,loss of appetite,news_api,1,0.9345,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-19 00:00:00,Mumbai,rash,news_api,1,0.941,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-19 00:00:00,Mumbai,muscle pain,gdelt,1,0.9325,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-19 00:00:00,Mumbai,rash,news_api,1,0.9338,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-20 00:00:00,Mumbai,body ache,gdelt,1,0.9304,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-20 00:00:00,Mumbai,body ache,news_api,1,0.9343,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-21 00:00:00,Mumbai,nausea,gdelt,1,0.9412,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-22 00:00:00,Mumbai,loss of appetite,news_api,1,0.9348,1,False
+Mumbai clinics report surge in patients with headache,2025-09-24 00:00:00,Mumbai,headache,news_api,1,0.9293,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-24 00:00:00,Mumbai,muscle pain,gdelt,1,0.9338,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-24 00:00:00,Mumbai,rash,news_api,1,0.9337,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-25 00:00:00,Mumbai,body ache,news_api,1,0.9381,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-25 00:00:00,Mumbai,fever,news_api,1,0.9252,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-25 00:00:00,Mumbai,muscle pain,news_api,1,0.919,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-26 00:00:00,Mumbai,vomiting,news_api,1,0.9208,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-26 00:00:00,Mumbai,nausea,news_api,1,0.9379,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-26 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9387,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2025-09-28 00:00:00,Mumbai,vomiting,gdelt,1,0.937,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-28 00:00:00,Mumbai,body ache,gdelt,1,0.924,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-28 00:00:00,Mumbai,headache,news_api,1,0.9282,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-29 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9331,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-29 00:00:00,Mumbai,loss of appetite,news_api,1,0.9198,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-30 00:00:00,Mumbai,fever,news_api,1,0.9067,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-30 00:00:00,Mumbai,vomiting,gdelt,1,0.9334,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2025-09-07 00:00:00,Mumbai,sore throat,gdelt,1,0.9369,1,False
+Mumbai clinics report surge in patients with headache,2025-09-13 00:00:00,Mumbai,headache,gdelt,1,0.9274,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-14 00:00:00,Mumbai,fever,news_api,1,0.9252,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-15 00:00:00,Mumbai,vomiting,gdelt,1,0.9386,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-16 00:00:00,Mumbai,rash,news_api,1,0.9274,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-17 00:00:00,Mumbai,fever,gdelt,1,0.9233,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-17 00:00:00,Mumbai,muscle pain,gdelt,1,0.9287,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-17 00:00:00,Mumbai,nausea,news_api,1,0.9206,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-18 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9372,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-18 00:00:00,Mumbai,muscle pain,gdelt,1,0.9379,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-19 00:00:00,Mumbai,muscle pain,gdelt,1,0.9395,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2025-09-19 00:00:00,Mumbai,nausea,gdelt,1,0.9386,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-19 00:00:00,Mumbai,headache,news_api,1,0.9333,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-21 00:00:00,Mumbai,nausea,gdelt,1,0.9345,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-21 00:00:00,Mumbai,rash,news_api,1,0.941,1,False
+Mumbai clinics report surge in patients with fever,2025-09-22 00:00:00,Mumbai,fever,news_api,1,0.9174,1,False
+Health officials in Mumbai confirm rise in headache cases,2025-09-22 00:00:00,Mumbai,headache,news_api,1,0.9148,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-23 00:00:00,Mumbai,body ache,gdelt,1,0.922,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-23 00:00:00,Mumbai,body ache,gdelt,1,0.9376,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-24 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9293,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-24 00:00:00,Mumbai,body ache,news_api,1,0.9391,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-25 00:00:00,Mumbai,muscle pain,news_api,1,0.9222,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-26 00:00:00,Mumbai,fever,news_api,1,0.9058,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-27 00:00:00,Mumbai,muscle pain,news_api,1,0.9337,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-28 00:00:00,Mumbai,vomiting,gdelt,1,0.9206,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-28 00:00:00,Mumbai,rash,gdelt,1,0.9352,1,False
+Schools in Mumbai report increased absences linked to body ache,2025-09-29 00:00:00,Mumbai,body ache,gdelt,1,0.9269,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-29 00:00:00,Mumbai,nausea,news_api,1,0.9415,1,False
+Mumbai clinics report surge in patients with rash,2025-09-30 00:00:00,Mumbai,rash,news_api,1,0.9324,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2025-09-30 00:00:00,Mumbai,vomiting,news_api,1,0.9415,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2025-09-08 00:00:00,Mumbai,sore throat,gdelt,1,0.9355,1,False
+Mumbai clinics report surge in patients with rash,2025-09-14 00:00:00,Mumbai,rash,gdelt,1,0.9336,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-15 00:00:00,Mumbai,rash,news_api,1,0.9394,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-16 00:00:00,Mumbai,rash,gdelt,1,0.9381,1,False
+Local health department monitoring cluster of vomiting in Mumbai,2025-09-17 00:00:00,Mumbai,vomiting,gdelt,1,0.9396,1,False
+Health officials in Mumbai confirm rise in headache cases,2025-09-18 00:00:00,Mumbai,headache,news_api,1,0.9164,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-19 00:00:00,Mumbai,muscle pain,gdelt,1,0.9317,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-20 00:00:00,Mumbai,headache,news_api,1,0.9322,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-20 00:00:00,Mumbai,muscle pain,gdelt,1,0.9367,1,False
+Mumbai clinics report surge in patients with headache,2025-09-21 00:00:00,Mumbai,headache,gdelt,1,0.9287,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-21 00:00:00,Mumbai,body ache,gdelt,1,0.9321,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-22 00:00:00,Mumbai,rash,gdelt,1,0.9327,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-22 00:00:00,Mumbai,body ache,news_api,1,0.9386,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-23 00:00:00,Mumbai,nausea,news_api,1,0.9413,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-23 00:00:00,Mumbai,headache,gdelt,1,0.9349,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-24 00:00:00,Mumbai,body ache,gdelt,1,0.9371,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-25 00:00:00,Mumbai,vomiting,news_api,1,0.9328,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-25 00:00:00,Mumbai,body ache,news_api,1,0.9229,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-26 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9335,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-26 00:00:00,Mumbai,nausea,gdelt,1,0.9343,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-26 00:00:00,Mumbai,muscle pain,gdelt,1,0.9382,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-26 00:00:00,Mumbai,fever,news_api,1,0.9227,1,False
+Health officials in Mumbai confirm rise in rash cases,2025-09-27 00:00:00,Mumbai,rash,news_api,1,0.9217,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-27 00:00:00,Mumbai,muscle pain,gdelt,1,0.9317,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-28 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9201,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-28 00:00:00,Mumbai,vomiting,news_api,1,0.9219,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-28 00:00:00,Mumbai,loss of appetite,news_api,1,0.938,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-29 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9317,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-30 00:00:00,Mumbai,nausea,gdelt,1,0.922,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-11 00:00:00,Mumbai,muscle pain,gdelt,1,0.936,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-17 00:00:00,Mumbai,fever,news_api,1,0.9168,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-18 00:00:00,Mumbai,body ache,news_api,1,0.9396,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-20 00:00:00,Mumbai,headache,news_api,1,0.9324,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-20 00:00:00,Mumbai,vomiting,gdelt,1,0.92,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-21 00:00:00,Mumbai,rash,news_api,1,0.9332,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-21 00:00:00,Mumbai,nausea,news_api,1,0.9198,1,False
+Mumbai clinics report surge in patients with headache,2025-09-23 00:00:00,Mumbai,headache,gdelt,1,0.9279,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-23 00:00:00,Mumbai,vomiting,gdelt,1,0.938,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-23 00:00:00,Mumbai,rash,gdelt,1,0.9391,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2025-09-24 00:00:00,Mumbai,nausea,news_api,1,0.939,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-26 00:00:00,Mumbai,nausea,news_api,1,0.9429,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-26 00:00:00,Mumbai,headache,gdelt,1,0.9348,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-27 00:00:00,Mumbai,muscle pain,gdelt,1,0.9323,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-27 00:00:00,Mumbai,body ache,gdelt,1,0.9382,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-28 00:00:00,Mumbai,vomiting,news_api,1,0.9332,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-28 00:00:00,Mumbai,body ache,news_api,1,0.9216,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-29 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9355,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-29 00:00:00,Mumbai,nausea,gdelt,1,0.9318,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-29 00:00:00,Mumbai,muscle pain,gdelt,1,0.9386,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-29 00:00:00,Mumbai,fever,news_api,1,0.9251,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-30 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9396,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2025-09-11 00:00:00,Mumbai,sore throat,gdelt,1,0.9348,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-18 00:00:00,Mumbai,loss of appetite,news_api,1,0.9313,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-20 00:00:00,Mumbai,vomiting,news_api,1,0.9228,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-21 00:00:00,Mumbai,rash,gdelt,1,0.934,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-21 00:00:00,Mumbai,muscle pain,gdelt,1,0.9376,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-22 00:00:00,Mumbai,muscle pain,news_api,1,0.924,1,False
+Mumbai clinics report surge in patients with headache,2025-09-23 00:00:00,Mumbai,headache,gdelt,1,0.9273,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-23 00:00:00,Mumbai,vomiting,gdelt,1,0.9325,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-23 00:00:00,Mumbai,rash,gdelt,1,0.9387,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-24 00:00:00,Mumbai,nausea,gdelt,1,0.9251,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-24 00:00:00,Mumbai,loss of appetite,news_api,1,0.924,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-25 00:00:00,Mumbai,body ache,gdelt,1,0.9392,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-25 00:00:00,Mumbai,headache,gdelt,1,0.9324,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-26 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9333,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-26 00:00:00,Mumbai,fever,news_api,1,0.9236,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-27 00:00:00,Mumbai,body ache,news_api,1,0.9318,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-27 00:00:00,Mumbai,muscle pain,gdelt,1,0.9388,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-27 00:00:00,Mumbai,fever,news_api,1,0.9251,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-27 00:00:00,Mumbai,vomiting,news_api,1,0.9328,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-28 00:00:00,Mumbai,fever,gdelt,1,0.9086,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-29 00:00:00,Mumbai,fever,news_api,1,0.9173,1,False
+Schools in Mumbai report increased absences linked to body ache,2025-09-29 00:00:00,Mumbai,body ache,gdelt,1,0.9331,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-29 00:00:00,Mumbai,loss of appetite,news_api,1,0.9388,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2025-09-29 00:00:00,Mumbai,nausea,news_api,1,0.9388,1,False
+Health officials in Mumbai confirm rise in headache cases,2025-09-30 00:00:00,Mumbai,headache,news_api,1,0.9174,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-30 00:00:00,Mumbai,rash,gdelt,1,0.9395,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-30 00:00:00,Mumbai,muscle pain,news_api,1,0.9328,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-30 00:00:00,Mumbai,nausea,gdelt,1,0.9344,1,False
+Mumbai clinics report surge in patients with rash,2025-09-30 00:00:00,Mumbai,rash,news_api,1,0.9343,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2025-09-11 00:00:00,Mumbai,sore throat,gdelt,1,0.9369,1,False
+Mumbai clinics report surge in patients with headache,2025-09-17 00:00:00,Mumbai,headache,gdelt,1,0.9274,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-18 00:00:00,Mumbai,fever,news_api,1,0.9252,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-19 00:00:00,Mumbai,vomiting,gdelt,1,0.9386,1,False
+Schools in Mumbai report increased absences linked to rash,2025-09-20 00:00:00,Mumbai,rash,news_api,1,0.9274,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-21 00:00:00,Mumbai,fever,gdelt,1,0.9233,1,False
+Schools in Mumbai report increased absences linked to muscle pain,2025-09-21 00:00:00,Mumbai,muscle pain,gdelt,1,0.9287,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-21 00:00:00,Mumbai,nausea,news_api,1,0.9206,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-22 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9372,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-22 00:00:00,Mumbai,muscle pain,gdelt,1,0.9379,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-23 00:00:00,Mumbai,muscle pain,gdelt,1,0.9395,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2025-09-23 00:00:00,Mumbai,nausea,gdelt,1,0.9386,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-23 00:00:00,Mumbai,headache,news_api,1,0.9333,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-25 00:00:00,Mumbai,nausea,gdelt,1,0.9345,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-25 00:00:00,Mumbai,rash,news_api,1,0.941,1,False
+Mumbai clinics report surge in patients with fever,2025-09-26 00:00:00,Mumbai,fever,news_api,1,0.9174,1,False
+Health officials in Mumbai confirm rise in headache cases,2025-09-26 00:00:00,Mumbai,headache,news_api,1,0.9148,1,False
+Health officials in Mumbai confirm rise in body ache cases,2025-09-27 00:00:00,Mumbai,body ache,gdelt,1,0.922,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-27 00:00:00,Mumbai,body ache,gdelt,1,0.9376,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-28 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9293,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-28 00:00:00,Mumbai,body ache,news_api,1,0.9391,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-29 00:00:00,Mumbai,muscle pain,news_api,1,0.9222,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-30 00:00:00,Mumbai,fever,news_api,1,0.9058,1,False
+Local health department monitoring cluster of sore throat in Mumbai,2025-09-11 00:00:00,Mumbai,sore throat,gdelt,1,0.9336,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-17 00:00:00,Mumbai,muscle pain,gdelt,1,0.9228,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-18 00:00:00,Mumbai,muscle pain,gdelt,1,0.9349,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-19 00:00:00,Mumbai,loss of appetite,news_api,1,0.9334,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-20 00:00:00,Mumbai,nausea,gdelt,1,0.942,1,False
+Health officials in Mumbai confirm rise in vomiting cases,2025-09-20 00:00:00,Mumbai,vomiting,gdelt,1,0.9219,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-21 00:00:00,Mumbai,vomiting,news_api,1,0.935,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-21 00:00:00,Mumbai,headache,gdelt,1,0.934,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-21 00:00:00,Mumbai,fever,news_api,1,0.9162,1,False
+Mumbai clinics report surge in patients with headache,2025-09-22 00:00:00,Mumbai,headache,news_api,1,0.9282,1,False
+Health officials in Mumbai confirm rise in rash cases,2025-09-22 00:00:00,Mumbai,rash,news_api,1,0.9195,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-23 00:00:00,Mumbai,loss of appetite,news_api,1,0.9378,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-23 00:00:00,Mumbai,nausea,gdelt,1,0.9353,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-24 00:00:00,Mumbai,nausea,news_api,1,0.9323,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-25 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9333,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-26 00:00:00,Mumbai,body ache,news_api,1,0.933,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-26 00:00:00,Mumbai,fever,gdelt,1,0.9241,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-27 00:00:00,Mumbai,fever,news_api,1,0.9074,1,False
+Mumbai hospital sees uptick in emergency visits for nausea,2025-09-27 00:00:00,Mumbai,nausea,news_api,1,0.9361,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-28 00:00:00,Mumbai,nausea,gdelt,1,0.9222,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-28 00:00:00,Mumbai,headache,gdelt,1,0.9295,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-29 00:00:00,Mumbai,muscle pain,gdelt,1,0.9335,1,False
+Health officials in Mumbai confirm rise in headache cases,2025-09-29 00:00:00,Mumbai,headache,gdelt,1,0.9165,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-29 00:00:00,Mumbai,body ache,gdelt,1,0.9374,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-30 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9202,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-30 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9317,1,False
+Mumbai clinics report surge in patients with muscle pain,2025-09-11 00:00:00,Mumbai,muscle pain,gdelt,1,0.9298,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-17 00:00:00,Mumbai,nausea,news_api,1,0.9303,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-18 00:00:00,Mumbai,nausea,news_api,1,0.9192,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-19 00:00:00,Mumbai,muscle pain,gdelt,1,0.9392,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-20 00:00:00,Mumbai,fever,news_api,1,0.9241,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-21 00:00:00,Mumbai,vomiting,news_api,1,0.9308,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-21 00:00:00,Mumbai,headache,gdelt,1,0.9358,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-21 00:00:00,Mumbai,fever,news_api,1,0.9146,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-22 00:00:00,Mumbai,vomiting,gdelt,1,0.93,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-22 00:00:00,Mumbai,loss of appetite,news_api,1,0.9381,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-23 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9306,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-24 00:00:00,Mumbai,body ache,gdelt,1,0.9375,1,False
+Mumbai clinics report surge in patients with body ache,2025-09-24 00:00:00,Mumbai,body ache,news_api,1,0.9317,1,False
+Local health department monitoring cluster of nausea in Mumbai,2025-09-25 00:00:00,Mumbai,nausea,gdelt,1,0.9421,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-26 00:00:00,Mumbai,muscle pain,news_api,1,0.9374,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-27 00:00:00,Mumbai,vomiting,news_api,1,0.9386,1,False
+Mumbai hospital sees uptick in emergency visits for headache,2025-09-27 00:00:00,Mumbai,headache,news_api,1,0.9328,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-27 00:00:00,Mumbai,fever,gdelt,1,0.9264,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-28 00:00:00,Mumbai,nausea,gdelt,1,0.9329,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-28 00:00:00,Mumbai,muscle pain,news_api,1,0.9203,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-29 00:00:00,Mumbai,rash,news_api,1,0.9421,1,False
+Health officials in Mumbai confirm rise in rash cases,2025-09-29 00:00:00,Mumbai,rash,gdelt,1,0.9212,1,False
+Health officials in Mumbai confirm rise in loss of appetite cases,2025-09-30 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9231,1,False
+Schools in Mumbai report increased absences linked to loss of appetite,2025-09-30 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9309,1,False
+Mumbai clinics report surge in patients with fever,2025-09-11 00:00:00,Mumbai,fever,gdelt,1,0.9182,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-17 00:00:00,Mumbai,nausea,news_api,1,0.9355,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-18 00:00:00,Mumbai,nausea,news_api,1,0.92,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-19 00:00:00,Mumbai,muscle pain,gdelt,1,0.939,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-20 00:00:00,Mumbai,fever,news_api,1,0.9215,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-21 00:00:00,Mumbai,vomiting,news_api,1,0.9331,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-21 00:00:00,Mumbai,headache,gdelt,1,0.9344,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-21 00:00:00,Mumbai,fever,news_api,1,0.9204,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-22 00:00:00,Mumbai,vomiting,gdelt,1,0.9355,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-22 00:00:00,Mumbai,loss of appetite,news_api,1,0.9314,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-23 00:00:00,Mumbai,loss of appetite,news_api,1,0.939,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-23 00:00:00,Mumbai,muscle pain,news_api,1,0.9363,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-23 00:00:00,Mumbai,nausea,gdelt,1,0.9347,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-24 00:00:00,Mumbai,muscle pain,news_api,1,0.9218,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-25 00:00:00,Mumbai,rash,gdelt,1,0.941,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-26 00:00:00,Mumbai,loss of appetite,news_api,1,0.9308,1,False
+Health officials in Mumbai confirm rise in fever cases,2025-09-27 00:00:00,Mumbai,fever,news_api,1,0.9056,1,False
+Local health department monitoring cluster of fever in Mumbai,2025-09-29 00:00:00,Mumbai,fever,news_api,1,0.9249,1,False
+Health officials in Mumbai confirm rise in rash cases,2025-09-29 00:00:00,Mumbai,rash,gdelt,1,0.9202,1,False
+Mumbai hospital sees uptick in emergency visits for rash,2025-09-30 00:00:00,Mumbai,rash,news_api,1,0.9368,1,False
+Local health department monitoring cluster of body ache in Mumbai,2025-09-30 00:00:00,Mumbai,body ache,news_api,1,0.9386,1,False
+Mumbai hospital sees uptick in emergency visits for vomiting,2025-09-30 00:00:00,Mumbai,vomiting,gdelt,1,0.9352,1,False
+Mumbai clinics report surge in patients with fever,2025-09-15 00:00:00,Mumbai,fever,gdelt,1,0.9182,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-21 00:00:00,Mumbai,nausea,news_api,1,0.9355,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-22 00:00:00,Mumbai,nausea,news_api,1,0.92,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-23 00:00:00,Mumbai,muscle pain,gdelt,1,0.939,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-24 00:00:00,Mumbai,fever,news_api,1,0.9215,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-25 00:00:00,Mumbai,vomiting,news_api,1,0.9331,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-25 00:00:00,Mumbai,headache,gdelt,1,0.9344,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-25 00:00:00,Mumbai,fever,news_api,1,0.9204,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-26 00:00:00,Mumbai,vomiting,gdelt,1,0.9355,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-26 00:00:00,Mumbai,loss of appetite,news_api,1,0.9314,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-27 00:00:00,Mumbai,loss of appetite,news_api,1,0.939,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-27 00:00:00,Mumbai,muscle pain,news_api,1,0.9363,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-27 00:00:00,Mumbai,nausea,gdelt,1,0.9347,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-28 00:00:00,Mumbai,muscle pain,news_api,1,0.9218,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-29 00:00:00,Mumbai,rash,gdelt,1,0.941,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-30 00:00:00,Mumbai,loss of appetite,news_api,1,0.9308,1,False
+Mumbai clinics report surge in patients with fever,2025-09-15 00:00:00,Mumbai,fever,gdelt,1,0.912,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-21 00:00:00,Mumbai,nausea,news_api,1,0.9256,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-22 00:00:00,Mumbai,nausea,news_api,1,0.909,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-23 00:00:00,Mumbai,muscle pain,gdelt,1,0.9288,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-24 00:00:00,Mumbai,fever,news_api,1,0.9113,1,False
+Mumbai clinics report surge in patients with vomiting,2025-09-25 00:00:00,Mumbai,vomiting,news_api,1,0.923,1,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-25 00:00:00,Mumbai,headache,gdelt,1,0.9277,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-25 00:00:00,Mumbai,fever,news_api,1,0.9131,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-26 00:00:00,Mumbai,vomiting,gdelt,1,0.9259,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-26 00:00:00,Mumbai,loss of appetite,news_api,1,0.9207,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-27 00:00:00,Mumbai,loss of appetite,news_api,1,0.9268,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-27 00:00:00,Mumbai,muscle pain,news_api,1,0.9225,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-27 00:00:00,Mumbai,nausea,gdelt,1,0.9227,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-28 00:00:00,Mumbai,muscle pain,news_api,1,0.9108,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-29 00:00:00,Mumbai,rash,gdelt,1,0.9341,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-30 00:00:00,Mumbai,loss of appetite,news_api,1,0.919,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-02 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-03 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-04 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-06 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-08 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Mumbai clinics report surge in patients with fever,2025-09-15 00:00:00,Mumbai,fever,gdelt,1,0.9745,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-21 00:00:00,Mumbai,nausea,news_api,1,0.9796,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-22 00:00:00,Mumbai,nausea,news_api,1,0.964,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-23 00:00:00,Mumbai,muscle pain,gdelt,1,0.9749,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-24 00:00:00,Mumbai,fever,news_api,1,0.9746,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-24 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Mumbai clinics report surge in patients with vomiting,2025-09-25 00:00:00,Mumbai,vomiting,news_api,1,0.9768,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-25 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-25 00:00:00,Mumbai,headache,gdelt,1,0.9775,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-25 00:00:00,Mumbai,fever,news_api,1,0.9746,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-26 00:00:00,Mumbai,vomiting,gdelt,1,0.9794,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-26 00:00:00,Mumbai,loss of appetite,news_api,1,0.9764,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-27 00:00:00,Mumbai,loss of appetite,news_api,1,0.9806,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-27 00:00:00,Mumbai,muscle pain,news_api,1,0.9776,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-27 00:00:00,Mumbai,nausea,gdelt,1,0.979,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-28 00:00:00,Mumbai,muscle pain,news_api,1,0.9655,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-28 00:00:00,Mumbai,nausea,news_api,1,0.9796,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-28 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-29 00:00:00,Mumbai,loss of appetite,news_api,1,0.9764,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-29 00:00:00,Mumbai,nausea,news_api,1,0.9796,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-29 00:00:00,Mumbai,rash,gdelt,1,0.9754,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-30 00:00:00,Mumbai,vomiting,news_api,1,0.9794,1,False
+Mumbai clinics report surge in patients with loss of appetite,2025-09-30 00:00:00,Mumbai,loss of appetite,news_api,1,0.9756,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-30 00:00:00,Mumbai,muscle pain,gdelt,1,0.9776,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-30 00:00:00,Mumbai,loss of appetite,gdelt,1,0.9764,1,False
+Schools in Mumbai report increased absences linked to headache,2025-09-01 00:00:00,Mumbai,headache,news_api,1,0.977,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-03 00:00:00,Mumbai,headache,news_api,0,0.0203,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-04 00:00:00,Mumbai,fever,gdelt,0,0.022,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-05 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-07 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-09 00:00:00,Mumbai,fever,news_api,0,0.0264,0,False
+Mumbai clinics report surge in patients with fever,2025-09-16 00:00:00,Mumbai,fever,gdelt,1,0.9745,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-22 00:00:00,Mumbai,nausea,news_api,1,0.9796,1,False
+Health officials in Mumbai confirm rise in nausea cases,2025-09-23 00:00:00,Mumbai,nausea,news_api,1,0.964,1,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-24 00:00:00,Mumbai,muscle pain,gdelt,1,0.9749,1,False
+Mumbai hospital sees uptick in emergency visits for fever,2025-09-25 00:00:00,Mumbai,fever,news_api,1,0.9746,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-25 00:00:00,Mumbai,headache,gdelt,0,0.0203,0,False
+Mumbai clinics report surge in patients with vomiting,2025-09-26 00:00:00,Mumbai,vomiting,news_api,1,0.9768,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-26 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Local health department monitoring cluster of headache in Mumbai,2025-09-26 00:00:00,Mumbai,headache,gdelt,1,0.9775,1,False
+Schools in Mumbai report increased absences linked to fever,2025-09-26 00:00:00,Mumbai,fever,news_api,1,0.9746,1,False
+Schools in Mumbai report increased absences linked to vomiting,2025-09-27 00:00:00,Mumbai,vomiting,gdelt,1,0.9794,1,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-27 00:00:00,Mumbai,loss of appetite,news_api,1,0.9764,1,False
+Local health department monitoring cluster of loss of appetite in Mumbai,2025-09-28 00:00:00,Mumbai,loss of appetite,news_api,1,0.9806,1,False
+Mumbai hospital sees uptick in emergency visits for muscle pain,2025-09-28 00:00:00,Mumbai,muscle pain,news_api,1,0.9776,1,False
+Mumbai clinics report surge in patients with nausea,2025-09-28 00:00:00,Mumbai,nausea,gdelt,1,0.979,1,False
+Health officials in Mumbai confirm rise in muscle pain cases,2025-09-29 00:00:00,Mumbai,muscle pain,news_api,1,0.9655,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-29 00:00:00,Mumbai,fever,gdelt,0,0.0264,0,False
+Mumbai hospital sees uptick in emergency visits for loss of appetite,2025-09-30 00:00:00,Mumbai,loss of appetite,news_api,1,0.9764,1,False
+Schools in Mumbai report increased absences linked to nausea,2025-09-30 00:00:00,Mumbai,nausea,news_api,1,0.9796,1,False
+Local health department monitoring cluster of rash in Mumbai,2025-09-30 00:00:00,Mumbai,rash,gdelt,1,0.9754,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-01 00:00:00,Mumbai,fever,gdelt,0,0.0116,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-03 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-07 00:00:00,Mumbai,fever,news_api,0,0.0105,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-10 00:00:00,Mumbai,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-11 00:00:00,Mumbai,fever,news_api,0,0.0116,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-12 00:00:00,Mumbai,fever,gdelt,0,0.0105,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-14 00:00:00,Mumbai,fever,gdelt,0,0.0116,0,False
+Mumbai hospital sees uptick in emergency visits for nausea,2025-09-17 00:00:00,Mumbai,nausea,news_api,1,0.99,1,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-20 00:00:00,Mumbai,fever,gdelt,0,0.0116,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-23 00:00:00,Mumbai,fever,gdelt,0,0.0116,0,False
+Schools in Mumbai report increased absences linked to cough,2025-09-25 00:00:00,Mumbai,cough,gdelt,1,0.9886,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-27 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-30 00:00:00,Mumbai,fever,gdelt,0,0.0105,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-30 00:00:00,Mumbai,headache,gdelt,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-01 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-04 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-04 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-20 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Health officials in Mumbai confirm rise in fever cases,2025-09-21 00:00:00,Mumbai,fever,news_api,1,0.9889,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-22 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-28 00:00:00,Mumbai,muscle pain,gdelt,1,0.9905,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-29 00:00:00,Mumbai,body ache,news_api,1,0.9916,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-02 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-05 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-05 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-21 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Health officials in Mumbai confirm rise in fever cases,2025-09-22 00:00:00,Mumbai,fever,news_api,1,0.9889,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-23 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local health department monitoring cluster of muscle pain in Mumbai,2025-09-29 00:00:00,Mumbai,muscle pain,gdelt,1,0.9905,1,False
+Mumbai hospital sees uptick in emergency visits for body ache,2025-09-30 00:00:00,Mumbai,body ache,news_api,1,0.9916,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-03 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-09 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-10 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-12 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-12 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai clinics report surge in patients with fever,2025-09-13 00:00:00,Mumbai,fever,news_api,1,0.99,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-14 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Schools in Mumbai report increased absences linked to shortness of breath,2025-09-26 00:00:00,Mumbai,shortness of breath,gdelt,1,0.9914,1,False
+Mumbai hospital sees uptick in emergency visits for cough,2025-09-28 00:00:00,Mumbai,cough,gdelt,1,0.9924,1,False
+Schools in Mumbai report increased absences linked to headache,2025-09-29 00:00:00,Mumbai,headache,news_api,1,0.9912,1,False
+Mumbai clinics report surge in patients with headache,2025-09-30 00:00:00,Mumbai,headache,news_api,1,0.9909,1,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-03 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-08 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-09 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-12 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-14 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-18 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-19 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-21 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-21 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai clinics report surge in patients with fever,2025-09-22 00:00:00,Mumbai,fever,news_api,1,0.99,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-23 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-03 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-05 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-08 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-09 00:00:00,Mumbai,headache,gdelt,0,0.0089,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-12 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-14 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-18 00:00:00,Mumbai,fever,news_api,0,0.0094,0,True
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-19 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Mumbai council calls new zoning rule a 'headache' for developers,2025-09-21 00:00:00,Mumbai,headache,news_api,0,0.0089,0,False
+Housing market 'fever' cools slightly in Mumbai this quarter,2025-09-21 00:00:00,Mumbai,fever,news_api,0,0.0106,0,False
+Mumbai clinics report surge in patients with fever,2025-09-22 00:00:00,Mumbai,fever,news_api,1,0.99,1,False
+Local team's 'fever pitch' finish stuns fans in Mumbai,2025-09-23 00:00:00,Mumbai,fever,gdelt,0,0.0094,0,True

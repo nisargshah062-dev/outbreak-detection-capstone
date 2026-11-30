@@ -1,0 +1,539 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-03,Bengaluru,fatigue,gdelt,1,0.9411,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-18,Bengaluru,cough,gdelt,1,0.9377,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-19,Bengaluru,chills,news_api,1,0.9393,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-20,Bengaluru,sore throat,gdelt,1,0.9355,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-23,Bengaluru,sore throat,gdelt,1,0.9181,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-24,Bengaluru,chills,gdelt,1,0.9379,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-24,Bengaluru,shortness of breath,gdelt,1,0.9319,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-25,Bengaluru,shortness of breath,gdelt,1,0.9296,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-26,Bengaluru,sore throat,news_api,1,0.9288,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-27,Bengaluru,cough,gdelt,1,0.9313,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-27,Bengaluru,shortness of breath,news_api,1,0.9137,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-29,Bengaluru,cough,gdelt,1,0.9174,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-30,Bengaluru,shortness of breath,news_api,1,0.9298,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-30,Bengaluru,sore throat,news_api,1,0.9358,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-30,Bengaluru,chills,gdelt,1,0.9176,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-31,Bengaluru,fatigue,news_api,1,0.9363,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-31,Bengaluru,shortness of breath,news_api,1,0.9321,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-18 00:00:00,Bengaluru,cough,news_api,1,0.9337,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-21 00:00:00,Bengaluru,fatigue,news_api,1,0.9289,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-21 00:00:00,Bengaluru,sore throat,news_api,1,0.9328,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-23 00:00:00,Bengaluru,chills,news_api,1,0.9319,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-23 00:00:00,Bengaluru,cough,gdelt,1,0.9361,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-25 00:00:00,Bengaluru,sore throat,gdelt,1,0.9144,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-25 00:00:00,Bengaluru,cough,gdelt,1,0.9167,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-25 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9321,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-26 00:00:00,Bengaluru,fatigue,news_api,1,0.932,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-28 00:00:00,Bengaluru,sore throat,gdelt,1,0.9273,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-30 00:00:00,Bengaluru,chills,news_api,1,0.9328,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-31 00:00:00,Bengaluru,fatigue,news_api,1,0.9356,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-09 00:00:00,Bengaluru,cough,news_api,1,0.9378,1,False
+Health officials in Bengaluru confirm rise in fatigue cases,2026-03-18 00:00:00,Bengaluru,fatigue,news_api,1,0.9205,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-20 00:00:00,Bengaluru,sore throat,gdelt,1,0.9209,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-20 00:00:00,Bengaluru,sore throat,news_api,1,0.9371,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-23 00:00:00,Bengaluru,sore throat,gdelt,1,0.9332,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-24 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9286,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-25 00:00:00,Bengaluru,fatigue,news_api,1,0.9315,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-26 00:00:00,Bengaluru,fatigue,gdelt,1,0.9376,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-28 00:00:00,Bengaluru,chills,gdelt,1,0.9319,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-28 00:00:00,Bengaluru,chills,gdelt,1,0.9393,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-29 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9315,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-29 00:00:00,Bengaluru,chills,news_api,1,0.9371,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-31 00:00:00,Bengaluru,fatigue,gdelt,1,0.9366,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-18 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.934,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-19 00:00:00,Bengaluru,sore throat,news_api,1,0.9385,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-20 00:00:00,Bengaluru,sore throat,gdelt,1,0.9208,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-22 00:00:00,Bengaluru,chills,news_api,1,0.9326,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-22 00:00:00,Bengaluru,chills,news_api,1,0.9363,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-24 00:00:00,Bengaluru,fatigue,gdelt,1,0.9324,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-25 00:00:00,Bengaluru,cough,news_api,1,0.9313,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-25 00:00:00,Bengaluru,sore throat,news_api,1,0.9318,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-26 00:00:00,Bengaluru,sore throat,news_api,1,0.934,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-27 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9299,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-28 00:00:00,Bengaluru,cough,gdelt,1,0.9358,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-28 00:00:00,Bengaluru,sore throat,gdelt,1,0.9315,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-29 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9371,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-30 00:00:00,Bengaluru,cough,news_api,1,0.9305,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-31 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9211,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-04 00:00:00,Bengaluru,fatigue,gdelt,1,0.9411,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-19 00:00:00,Bengaluru,cough,gdelt,1,0.9377,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-20 00:00:00,Bengaluru,chills,news_api,1,0.9393,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-21 00:00:00,Bengaluru,sore throat,gdelt,1,0.9355,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-24 00:00:00,Bengaluru,sore throat,gdelt,1,0.9181,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-25 00:00:00,Bengaluru,chills,gdelt,1,0.9379,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-25 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9319,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-26 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9296,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-27 00:00:00,Bengaluru,sore throat,news_api,1,0.9288,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-28 00:00:00,Bengaluru,cough,gdelt,1,0.9313,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-28 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9137,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-30 00:00:00,Bengaluru,cough,gdelt,1,0.9174,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-31 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9298,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-31 00:00:00,Bengaluru,sore throat,news_api,1,0.9358,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-31 00:00:00,Bengaluru,chills,gdelt,1,0.9176,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-16 00:00:00,Bengaluru,chills,gdelt,1,0.9393,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-17 00:00:00,Bengaluru,sore throat,gdelt,1,0.9332,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-18 00:00:00,Bengaluru,chills,news_api,1,0.9391,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-19 00:00:00,Bengaluru,cough,news_api,1,0.9333,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-20 00:00:00,Bengaluru,cough,gdelt,1,0.9388,1,False
+Health officials in Bengaluru confirm rise in fatigue cases,2026-03-23 00:00:00,Bengaluru,fatigue,gdelt,1,0.9152,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-24 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9315,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-25 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9146,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-26 00:00:00,Bengaluru,chills,news_api,1,0.9325,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-27 00:00:00,Bengaluru,fatigue,news_api,1,0.9293,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-28 00:00:00,Bengaluru,chills,gdelt,1,0.9191,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-28 00:00:00,Bengaluru,sore throat,news_api,1,0.933,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-30 00:00:00,Bengaluru,sore throat,news_api,1,0.9191,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-31 00:00:00,Bengaluru,cough,news_api,1,0.9357,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-31 00:00:00,Bengaluru,fatigue,gdelt,1,0.9309,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-31 00:00:00,Bengaluru,sore throat,news_api,1,0.9353,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-08 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9232,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-12 00:00:00,Bengaluru,fatigue,gdelt,1,0.9361,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-18 00:00:00,Bengaluru,fatigue,gdelt,1,0.9409,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-20 00:00:00,Bengaluru,chills,news_api,1,0.9374,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-21 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9345,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-23 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9312,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-24 00:00:00,Bengaluru,cough,news_api,1,0.9292,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-25 00:00:00,Bengaluru,chills,gdelt,1,0.936,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-26 00:00:00,Bengaluru,fatigue,gdelt,1,0.9312,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-27 00:00:00,Bengaluru,chills,news_api,1,0.9371,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-27 00:00:00,Bengaluru,sore throat,news_api,1,0.9255,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-28 00:00:00,Bengaluru,chills,gdelt,1,0.9199,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-28 00:00:00,Bengaluru,sore throat,news_api,1,0.9296,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-29 00:00:00,Bengaluru,sore throat,news_api,1,0.9305,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-29 00:00:00,Bengaluru,cough,news_api,1,0.9389,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-30 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9363,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-31 00:00:00,Bengaluru,chills,gdelt,1,0.9294,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-31 00:00:00,Bengaluru,sore throat,gdelt,1,0.9279,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-19 00:00:00,Bengaluru,fatigue,gdelt,1,0.9306,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-20 00:00:00,Bengaluru,cough,gdelt,1,0.9371,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-22 00:00:00,Bengaluru,cough,news_api,1,0.9129,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-22 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9263,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-24 00:00:00,Bengaluru,chills,news_api,1,0.9309,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-24 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9159,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-25 00:00:00,Bengaluru,chills,news_api,1,0.9162,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-26 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9294,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-27 00:00:00,Bengaluru,cough,news_api,1,0.9285,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-28 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9321,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-28 00:00:00,Bengaluru,sore throat,gdelt,1,0.9349,1,False
+Health officials in Bengaluru confirm rise in fatigue cases,2026-03-30 00:00:00,Bengaluru,fatigue,gdelt,1,0.9133,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-30 00:00:00,Bengaluru,sore throat,gdelt,1,0.9375,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-30 00:00:00,Bengaluru,cough,news_api,1,0.9306,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-31 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.932,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-31 00:00:00,Bengaluru,chills,news_api,1,0.9393,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-05 00:00:00,Bengaluru,fatigue,gdelt,1,0.9411,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-20 00:00:00,Bengaluru,cough,gdelt,1,0.9377,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-21 00:00:00,Bengaluru,chills,news_api,1,0.9393,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-22 00:00:00,Bengaluru,sore throat,gdelt,1,0.9355,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-25 00:00:00,Bengaluru,sore throat,gdelt,1,0.9181,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-26 00:00:00,Bengaluru,chills,gdelt,1,0.9379,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-26 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9319,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-27 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9296,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-28 00:00:00,Bengaluru,sore throat,news_api,1,0.9288,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-29 00:00:00,Bengaluru,cough,gdelt,1,0.9313,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-29 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9137,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-31 00:00:00,Bengaluru,cough,gdelt,1,0.9174,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-23 00:00:00,Bengaluru,cough,gdelt,1,0.9372,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-25 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9311,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-26 00:00:00,Bengaluru,chills,news_api,1,0.9371,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-27 00:00:00,Bengaluru,cough,gdelt,1,0.9158,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-28 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9279,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-28 00:00:00,Bengaluru,fatigue,news_api,1,0.9368,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-29 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9182,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-30 00:00:00,Bengaluru,chills,gdelt,1,0.938,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-20 00:00:00,Bengaluru,chills,gdelt,1,0.9393,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-21 00:00:00,Bengaluru,sore throat,gdelt,1,0.9332,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-22 00:00:00,Bengaluru,chills,news_api,1,0.9391,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-23 00:00:00,Bengaluru,cough,news_api,1,0.9333,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-24 00:00:00,Bengaluru,cough,gdelt,1,0.9388,1,False
+Health officials in Bengaluru confirm rise in fatigue cases,2026-03-27 00:00:00,Bengaluru,fatigue,gdelt,1,0.9152,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-28 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9315,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-29 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9146,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-30 00:00:00,Bengaluru,chills,news_api,1,0.9325,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-31 00:00:00,Bengaluru,fatigue,news_api,1,0.9293,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-23 00:00:00,Bengaluru,fatigue,gdelt,1,0.9306,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-24 00:00:00,Bengaluru,cough,gdelt,1,0.9371,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-26 00:00:00,Bengaluru,cough,news_api,1,0.9129,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-26 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9263,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-28 00:00:00,Bengaluru,chills,news_api,1,0.9309,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-28 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9159,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-29 00:00:00,Bengaluru,chills,news_api,1,0.9162,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-30 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9294,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-31 00:00:00,Bengaluru,cough,news_api,1,0.9285,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-18 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9295,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-23 00:00:00,Bengaluru,chills,news_api,1,0.9318,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-25 00:00:00,Bengaluru,fatigue,gdelt,1,0.9332,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-27 00:00:00,Bengaluru,cough,news_api,1,0.9354,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-27 00:00:00,Bengaluru,sore throat,news_api,1,0.9338,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-28 00:00:00,Bengaluru,sore throat,news_api,1,0.9281,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-29 00:00:00,Bengaluru,fatigue,gdelt,1,0.9321,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-29 00:00:00,Bengaluru,chills,gdelt,1,0.9314,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-30 00:00:00,Bengaluru,cough,news_api,1,0.9323,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-31 00:00:00,Bengaluru,cough,news_api,1,0.9331,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-16 00:00:00,Bengaluru,fatigue,news_api,1,0.9309,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-22 00:00:00,Bengaluru,sore throat,gdelt,1,0.9294,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-23 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9166,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-24 00:00:00,Bengaluru,chills,news_api,1,0.9381,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-25 00:00:00,Bengaluru,chills,news_api,1,0.9401,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-27 00:00:00,Bengaluru,sore throat,news_api,1,0.9267,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-28 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9307,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-29 00:00:00,Bengaluru,chills,news_api,1,0.9178,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-29 00:00:00,Bengaluru,chills,news_api,1,0.9295,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-30 00:00:00,Bengaluru,chills,news_api,1,0.9311,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-30 00:00:00,Bengaluru,sore throat,news_api,1,0.9139,1,False
+Bengaluru hospital sees uptick in emergency visits for cough,2026-03-31 00:00:00,Bengaluru,cough,gdelt,1,0.9346,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-31 00:00:00,Bengaluru,fatigue,news_api,1,0.9309,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-22 00:00:00,Bengaluru,cough,news_api,1,0.9337,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-25 00:00:00,Bengaluru,fatigue,news_api,1,0.9289,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-25 00:00:00,Bengaluru,sore throat,news_api,1,0.9328,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-27 00:00:00,Bengaluru,chills,news_api,1,0.9319,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-27 00:00:00,Bengaluru,cough,gdelt,1,0.9361,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-29 00:00:00,Bengaluru,sore throat,gdelt,1,0.9144,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-29 00:00:00,Bengaluru,cough,gdelt,1,0.9167,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-29 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9321,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-30 00:00:00,Bengaluru,fatigue,news_api,1,0.932,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-26 00:00:00,Bengaluru,cough,news_api,1,0.9337,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-29 00:00:00,Bengaluru,fatigue,news_api,1,0.9289,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-29 00:00:00,Bengaluru,sore throat,news_api,1,0.9328,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-31 00:00:00,Bengaluru,chills,news_api,1,0.9319,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-31 00:00:00,Bengaluru,cough,gdelt,1,0.9361,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-26 00:00:00,Bengaluru,cough,news_api,1,0.9246,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-29 00:00:00,Bengaluru,fatigue,news_api,1,0.9213,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-29 00:00:00,Bengaluru,sore throat,news_api,1,0.9234,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-31 00:00:00,Bengaluru,chills,news_api,1,0.9248,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-31 00:00:00,Bengaluru,cough,gdelt,1,0.9291,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-02 00:00:00,Bengaluru,fever,gdelt,0,0.0199,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-06 00:00:00,Bengaluru,fever,news_api,0,0.0204,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-14 00:00:00,Bengaluru,headache,gdelt,0,0.0195,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-15 00:00:00,Bengaluru,fever,news_api,0,0.0199,0,True
+Schools in Bengaluru report increased absences linked to fever,2026-03-16 00:00:00,Bengaluru,fever,news_api,1,0.9791,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-18 00:00:00,Bengaluru,fever,gdelt,0,0.0204,0,False
+Health officials in Bengaluru confirm rise in body ache cases,2026-03-20 00:00:00,Bengaluru,body ache,gdelt,1,0.9751,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-21 00:00:00,Bengaluru,headache,news_api,0,0.0195,0,False
+Bengaluru hospital sees uptick in emergency visits for fever,2026-03-22 00:00:00,Bengaluru,fever,gdelt,1,0.9771,1,False
+Bengaluru clinics report surge in patients with fever,2026-03-22 00:00:00,Bengaluru,fever,news_api,1,0.9786,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-26 00:00:00,Bengaluru,cough,news_api,1,0.9827,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-27 00:00:00,Bengaluru,fever,gdelt,0,0.0199,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-28 00:00:00,Bengaluru,headache,news_api,0,0.0195,0,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-29 00:00:00,Bengaluru,fatigue,news_api,1,0.9821,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-29 00:00:00,Bengaluru,sore throat,news_api,1,0.9795,1,False
+Local health department monitoring cluster of headache in Bengaluru,2026-03-30 00:00:00,Bengaluru,headache,gdelt,1,0.978,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-31 00:00:00,Bengaluru,chills,news_api,1,0.9804,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-31 00:00:00,Bengaluru,cough,gdelt,1,0.9845,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-01 00:00:00,Bengaluru,fever,news_api,0,0.0199,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-03 00:00:00,Bengaluru,fever,gdelt,0,0.0199,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-07 00:00:00,Bengaluru,fever,news_api,0,0.0204,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-15 00:00:00,Bengaluru,headache,gdelt,0,0.0195,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-16 00:00:00,Bengaluru,fever,news_api,0,0.0199,0,True
+Schools in Bengaluru report increased absences linked to fever,2026-03-17 00:00:00,Bengaluru,fever,news_api,1,0.9791,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-19 00:00:00,Bengaluru,fever,gdelt,0,0.0204,0,False
+Health officials in Bengaluru confirm rise in body ache cases,2026-03-21 00:00:00,Bengaluru,body ache,gdelt,1,0.9751,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-22 00:00:00,Bengaluru,headache,news_api,0,0.0195,0,False
+Bengaluru hospital sees uptick in emergency visits for fever,2026-03-23 00:00:00,Bengaluru,fever,gdelt,1,0.9771,1,False
+Bengaluru clinics report surge in patients with fever,2026-03-23 00:00:00,Bengaluru,fever,news_api,1,0.9786,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-27 00:00:00,Bengaluru,cough,news_api,1,0.9827,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-28 00:00:00,Bengaluru,fever,gdelt,0,0.0199,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-29 00:00:00,Bengaluru,headache,news_api,0,0.0195,0,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-30 00:00:00,Bengaluru,fatigue,news_api,1,0.9821,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-30 00:00:00,Bengaluru,sore throat,news_api,1,0.9795,1,False
+Local health department monitoring cluster of headache in Bengaluru,2026-03-31 00:00:00,Bengaluru,headache,gdelt,1,0.978,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-01 00:00:00,Bengaluru,headache,news_api,0,0.0098,0,False
+Health officials in Bengaluru confirm rise in fever cases,2026-03-08 00:00:00,Bengaluru,fever,gdelt,1,0.988,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-09 00:00:00,Bengaluru,fever,news_api,0,0.0094,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-09 00:00:00,Bengaluru,fever,news_api,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-15 00:00:00,Bengaluru,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-16 00:00:00,Bengaluru,fever,news_api,0,0.0094,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-17 00:00:00,Bengaluru,fever,news_api,0,0.0094,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-20 00:00:00,Bengaluru,headache,gdelt,0,0.0098,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-21 00:00:00,Bengaluru,fever,gdelt,0,0.0094,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-27 00:00:00,Bengaluru,fever,gdelt,0,0.0109,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-31 00:00:00,Bengaluru,headache,gdelt,0,0.0098,0,False
+Bengaluru clinics report surge in patients with fever,2026-03-01 00:00:00,Bengaluru,fever,gdelt,1,0.9883,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-02 00:00:00,Bengaluru,sore throat,gdelt,1,0.9901,1,False
+Health officials in Bengaluru confirm rise in fever cases,2026-03-02 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Bengaluru clinics report surge in patients with headache,2026-03-03 00:00:00,Bengaluru,headache,news_api,1,0.9893,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-03 00:00:00,Bengaluru,cough,news_api,1,0.988,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-03 00:00:00,Bengaluru,sore throat,news_api,1,0.9895,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-04 00:00:00,Bengaluru,chills,news_api,1,0.9871,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-04 00:00:00,Bengaluru,sore throat,news_api,1,0.9899,1,False
+Bengaluru clinics report surge in patients with headache,2026-03-05 00:00:00,Bengaluru,headache,news_api,1,0.9893,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-05 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9921,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-05 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9878,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-06 00:00:00,Bengaluru,chills,gdelt,1,0.9879,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-06 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.99,1,False
+Bengaluru hospital sees uptick in emergency visits for headache,2026-03-07 00:00:00,Bengaluru,headache,gdelt,1,0.9895,1,False
+Local health department monitoring cluster of fever in Bengaluru,2026-03-07 00:00:00,Bengaluru,fever,gdelt,1,0.9865,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-07 00:00:00,Bengaluru,chills,gdelt,1,0.9904,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-08 00:00:00,Bengaluru,cough,gdelt,1,0.9881,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-08 00:00:00,Bengaluru,fatigue,gdelt,1,0.9904,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-08 00:00:00,Bengaluru,sore throat,news_api,1,0.9899,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-09 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-09 00:00:00,Bengaluru,fatigue,news_api,1,0.9905,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-09 00:00:00,Bengaluru,cough,news_api,1,0.9881,1,False
+Local health department monitoring cluster of fever in Bengaluru,2026-03-09 00:00:00,Bengaluru,fever,news_api,1,0.9865,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-10 00:00:00,Bengaluru,chills,news_api,1,0.9898,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-10 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-10 00:00:00,Bengaluru,chills,news_api,1,0.9904,1,False
+Health officials in Bengaluru confirm rise in fever cases,2026-03-10 00:00:00,Bengaluru,fever,gdelt,1,0.9868,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-10 00:00:00,Bengaluru,sore throat,gdelt,1,0.9875,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-11 00:00:00,Bengaluru,fatigue,gdelt,1,0.9905,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-11 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Health officials in Bengaluru confirm rise in headache cases,2026-03-11 00:00:00,Bengaluru,headache,news_api,1,0.9878,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-11 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9921,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-11 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-11 00:00:00,Bengaluru,chills,news_api,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-12 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-12 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-12 00:00:00,Bengaluru,sore throat,news_api,1,0.9899,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-12 00:00:00,Bengaluru,fatigue,news_api,1,0.9885,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-12 00:00:00,Bengaluru,cough,gdelt,1,0.988,1,False
+Health officials in Bengaluru confirm rise in fever cases,2026-03-12 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-13 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9878,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-13 00:00:00,Bengaluru,fatigue,news_api,1,0.9885,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-13 00:00:00,Bengaluru,chills,news_api,1,0.9879,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-13 00:00:00,Bengaluru,sore throat,news_api,1,0.9895,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-13 00:00:00,Bengaluru,chills,gdelt,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-13 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Health officials in Bengaluru confirm rise in fever cases,2026-03-14 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-14 00:00:00,Bengaluru,cough,news_api,1,0.9905,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-14 00:00:00,Bengaluru,fatigue,gdelt,1,0.9904,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-14 00:00:00,Bengaluru,chills,news_api,1,0.9879,1,False
+Local health department monitoring cluster of headache in Bengaluru,2026-03-14 00:00:00,Bengaluru,headache,news_api,1,0.9888,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-14 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9878,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-14 00:00:00,Bengaluru,chills,news_api,1,0.9898,1,False
+Bengaluru hospital sees uptick in emergency visits for headache,2026-03-15 00:00:00,Bengaluru,headache,gdelt,1,0.9895,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-15 00:00:00,Bengaluru,sore throat,gdelt,1,0.9899,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-15 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9903,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-15 00:00:00,Bengaluru,chills,news_api,1,0.9898,1,False
+Health officials in Bengaluru confirm rise in fatigue cases,2026-03-15 00:00:00,Bengaluru,fatigue,gdelt,1,0.9876,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-15 00:00:00,Bengaluru,fatigue,news_api,1,0.9907,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-16 00:00:00,Bengaluru,chills,gdelt,1,0.9871,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-16 00:00:00,Bengaluru,chills,news_api,1,0.9895,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-16 00:00:00,Bengaluru,cough,gdelt,1,0.988,1,False
+Health officials in Bengaluru confirm rise in fatigue cases,2026-03-16 00:00:00,Bengaluru,fatigue,gdelt,1,0.9876,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-16 00:00:00,Bengaluru,fatigue,news_api,1,0.9905,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-16 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9921,1,False
+Health officials in Bengaluru confirm rise in fever cases,2026-03-17 00:00:00,Bengaluru,fever,gdelt,1,0.9868,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-17 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-17 00:00:00,Bengaluru,sore throat,news_api,1,0.9901,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-17 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.99,1,False
+Health officials in Bengaluru confirm rise in fatigue cases,2026-03-17 00:00:00,Bengaluru,fatigue,gdelt,1,0.9876,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-17 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9894,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-18 00:00:00,Bengaluru,chills,news_api,1,0.9898,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-18 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-18 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-18 00:00:00,Bengaluru,sore throat,gdelt,1,0.9895,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-18 00:00:00,Bengaluru,fatigue,news_api,1,0.9885,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-18 00:00:00,Bengaluru,cough,news_api,1,0.9881,1,False
+Schools in Bengaluru report increased absences linked to fever,2026-03-18 00:00:00,Bengaluru,fever,news_api,1,0.9881,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-19 00:00:00,Bengaluru,chills,news_api,1,0.9879,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-19 00:00:00,Bengaluru,chills,news_api,1,0.9895,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-19 00:00:00,Bengaluru,chills,gdelt,1,0.9904,1,False
+Schools in Bengaluru report increased absences linked to fever,2026-03-19 00:00:00,Bengaluru,fever,news_api,1,0.9881,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-19 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9921,1,False
+Health officials in Bengaluru confirm rise in headache cases,2026-03-19 00:00:00,Bengaluru,headache,news_api,1,0.9878,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-20 00:00:00,Bengaluru,fatigue,news_api,1,0.9907,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-20 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9921,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-20 00:00:00,Bengaluru,cough,news_api,1,0.9881,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-20 00:00:00,Bengaluru,sore throat,gdelt,1,0.9895,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-20 00:00:00,Bengaluru,chills,news_api,1,0.9904,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-20 00:00:00,Bengaluru,sore throat,gdelt,1,0.9916,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-20 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9903,1,False
+Local health department monitoring cluster of fever in Bengaluru,2026-03-21 00:00:00,Bengaluru,fever,news_api,1,0.9865,1,False
+Bengaluru clinics report surge in patients with fever,2026-03-21 00:00:00,Bengaluru,fever,gdelt,1,0.9883,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-21 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Local health department monitoring cluster of chills in Bengaluru,2026-03-21 00:00:00,Bengaluru,chills,news_api,1,0.9879,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-21 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.99,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-21 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-21 00:00:00,Bengaluru,cough,news_api,1,0.9881,1,False
+Local health department monitoring cluster of headache in Bengaluru,2026-03-22 00:00:00,Bengaluru,headache,news_api,1,0.9888,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-22 00:00:00,Bengaluru,sore throat,gdelt,1,0.9916,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-22 00:00:00,Bengaluru,cough,gdelt,1,0.9881,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-22 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9894,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-22 00:00:00,Bengaluru,cough,news_api,1,0.988,1,False
+Bengaluru clinics report surge in patients with headache,2026-03-22 00:00:00,Bengaluru,headache,gdelt,1,0.9893,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-22 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Bengaluru clinics report surge in patients with fever,2026-03-22 00:00:00,Bengaluru,fever,gdelt,1,0.9883,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-23 00:00:00,Bengaluru,sore throat,news_api,1,0.9875,1,False
+Bengaluru hospital sees uptick in emergency visits for fever,2026-03-23 00:00:00,Bengaluru,fever,news_api,1,0.9891,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-23 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-23 00:00:00,Bengaluru,fatigue,gdelt,1,0.9904,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-23 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-23 00:00:00,Bengaluru,chills,news_api,1,0.9871,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-23 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9903,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-24 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-24 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-24 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-25 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-25 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-25 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-26 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-26 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-26 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-27 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-27 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-27 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-28 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-28 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-28 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-29 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-29 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-29 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-30 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-30 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-31 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-31 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-01 00:00:00,Bengaluru,fatigue,gdelt,1,0.9904,1,False
+Bengaluru clinics report surge in patients with fever,2026-03-02 00:00:00,Bengaluru,fever,gdelt,1,0.9883,1,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-03 00:00:00,Bengaluru,sore throat,gdelt,1,0.9901,1,False
+Health officials in Bengaluru confirm rise in fever cases,2026-03-03 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Bengaluru clinics report surge in patients with headache,2026-03-04 00:00:00,Bengaluru,headache,news_api,1,0.9893,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-04 00:00:00,Bengaluru,cough,news_api,1,0.988,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-04 00:00:00,Bengaluru,sore throat,news_api,1,0.9895,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-05 00:00:00,Bengaluru,chills,news_api,1,0.9871,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-05 00:00:00,Bengaluru,sore throat,news_api,1,0.9899,1,False
+Bengaluru clinics report surge in patients with headache,2026-03-06 00:00:00,Bengaluru,headache,news_api,1,0.9893,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-06 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9921,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-06 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9878,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-07 00:00:00,Bengaluru,chills,gdelt,1,0.9879,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-07 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.99,1,False
+Bengaluru hospital sees uptick in emergency visits for headache,2026-03-08 00:00:00,Bengaluru,headache,gdelt,1,0.9895,1,False
+Local health department monitoring cluster of fever in Bengaluru,2026-03-08 00:00:00,Bengaluru,fever,gdelt,1,0.9865,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-08 00:00:00,Bengaluru,chills,gdelt,1,0.9904,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-09 00:00:00,Bengaluru,cough,gdelt,1,0.9881,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-09 00:00:00,Bengaluru,fatigue,gdelt,1,0.9904,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-09 00:00:00,Bengaluru,sore throat,news_api,1,0.9899,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-10 00:00:00,Bengaluru,fatigue,news_api,1,0.9905,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-10 00:00:00,Bengaluru,cough,news_api,1,0.9881,1,False
+Local health department monitoring cluster of fever in Bengaluru,2026-03-10 00:00:00,Bengaluru,fever,news_api,1,0.9865,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-11 00:00:00,Bengaluru,chills,news_api,1,0.9898,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-11 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-11 00:00:00,Bengaluru,chills,news_api,1,0.9904,1,False
+Health officials in Bengaluru confirm rise in fever cases,2026-03-11 00:00:00,Bengaluru,fever,gdelt,1,0.9868,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-11 00:00:00,Bengaluru,sore throat,gdelt,1,0.9875,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-12 00:00:00,Bengaluru,fatigue,gdelt,1,0.9905,1,False
+Health officials in Bengaluru confirm rise in headache cases,2026-03-12 00:00:00,Bengaluru,headache,news_api,1,0.9878,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-12 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9921,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-12 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-12 00:00:00,Bengaluru,chills,news_api,1,0.9895,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-13 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-13 00:00:00,Bengaluru,sore throat,news_api,1,0.9899,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-13 00:00:00,Bengaluru,cough,gdelt,1,0.988,1,False
+Health officials in Bengaluru confirm rise in fever cases,2026-03-13 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-14 00:00:00,Bengaluru,fatigue,news_api,1,0.9885,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-14 00:00:00,Bengaluru,sore throat,news_api,1,0.9895,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-14 00:00:00,Bengaluru,chills,gdelt,1,0.9895,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-14 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Health officials in Bengaluru confirm rise in fever cases,2026-03-15 00:00:00,Bengaluru,fever,news_api,1,0.9868,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-15 00:00:00,Bengaluru,cough,news_api,1,0.9905,1,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-15 00:00:00,Bengaluru,fatigue,gdelt,1,0.9904,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-15 00:00:00,Bengaluru,chills,news_api,1,0.9879,1,False
+Local health department monitoring cluster of headache in Bengaluru,2026-03-15 00:00:00,Bengaluru,headache,news_api,1,0.9888,1,False
+Health officials in Bengaluru confirm rise in shortness of breath cases,2026-03-15 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9878,1,False
+Bengaluru hospital sees uptick in emergency visits for headache,2026-03-16 00:00:00,Bengaluru,headache,gdelt,1,0.9895,1,False
+Bengaluru clinics report surge in patients with sore throat,2026-03-16 00:00:00,Bengaluru,sore throat,gdelt,1,0.9899,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-16 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9903,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-16 00:00:00,Bengaluru,chills,news_api,1,0.9898,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-16 00:00:00,Bengaluru,fatigue,news_api,1,0.9907,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-17 00:00:00,Bengaluru,chills,gdelt,1,0.9871,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-17 00:00:00,Bengaluru,chills,news_api,1,0.9895,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-17 00:00:00,Bengaluru,cough,gdelt,1,0.988,1,False
+Schools in Bengaluru report increased absences linked to fatigue,2026-03-17 00:00:00,Bengaluru,fatigue,news_api,1,0.9905,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-17 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9921,1,False
+Health officials in Bengaluru confirm rise in fever cases,2026-03-18 00:00:00,Bengaluru,fever,gdelt,1,0.9868,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-18 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Bengaluru hospital sees uptick in emergency visits for sore throat,2026-03-18 00:00:00,Bengaluru,sore throat,news_api,1,0.9901,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-18 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.99,1,False
+Health officials in Bengaluru confirm rise in fatigue cases,2026-03-18 00:00:00,Bengaluru,fatigue,gdelt,1,0.9876,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-18 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9894,1,False
+Bengaluru clinics report surge in patients with chills,2026-03-19 00:00:00,Bengaluru,chills,news_api,1,0.9898,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-19 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-19 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-19 00:00:00,Bengaluru,sore throat,gdelt,1,0.9895,1,False
+Local health department monitoring cluster of fatigue in Bengaluru,2026-03-19 00:00:00,Bengaluru,fatigue,news_api,1,0.9885,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-19 00:00:00,Bengaluru,cough,news_api,1,0.9881,1,False
+Local health department monitoring cluster of chills in Bengaluru,2026-03-20 00:00:00,Bengaluru,chills,news_api,1,0.9879,1,False
+Schools in Bengaluru report increased absences linked to chills,2026-03-20 00:00:00,Bengaluru,chills,news_api,1,0.9895,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-20 00:00:00,Bengaluru,chills,gdelt,1,0.9904,1,False
+Schools in Bengaluru report increased absences linked to fever,2026-03-20 00:00:00,Bengaluru,fever,news_api,1,0.9881,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-20 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9921,1,False
+Health officials in Bengaluru confirm rise in headache cases,2026-03-20 00:00:00,Bengaluru,headache,news_api,1,0.9878,1,False
+Bengaluru clinics report surge in patients with fatigue,2026-03-21 00:00:00,Bengaluru,fatigue,news_api,1,0.9907,1,False
+Local health department monitoring cluster of shortness of breath in Bengaluru,2026-03-21 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9921,1,False
+Schools in Bengaluru report increased absences linked to sore throat,2026-03-21 00:00:00,Bengaluru,sore throat,gdelt,1,0.9895,1,False
+Bengaluru hospital sees uptick in emergency visits for chills,2026-03-21 00:00:00,Bengaluru,chills,news_api,1,0.9904,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-21 00:00:00,Bengaluru,sore throat,gdelt,1,0.9916,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-21 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9903,1,False
+Local health department monitoring cluster of fever in Bengaluru,2026-03-22 00:00:00,Bengaluru,fever,news_api,1,0.9865,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-22 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Local health department monitoring cluster of chills in Bengaluru,2026-03-22 00:00:00,Bengaluru,chills,news_api,1,0.9879,1,False
+Schools in Bengaluru report increased absences linked to shortness of breath,2026-03-22 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.99,1,False
+Bengaluru clinics report surge in patients with cough,2026-03-22 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-22 00:00:00,Bengaluru,cough,news_api,1,0.9881,1,False
+Local health department monitoring cluster of headache in Bengaluru,2026-03-23 00:00:00,Bengaluru,headache,news_api,1,0.9888,1,False
+Local health department monitoring cluster of sore throat in Bengaluru,2026-03-23 00:00:00,Bengaluru,sore throat,gdelt,1,0.9916,1,False
+Local health department monitoring cluster of cough in Bengaluru,2026-03-23 00:00:00,Bengaluru,cough,gdelt,1,0.9881,1,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-23 00:00:00,Bengaluru,shortness of breath,gdelt,1,0.9894,1,False
+Health officials in Bengaluru confirm rise in cough cases,2026-03-23 00:00:00,Bengaluru,cough,news_api,1,0.988,1,False
+Bengaluru clinics report surge in patients with headache,2026-03-23 00:00:00,Bengaluru,headache,gdelt,1,0.9893,1,False
+Bengaluru clinics report surge in patients with fever,2026-03-23 00:00:00,Bengaluru,fever,gdelt,1,0.9883,1,False
+Health officials in Bengaluru confirm rise in sore throat cases,2026-03-24 00:00:00,Bengaluru,sore throat,news_api,1,0.9875,1,False
+Bengaluru hospital sees uptick in emergency visits for fever,2026-03-24 00:00:00,Bengaluru,fever,news_api,1,0.9891,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-24 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru hospital sees uptick in emergency visits for fatigue,2026-03-24 00:00:00,Bengaluru,fatigue,gdelt,1,0.9904,1,False
+Schools in Bengaluru report increased absences linked to cough,2026-03-24 00:00:00,Bengaluru,cough,gdelt,1,0.9905,1,False
+Health officials in Bengaluru confirm rise in chills cases,2026-03-24 00:00:00,Bengaluru,chills,news_api,1,0.9871,1,False
+Bengaluru hospital sees uptick in emergency visits for shortness of breath,2026-03-24 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9903,1,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-25 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-26 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-26 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-27 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-28 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-28 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-29 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-29 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-30 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-30 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-30 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-31 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-31 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-04 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-04 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-10 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-12 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-17 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-19 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9894,1,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-22 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-27 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-28 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-01 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-01 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-02 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-02 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-03 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-03 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-03 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-07 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-13 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-13 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-19 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-21 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-28 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9894,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-31 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-01 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-01 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-02 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-02 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-03 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-03 00:00:00,Bengaluru,headache,gdelt,0,0.0094,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-03 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-07 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Bengaluru council calls new zoning rule a 'headache' for developers,2026-03-13 00:00:00,Bengaluru,headache,news_api,0,0.0094,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-13 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-19 00:00:00,Bengaluru,fever,news_api,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-21 00:00:00,Bengaluru,fever,news_api,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-26 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-27 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Bengaluru clinics report surge in patients with shortness of breath,2026-03-28 00:00:00,Bengaluru,shortness of breath,news_api,1,0.9894,1,False
+Local team's 'fever pitch' finish stuns fans in Bengaluru,2026-03-31 00:00:00,Bengaluru,fever,gdelt,0,0.0097,0,True
+Housing market 'fever' cools slightly in Bengaluru this quarter,2026-03-31 00:00:00,Bengaluru,fever,gdelt,0,0.0114,0,False

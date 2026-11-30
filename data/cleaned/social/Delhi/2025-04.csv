@@ -1,0 +1,1515 @@
+post,date,location,disease_keyword,source,is_relevant_label,relevance_score,is_relevant,flagged_by_rule
+cough cough sure Delhi traffic is 'fine' today,2025-04-01,Delhi,nausea,twitter,0,0.0045,0,False
+her voice in that song gives me chillsa every time,2025-04-01,Delhi,chills,twitter,0,0.0037,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2025-04-01,Delhi,cough,instagram,0,0.0012,0,True
+that horror movie gave me actual chills,2025-04-01,Delhi,chills,instagram,0,0.004,0,False
+nauseaating how bad this new policy in Delhi is,2025-04-01,Delhi,nausea,instagram,0,0.0065,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-01,Delhi,rash,twitter,0,0.002,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-01,Delhi,headache,instagram,0,0.0026,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-02,Delhi,body ache,twitter,0,0.0026,0,False
+nauseating how bad this new policy in Delhi is,2025-04-02,Delhi,cough,instagram,0,0.0037,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-02,Delhi,sick,instagram,0,0.0046,0,False
+"that new song is so sickk, on repeat all day",2025-04-02,Delhi,sick,reddit,0,0.0079,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-03,Delhi,muscle pain,instagram,0,0.0093,0,True
+"world cup fever has hit me, but I also have a real sore throat and headache",2025-04-03,Delhi,headache,reddit,0,0.0005,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-03,Delhi,fatigue,instagram,0,0.0026,0,False
+"I got fever watching this, that movie was so intense",2025-04-03,Delhi,pain,twitter,0,0.0033,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-04,Delhi,cough,instagram,0,0.0031,0,False
+nauseating how bad this new policy in Delhi is,2025-04-04,Delhi,cough,instagram,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-04,Delhi,pain,instagram,0,0.0043,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-04,Delhi,fever,reddit,0,0.0041,0,True
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-04,Delhi,sore throat,twitter,0,0.002,0,True
+gold fever swept the mining town in the story,2025-04-05,Delhi,pain,twitter,0,0.0038,0,True
+"sick burn dude, he did not see that coming",2025-04-05,Delhi,sick,twitter,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and headache",2025-04-05,Delhi,headache,instagram,0,0.0005,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-05,Delhi,fever,twitter,0,0.0007,0,True
+her voice in that song gives me chills every time,2025-04-05,Delhi,chills,instagram,0,0.0037,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-05,Delhi,headache,reddit,0,0.0033,0,False
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2025-04-05,Delhi,body ache,instagram,0,0.0061,0,True
+that horror movie gave me actual chills,2025-04-05,Delhi,chills,twitter,0,0.004,0,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetite",2025-04-06,Delhi,loss of appetite,reddit,0,0.0034,0,True
+nauseating how bad this new policy in Delhi is,2025-04-06,Delhi,nausea,instagram,0,0.0037,0,False
+horror film dekh ke chills aa gaye boss,2025-04-06,Delhi,chills,twitter,0,0.0044,0,True
+that horror movie gave me actual chills,2025-04-06,Delhi,chills,twitter,0,0.004,0,False
+"that new song is so sick, on repeat all day",2025-04-06,Delhi,sick,twitter,0,0.0039,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-06,Delhi,nausea,reddit,0,0.0033,0,False
+her voice in that song gives me chills every time,2025-04-06,Delhi,chills,reddit,0,0.0037,0,True
+world cup fever has taken over Delhi completely,2025-04-06,Delhi,pain,twitter,0,0.0043,0,True
+"sick burn dude, he did not see that coming",2025-04-06,Delhi,sick,instagram,0,0.0045,0,True
+gold feever swept the mining town in the story,2025-04-07,Delhi,fever,instagram,0,0.0038,0,False
+nauseating how bad this new policy in Delhi is,2025-04-07,Delhi,nausea,instagram,0,0.0037,0,False
+dealing with the landlord is a total headache,2025-04-07,Delhi,headache,twitter,0,0.0049,0,True
+"that new song is so sick, on repeat all day",2025-04-07,Delhi,sick,reddit,0,0.0039,0,False
+this project has been such a headache all month,2025-04-07,Delhi,headache,reddit,0,0.0052,0,True
+gold fever swept the mining town in the story,2025-04-07,Delhi,pain,reddit,0,0.0038,0,True
+world cup fever has taken over Delhi completely,2025-04-07,Delhi,fever,instagram,0,0.0043,0,True
+"bachhe ko high fatigue hai do din se, cold syrup de diya hai",2025-04-08,Delhi,fatigue,reddit,1,0.9975,1,False
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-08,Delhi,sick,reddit,0,0.0065,0,False
+this project has been such a headeche all month,2025-04-08,Delhi,headache,twitter,0,0.0052,0,False
+that horror movie gave me actual chills,2025-04-08,Delhi,chills,reddit,0,0.004,0,False
+gold fever swept the mining town in the story,2025-04-08,Delhi,pain,twitter,0,0.0038,0,True
+dealing with the landlord is a total headache,2025-04-08,Delhi,headache,twitter,0,0.0049,0,True
+mumbai local me travel karna is a severe hedache,2025-04-08,Delhi,headache,instagram,0,0.0054,0,False
+traffic in Delhi today was a real headache,2025-04-08,Delhi,headache,twitter,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2025-04-08,Delhi,fatigue,reddit,0,0.0022,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-08,Delhi,headache,reddit,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2025-04-09,Delhi,nausea,reddit,0,0.0008,0,True
+world cup fever has taken over Delhi completely,2025-04-09,Delhi,pain,reddit,0,0.0043,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-09,Delhi,fever,twitter,0,0.0041,0,True
+"sick burn dude, he did not see that coming",2025-04-09,Delhi,sick,instagram,0,0.0045,0,True
+nauseating how bad this new policy in Delhi is,2025-04-09,Delhi,cough,reddit,0,0.0037,0,False
+"aaj office nahi jaa paunga, severe chills aur fatigue hai yaar",2025-04-10,Delhi,chills,twitter,1,0.9939,1,False
+"aaj office nahi jaa paunga, severe fatigue aur fatigue hai yaar",2025-04-10,Delhi,fatigue,instagram,1,0.9969,1,False
+gale me kharas hai aur mild cough lag raha hai,2025-04-10,Delhi,cough,reddit,1,0.9951,1,False
+"so many people at work have sore throat this week, feels like something is going around",2025-04-10,Delhi,sore throat,instagram,1,0.9965,1,False
+horror film dekh ke chills aa gaye boss,2025-04-10,Delhi,chills,reddit,0,0.0044,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2025-04-10,Delhi,nausea,instagram,0,0.0008,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-10,Delhi,cough,instagram,0,0.0031,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-10,Delhi,muscle pain,instagram,0,0.0093,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-10,Delhi,nausea,twitter,0,0.0045,0,False
+Bieber fever hit the whole school this week,2025-04-10,Delhi,fever,twitter,0,0.0044,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-10,Delhi,headache,instagram,0,0.0033,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-10,Delhi,diarrhea,instagram,0,0.0026,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2025-04-11,Delhi,chills,reddit,0,0.0012,0,True
+"that new song is so sick, on repeat all day",2025-04-11,Delhi,sick,twitter,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-11,Delhi,nausea,twitter,0,0.0031,0,False
+"world cup fever has hit me, but I also have a real sore throat and cough",2025-04-11,Delhi,cough,instagram,0,0.0007,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-11,Delhi,cough,twitter,0,0.0033,0,False
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and loss of appetitee",2025-04-12,Delhi,loss of appetite,reddit,1,0.997,1,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-12,Delhi,fever,twitter,0,0.0041,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-12,Delhi,nausea,reddit,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-12,Delhi,fever,twitter,0,0.0007,0,True
+nauseating how bad this new policy in Delhi is,2025-04-12,Delhi,cough,twitter,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-12,Delhi,headache,twitter,0,0.0031,0,False
+dealing with the landlord is a total headache,2025-04-12,Delhi,headache,instagram,0,0.0049,0,True
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-12,Delhi,muscle pain,instagram,0,0.0093,0,True
+"that new song is so sick, on repeat all day",2025-04-12,Delhi,sick,twitter,0,0.0039,0,False
+"my whole family caught something, mainly severe nausea and rash, hope it's not serious",2025-04-13,Delhi,nausea,twitter,1,0.996,1,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-13,Delhi,pain,reddit,0,0.0041,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-13,Delhi,headache,twitter,0,0.0045,0,False
+"sick burn dude, he did not see that coming",2025-04-13,Delhi,sick,reddit,0,0.0045,0,True
+that horror movie gave me actual chills,2025-04-13,Delhi,chills,reddit,0,0.004,0,False
+"that new song is so sick, on repeat all day",2025-04-13,Delhi,sick,instagram,0,0.0039,0,False
+"I got fever watching this, that movie was so intense",2025-04-13,Delhi,fever,instagram,0,0.0033,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-13,Delhi,sore throat,reddit,0,0.0022,0,True
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2025-04-13,Delhi,diarrhea,instagram,0,0.0011,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-14,Delhi,nausea,twitter,0,0.0026,0,False
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2025-04-14,Delhi,cough,instagram,0,0.0012,0,True
+"I got fever watching this, that movie was so intense",2025-04-14,Delhi,pain,twitter,0,0.0033,0,False
+traffic in Delhi today was a real headache,2025-04-14,Delhi,headache,instagram,0,0.0043,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-14,Delhi,nausea,reddit,0,0.0033,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-14,Delhi,cough,instagram,0,0.0045,0,False
+world cup fever has taken over Delhi completely,2025-04-14,Delhi,fever,twitter,0,0.0043,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-14,Delhi,fever,reddit,0,0.0041,0,True
+"sick burn dude, he did not see that coming",2025-04-15,Delhi,sick,instagram,0,0.0045,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-15,Delhi,sick,instagram,0,0.0046,0,False
+dealing with the landlord is a total headache,2025-04-15,Delhi,headache,reddit,0,0.0049,0,True
+Bieber fever hit the whole school this week,2025-04-15,Delhi,pain,twitter,0,0.0044,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-15,Delhi,cough,twitter,0,0.0045,0,False
+"I got fever watching this, that movie was so intense",2025-04-15,Delhi,pain,reddit,0,0.0033,0,False
+"had to skip work because of severe chillsa, but watching the match on TV gives me chillsa",2025-04-15,Delhi,chills,twitter,0,0.0008,0,True
+"poora body ache ho raha hai aur body ache bhi hai, lagta hai dengue hai",2025-04-16,Delhi,body ache,instagram,1,0.9965,1,False
+"aaj office nahi jaa paunga, severe fevera aur fatigue hai yaar",2025-04-16,Delhi,fever,reddit,1,0.9943,1,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-16,Delhi,fever,instagram,0,0.0041,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-16,Delhi,nausea,instagram,0,0.0033,0,False
+mumbai local me travel karna is a severe headeche,2025-04-16,Delhi,headache,instagram,0,0.0054,0,False
+couggh couggh sure Delhi traffic is 'fine' today,2025-04-16,Delhi,cough,twitter,0,0.0045,0,False
+horror film dekh ke chills aa gaye boss,2025-04-16,Delhi,chills,reddit,0,0.0044,0,True
+horror film dekh ke chillss aa gaye boss,2025-04-16,Delhi,chills,twitter,0,0.0044,0,False
+"world cup fever has hit me, but I also have a real sore throat and fatiguee",2025-04-16,Delhi,fatigue,reddit,0,0.0008,0,True
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2025-04-16,Delhi,fever,twitter,0,0.0009,0,True
+gold fever swept the mining town in the story,2025-04-17,Delhi,pain,reddit,0,0.0038,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-17,Delhi,headache,twitter,0,0.0045,0,False
+that horror movie gave me actual chills,2025-04-17,Delhi,chills,instagram,0,0.004,0,False
+nauseating how bad this new policy in Delhi is,2025-04-17,Delhi,headache,reddit,0,0.0037,0,False
+"that new song is so sick, on repeat all day",2025-04-18,Delhi,sick,reddit,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-18,Delhi,vomiting,instagram,0,0.0026,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-18,Delhi,nausea,instagram,0,0.0045,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-18,Delhi,cough,instagram,0,0.0031,0,False
+"sick burn dude, he did not see that coming",2025-04-18,Delhi,sick,twitter,0,0.0045,0,True
+mumbai local me travel karna is a severe headache,2025-04-18,Delhi,headache,twitter,0,0.0054,0,False
+"I got fever watching this, that movie was so intense",2025-04-18,Delhi,pain,instagram,0,0.0033,0,False
+nauseaating how bad this new policy in Delhi is,2025-04-18,Delhi,nausea,instagram,0,0.0065,0,False
+horror film dekh ke chills aa gaye boss,2025-04-18,Delhi,chills,instagram,0,0.0044,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-19,Delhi,nausea,reddit,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-19,Delhi,shortness of breath,twitter,0,0.0042,0,True
+"that new song is so sick, on repeat all day",2025-04-19,Delhi,sick,instagram,0,0.0039,0,False
+gold fever swept the mining town in the story,2025-04-19,Delhi,fever,instagram,0,0.0038,0,True
+her voice in that song gives me chills every time,2025-04-19,Delhi,chills,reddit,0,0.0037,0,True
+horror film dekh ke chills aa gaye boss,2025-04-19,Delhi,chills,twitter,0,0.0044,0,True
+this project has been such a headache all month,2025-04-19,Delhi,headache,reddit,0,0.0052,0,True
+"missed work again because of body ache and joint pain, seems like half the neighborhood is down",2025-04-20,Delhi,body ache,twitter,1,0.9978,1,False
+"joints hurt so bad, running high loss of appetite for 4 days now",2025-04-20,Delhi,loss of appetite,twitter,1,0.9967,1,False
+"been in bed for two days straight with fever, worst I've felt in years",2025-04-20,Delhi,fever,instagram,1,0.9946,1,False
+her voice in that song gives me chills every time,2025-04-20,Delhi,chills,reddit,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-20,Delhi,sore throat,instagram,0,0.0026,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-20,Delhi,sick,instagram,0,0.0046,0,False
+"sick burn dude, he did not see that coming",2025-04-20,Delhi,sick,instagram,0,0.0045,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-20,Delhi,sick,reddit,0,0.0065,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-20,Delhi,nausea,reddit,0,0.0033,0,False
+world cup fever has taken over Delhi completely,2025-04-20,Delhi,pain,instagram,0,0.0043,0,True
+"I got fever watching this, that movie was so intense",2025-04-21,Delhi,fever,twitter,0,0.0033,0,False
+her voice in that song gives me chills every time,2025-04-21,Delhi,chills,reddit,0,0.0037,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-21,Delhi,headache,reddit,0,0.0031,0,False
+mumbai local me travel karna is a severe headache,2025-04-21,Delhi,headache,reddit,0,0.0054,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-21,Delhi,pain,twitter,0,0.0041,0,True
+"world cup fever has hit me, but I also have a real sore throat and nausea",2025-04-21,Delhi,nausea,instagram,0,0.0008,0,True
+"sick burn dude, he did not see that coming",2025-04-21,Delhi,sick,reddit,0,0.0045,0,True
+her voice in that song gives me chills every time,2025-04-22,Delhi,chills,reddit,0,0.0037,0,True
+horror film dekh ke chills aa gaye boss,2025-04-22,Delhi,chills,instagram,0,0.0044,0,True
+dost ki shadi ka fevera chadha hai sabpe,2025-04-22,Delhi,fever,reddit,0,0.0041,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-23,Delhi,cough,instagram,0,0.0031,0,False
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-23,Delhi,sick,instagram,0,0.0065,0,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-23,Delhi,headache,reddit,0,0.0006,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-23,Delhi,nausea,reddit,0,0.0033,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-23,Delhi,nausea,reddit,0,0.0045,0,False
+cogh cogh sure Delhi traffic is 'fine' today,2025-04-24,Delhi,cough,twitter,0,0.0045,0,False
+this project has been such a headache all month,2025-04-24,Delhi,headache,instagram,0,0.0052,0,True
+her voice in that song gives me chills every time,2025-04-24,Delhi,chills,instagram,0,0.0037,0,True
+her voice in that song gives me chillss every time,2025-04-24,Delhi,chills,reddit,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-24,Delhi,vomiting,reddit,0,0.0026,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-24,Delhi,pain,instagram,0,0.0041,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-24,Delhi,cough,reddit,0,0.0033,0,False
+her voice in that song gives me chillsa every time,2025-04-24,Delhi,chills,reddit,0,0.0037,0,True
+"vomiting jaise feeling hai aur high vomiting hai, joints paining like crazy",2025-04-25,Delhi,vomiting,twitter,1,0.9971,1,False
+rash ho gaye hain haath me aur extreme nausea aur muscle pain hai,2025-04-25,Delhi,nausea,instagram,1,0.9965,1,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-25,Delhi,cough,twitter,0,0.0026,0,False
+cogh cogh sure Delhi traffic is 'fine' today,2025-04-25,Delhi,cough,twitter,0,0.0045,0,False
+"that new song is so sick, on repeat all day",2025-04-25,Delhi,sick,instagram,0,0.0039,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-25,Delhi,nausea,reddit,0,0.0045,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-25,Delhi,headache,instagram,0,0.0031,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-25,Delhi,nausea,reddit,0,0.0033,0,False
+this project has been such a headache all month,2025-04-25,Delhi,headache,reddit,0,0.0052,0,True
+"sick burn dude, he did not see that coming",2025-04-25,Delhi,sick,reddit,0,0.0045,0,True
+traffic in Delhi today was a real hedache,2025-04-25,Delhi,headache,twitter,0,0.0043,0,False
+that horror movie gave me actual chils,2025-04-25,Delhi,chills,instagram,0,0.004,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-26,Delhi,headache,twitter,0,0.0045,0,False
+her voice in that song gives me chills every time,2025-04-26,Delhi,chills,reddit,0,0.0037,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-26,Delhi,pain,instagram,0,0.0041,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-26,Delhi,shortness of breath,instagram,0,0.0026,0,False
+"that new song is so sick, on repeat all day",2025-04-26,Delhi,sick,twitter,0,0.0039,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-26,Delhi,vomiting,twitter,0,0.0022,0,True
+"sick burn dude, he did not see that coming",2025-04-26,Delhi,sick,twitter,0,0.0045,0,True
+that horror movie gave me actual chills,2025-04-27,Delhi,chills,twitter,0,0.004,0,False
+her voice in that song gives me chills every time,2025-04-27,Delhi,chills,twitter,0,0.0037,0,True
+Bieber feever hit the whole school this week,2025-04-27,Delhi,fever,instagram,0,0.0044,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-27,Delhi,fatigue,instagram,0,0.0026,0,False
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2025-04-27,Delhi,shortness of breath,reddit,0,0.0057,0,True
+nauseating how bad this new policy in Delhi is,2025-04-27,Delhi,headache,instagram,0,0.0037,0,False
+that horror movie gave me actual chills,2025-04-28,Delhi,chills,reddit,0,0.004,0,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-28,Delhi,headache,instagram,0,0.0006,0,True
+world cup fever has taken over Delhi completely,2025-04-28,Delhi,pain,twitter,0,0.0043,0,True
+nauseating how bad this new policy in Delhi is,2025-04-28,Delhi,cough,reddit,0,0.0037,0,False
+horror film dekh ke chils aa gaye boss,2025-04-28,Delhi,chills,instagram,0,0.0044,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-28,Delhi,nausea,instagram,0,0.0045,0,False
+her voice in that song gives me chills every time,2025-04-28,Delhi,chills,reddit,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-29,Delhi,rash,instagram,0,0.0026,0,False
+"I got fever watching this, that movie was so intense",2025-04-29,Delhi,fever,instagram,0,0.0033,0,False
+horror film dekh ke chills aa gaye boss,2025-04-29,Delhi,chills,instagram,0,0.0044,0,True
+gold fever swept the mining town in the story,2025-04-29,Delhi,pain,reddit,0,0.0038,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-29,Delhi,headache,instagram,0,0.0033,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-29,Delhi,sick,twitter,0,0.0046,0,False
+her voice in that song gives me chills every time,2025-04-29,Delhi,chills,twitter,0,0.0037,0,True
+anyone else's kid coming home from school with shortness of breath? ours has had it 3 days,2025-04-30,Delhi,shortness of breath,twitter,1,0.9964,1,False
+Bieber fever hit the whole school this week,2025-04-30,Delhi,fever,reddit,0,0.0044,0,True
+nauseousting how bad this new policy in Delhi is,2025-04-30,Delhi,nausea,instagram,0,0.0065,0,False
+this project has been such a headache all month,2025-04-30,Delhi,headache,twitter,0,0.0052,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-30,Delhi,sick,twitter,0,0.0046,0,False
+that horror movie gave me actual chills,2025-04-30,Delhi,chills,twitter,0,0.004,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-30,Delhi,headache,reddit,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-30,Delhi,shortness of breath,reddit,0,0.0042,0,True
+nauseating how bad this new policy in Delhi is,2025-04-30,Delhi,nausea,reddit,0,0.0037,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-30,Delhi,nausea,instagram,0,0.0045,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-01 00:00:00,Delhi,nausea,twitter,0,0.0045,0,False
+her voice in that song gives me chillsa every time,2025-04-01 00:00:00,Delhi,chills,twitter,0,0.0037,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2025-04-01 00:00:00,Delhi,cough,instagram,0,0.0012,0,True
+that horror movie gave me actual chills,2025-04-01 00:00:00,Delhi,chills,instagram,0,0.004,0,False
+nauseaating how bad this new policy in Delhi is,2025-04-01 00:00:00,Delhi,nausea,instagram,0,0.0065,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-01 00:00:00,Delhi,rash,twitter,0,0.002,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-01 00:00:00,Delhi,headache,instagram,0,0.0026,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-02 00:00:00,Delhi,body ache,twitter,0,0.0026,0,False
+nauseating how bad this new policy in Delhi is,2025-04-02 00:00:00,Delhi,cough,instagram,0,0.0037,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-02 00:00:00,Delhi,sick,instagram,0,0.0046,0,False
+"that new song is so sickk, on repeat all day",2025-04-02 00:00:00,Delhi,sick,reddit,0,0.0079,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-03 00:00:00,Delhi,muscle pain,instagram,0,0.0093,0,True
+"world cup fever has hit me, but I also have a real sore throat and headache",2025-04-03 00:00:00,Delhi,headache,reddit,0,0.0005,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-03 00:00:00,Delhi,fatigue,instagram,0,0.0026,0,False
+"I got fever watching this, that movie was so intense",2025-04-03 00:00:00,Delhi,pain,twitter,0,0.0033,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-04 00:00:00,Delhi,cough,instagram,0,0.0031,0,False
+nauseating how bad this new policy in Delhi is,2025-04-04 00:00:00,Delhi,cough,instagram,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-04 00:00:00,Delhi,pain,instagram,0,0.0043,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-04 00:00:00,Delhi,fever,reddit,0,0.0041,0,True
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-04 00:00:00,Delhi,sore throat,twitter,0,0.002,0,True
+gold fever swept the mining town in the story,2025-04-05 00:00:00,Delhi,pain,twitter,0,0.0038,0,True
+"sick burn dude, he did not see that coming",2025-04-05 00:00:00,Delhi,sick,twitter,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and headache",2025-04-05 00:00:00,Delhi,headache,instagram,0,0.0005,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-05 00:00:00,Delhi,fever,twitter,0,0.0007,0,True
+her voice in that song gives me chills every time,2025-04-05 00:00:00,Delhi,chills,instagram,0,0.0037,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-05 00:00:00,Delhi,headache,reddit,0,0.0033,0,False
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2025-04-05 00:00:00,Delhi,body ache,instagram,0,0.0061,0,True
+that horror movie gave me actual chills,2025-04-05 00:00:00,Delhi,chills,twitter,0,0.004,0,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetite",2025-04-06 00:00:00,Delhi,loss of appetite,reddit,0,0.0034,0,True
+nauseating how bad this new policy in Delhi is,2025-04-06 00:00:00,Delhi,nausea,instagram,0,0.0037,0,False
+horror film dekh ke chills aa gaye boss,2025-04-06 00:00:00,Delhi,chills,twitter,0,0.0044,0,True
+that horror movie gave me actual chills,2025-04-06 00:00:00,Delhi,chills,twitter,0,0.004,0,False
+"that new song is so sick, on repeat all day",2025-04-06 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-06 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+her voice in that song gives me chills every time,2025-04-06 00:00:00,Delhi,chills,reddit,0,0.0037,0,True
+world cup fever has taken over Delhi completely,2025-04-06 00:00:00,Delhi,pain,twitter,0,0.0043,0,True
+"sick burn dude, he did not see that coming",2025-04-06 00:00:00,Delhi,sick,instagram,0,0.0045,0,True
+gold feever swept the mining town in the story,2025-04-07 00:00:00,Delhi,fever,instagram,0,0.0038,0,False
+nauseating how bad this new policy in Delhi is,2025-04-07 00:00:00,Delhi,nausea,instagram,0,0.0037,0,False
+dealing with the landlord is a total headache,2025-04-07 00:00:00,Delhi,headache,twitter,0,0.0049,0,True
+"that new song is so sick, on repeat all day",2025-04-07 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+this project has been such a headache all month,2025-04-07 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+gold fever swept the mining town in the story,2025-04-07 00:00:00,Delhi,pain,reddit,0,0.0038,0,True
+world cup fever has taken over Delhi completely,2025-04-07 00:00:00,Delhi,fever,instagram,0,0.0043,0,True
+"bachhe ko high fatigue hai do din se, cold syrup de diya hai",2025-04-08 00:00:00,Delhi,fatigue,reddit,1,0.9975,1,False
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-08 00:00:00,Delhi,sick,reddit,0,0.0065,0,False
+this project has been such a headeche all month,2025-04-08 00:00:00,Delhi,headache,twitter,0,0.0052,0,False
+that horror movie gave me actual chills,2025-04-08 00:00:00,Delhi,chills,reddit,0,0.004,0,False
+gold fever swept the mining town in the story,2025-04-08 00:00:00,Delhi,pain,twitter,0,0.0038,0,True
+dealing with the landlord is a total headache,2025-04-08 00:00:00,Delhi,headache,twitter,0,0.0049,0,True
+mumbai local me travel karna is a severe hedache,2025-04-08 00:00:00,Delhi,headache,instagram,0,0.0054,0,False
+traffic in Delhi today was a real headache,2025-04-08 00:00:00,Delhi,headache,twitter,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2025-04-08 00:00:00,Delhi,fatigue,reddit,0,0.0022,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-08 00:00:00,Delhi,headache,reddit,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and nausea",2025-04-09 00:00:00,Delhi,nausea,reddit,0,0.0008,0,True
+world cup fever has taken over Delhi completely,2025-04-09 00:00:00,Delhi,pain,reddit,0,0.0043,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-09 00:00:00,Delhi,fever,twitter,0,0.0041,0,True
+"sick burn dude, he did not see that coming",2025-04-09 00:00:00,Delhi,sick,instagram,0,0.0045,0,True
+nauseating how bad this new policy in Delhi is,2025-04-09 00:00:00,Delhi,cough,reddit,0,0.0037,0,False
+"aaj office nahi jaa paunga, severe chills aur fatigue hai yaar",2025-04-10 00:00:00,Delhi,chills,twitter,1,0.9939,1,False
+"aaj office nahi jaa paunga, severe fatigue aur fatigue hai yaar",2025-04-10 00:00:00,Delhi,fatigue,instagram,1,0.9969,1,False
+gale me kharas hai aur mild cough lag raha hai,2025-04-10 00:00:00,Delhi,cough,reddit,1,0.9951,1,False
+"so many people at work have sore throat this week, feels like something is going around",2025-04-10 00:00:00,Delhi,sore throat,instagram,1,0.9965,1,False
+horror film dekh ke chills aa gaye boss,2025-04-10 00:00:00,Delhi,chills,reddit,0,0.0044,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2025-04-10 00:00:00,Delhi,nausea,instagram,0,0.0008,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-10 00:00:00,Delhi,cough,instagram,0,0.0031,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-10 00:00:00,Delhi,muscle pain,instagram,0,0.0093,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-10 00:00:00,Delhi,nausea,twitter,0,0.0045,0,False
+Bieber fever hit the whole school this week,2025-04-10 00:00:00,Delhi,fever,twitter,0,0.0044,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-10 00:00:00,Delhi,headache,instagram,0,0.0033,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-10 00:00:00,Delhi,diarrhea,instagram,0,0.0026,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2025-04-11 00:00:00,Delhi,chills,reddit,0,0.0012,0,True
+"that new song is so sick, on repeat all day",2025-04-11 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-11 00:00:00,Delhi,nausea,twitter,0,0.0031,0,False
+"world cup fever has hit me, but I also have a real sore throat and cough",2025-04-11 00:00:00,Delhi,cough,instagram,0,0.0007,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-11 00:00:00,Delhi,cough,twitter,0,0.0033,0,False
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and loss of appetitee",2025-04-12 00:00:00,Delhi,loss of appetite,reddit,1,0.997,1,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-12 00:00:00,Delhi,fever,twitter,0,0.0041,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-12 00:00:00,Delhi,nausea,reddit,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-12 00:00:00,Delhi,fever,twitter,0,0.0007,0,True
+nauseating how bad this new policy in Delhi is,2025-04-12 00:00:00,Delhi,cough,twitter,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-12 00:00:00,Delhi,headache,twitter,0,0.0031,0,False
+dealing with the landlord is a total headache,2025-04-12 00:00:00,Delhi,headache,instagram,0,0.0049,0,True
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-12 00:00:00,Delhi,muscle pain,instagram,0,0.0093,0,True
+"that new song is so sick, on repeat all day",2025-04-12 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+"my whole family caught something, mainly severe nausea and rash, hope it's not serious",2025-04-13 00:00:00,Delhi,nausea,twitter,1,0.996,1,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-13 00:00:00,Delhi,pain,reddit,0,0.0041,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-13 00:00:00,Delhi,headache,twitter,0,0.0045,0,False
+"sick burn dude, he did not see that coming",2025-04-13 00:00:00,Delhi,sick,reddit,0,0.0045,0,True
+that horror movie gave me actual chills,2025-04-13 00:00:00,Delhi,chills,reddit,0,0.004,0,False
+"that new song is so sick, on repeat all day",2025-04-13 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+"I got fever watching this, that movie was so intense",2025-04-13 00:00:00,Delhi,fever,instagram,0,0.0033,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-13 00:00:00,Delhi,sore throat,reddit,0,0.0022,0,True
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2025-04-13 00:00:00,Delhi,diarrhea,instagram,0,0.0011,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-14 00:00:00,Delhi,nausea,twitter,0,0.0026,0,False
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2025-04-14 00:00:00,Delhi,cough,instagram,0,0.0012,0,True
+"I got fever watching this, that movie was so intense",2025-04-14 00:00:00,Delhi,pain,twitter,0,0.0033,0,False
+traffic in Delhi today was a real headache,2025-04-14 00:00:00,Delhi,headache,instagram,0,0.0043,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-14 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-14 00:00:00,Delhi,cough,instagram,0,0.0045,0,False
+world cup fever has taken over Delhi completely,2025-04-14 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-14 00:00:00,Delhi,fever,reddit,0,0.0041,0,True
+"sick burn dude, he did not see that coming",2025-04-15 00:00:00,Delhi,sick,instagram,0,0.0045,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-15 00:00:00,Delhi,sick,instagram,0,0.0046,0,False
+dealing with the landlord is a total headache,2025-04-15 00:00:00,Delhi,headache,reddit,0,0.0049,0,True
+Bieber fever hit the whole school this week,2025-04-15 00:00:00,Delhi,pain,twitter,0,0.0044,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-15 00:00:00,Delhi,cough,twitter,0,0.0045,0,False
+"I got fever watching this, that movie was so intense",2025-04-15 00:00:00,Delhi,pain,reddit,0,0.0033,0,False
+"had to skip work because of severe chillsa, but watching the match on TV gives me chillsa",2025-04-15 00:00:00,Delhi,chills,twitter,0,0.0008,0,True
+"poora body ache ho raha hai aur body ache bhi hai, lagta hai dengue hai",2025-04-16 00:00:00,Delhi,body ache,instagram,1,0.9965,1,False
+"aaj office nahi jaa paunga, severe fevera aur fatigue hai yaar",2025-04-16 00:00:00,Delhi,fever,reddit,1,0.9943,1,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-16 00:00:00,Delhi,fever,instagram,0,0.0041,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-16 00:00:00,Delhi,nausea,instagram,0,0.0033,0,False
+mumbai local me travel karna is a severe headeche,2025-04-16 00:00:00,Delhi,headache,instagram,0,0.0054,0,False
+couggh couggh sure Delhi traffic is 'fine' today,2025-04-16 00:00:00,Delhi,cough,twitter,0,0.0045,0,False
+horror film dekh ke chills aa gaye boss,2025-04-16 00:00:00,Delhi,chills,reddit,0,0.0044,0,True
+horror film dekh ke chillss aa gaye boss,2025-04-16 00:00:00,Delhi,chills,twitter,0,0.0044,0,False
+"world cup fever has hit me, but I also have a real sore throat and fatiguee",2025-04-16 00:00:00,Delhi,fatigue,reddit,0,0.0008,0,True
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2025-04-16 00:00:00,Delhi,fever,twitter,0,0.0009,0,True
+gold fever swept the mining town in the story,2025-04-17 00:00:00,Delhi,pain,reddit,0,0.0038,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-17 00:00:00,Delhi,headache,twitter,0,0.0045,0,False
+that horror movie gave me actual chills,2025-04-17 00:00:00,Delhi,chills,instagram,0,0.004,0,False
+nauseating how bad this new policy in Delhi is,2025-04-17 00:00:00,Delhi,headache,reddit,0,0.0037,0,False
+"that new song is so sick, on repeat all day",2025-04-18 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-18 00:00:00,Delhi,vomiting,instagram,0,0.0026,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-18 00:00:00,Delhi,nausea,instagram,0,0.0045,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-18 00:00:00,Delhi,cough,instagram,0,0.0031,0,False
+"sick burn dude, he did not see that coming",2025-04-18 00:00:00,Delhi,sick,twitter,0,0.0045,0,True
+mumbai local me travel karna is a severe headache,2025-04-18 00:00:00,Delhi,headache,twitter,0,0.0054,0,False
+"I got fever watching this, that movie was so intense",2025-04-18 00:00:00,Delhi,pain,instagram,0,0.0033,0,False
+nauseaating how bad this new policy in Delhi is,2025-04-18 00:00:00,Delhi,nausea,instagram,0,0.0065,0,False
+horror film dekh ke chills aa gaye boss,2025-04-18 00:00:00,Delhi,chills,instagram,0,0.0044,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-19 00:00:00,Delhi,nausea,reddit,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-19 00:00:00,Delhi,shortness of breath,twitter,0,0.0042,0,True
+"that new song is so sick, on repeat all day",2025-04-19 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+gold fever swept the mining town in the story,2025-04-19 00:00:00,Delhi,fever,instagram,0,0.0038,0,True
+her voice in that song gives me chills every time,2025-04-19 00:00:00,Delhi,chills,reddit,0,0.0037,0,True
+horror film dekh ke chills aa gaye boss,2025-04-19 00:00:00,Delhi,chills,twitter,0,0.0044,0,True
+this project has been such a headache all month,2025-04-19 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+"missed work again because of body ache and joint pain, seems like half the neighborhood is down",2025-04-20 00:00:00,Delhi,body ache,twitter,1,0.9978,1,False
+"joints hurt so bad, running high loss of appetite for 4 days now",2025-04-20 00:00:00,Delhi,loss of appetite,twitter,1,0.9967,1,False
+"been in bed for two days straight with fever, worst I've felt in years",2025-04-20 00:00:00,Delhi,fever,instagram,1,0.9946,1,False
+her voice in that song gives me chills every time,2025-04-20 00:00:00,Delhi,chills,reddit,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-20 00:00:00,Delhi,sore throat,instagram,0,0.0026,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-20 00:00:00,Delhi,sick,instagram,0,0.0046,0,False
+"sick burn dude, he did not see that coming",2025-04-20 00:00:00,Delhi,sick,instagram,0,0.0045,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-20 00:00:00,Delhi,sick,reddit,0,0.0065,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-20 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+world cup fever has taken over Delhi completely,2025-04-20 00:00:00,Delhi,pain,instagram,0,0.0043,0,True
+"I got fever watching this, that movie was so intense",2025-04-21 00:00:00,Delhi,fever,twitter,0,0.0033,0,False
+her voice in that song gives me chills every time,2025-04-21 00:00:00,Delhi,chills,reddit,0,0.0037,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-21 00:00:00,Delhi,headache,reddit,0,0.0031,0,False
+mumbai local me travel karna is a severe headache,2025-04-21 00:00:00,Delhi,headache,reddit,0,0.0054,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-21 00:00:00,Delhi,pain,twitter,0,0.0041,0,True
+"world cup fever has hit me, but I also have a real sore throat and nausea",2025-04-21 00:00:00,Delhi,nausea,instagram,0,0.0008,0,True
+"sick burn dude, he did not see that coming",2025-04-21 00:00:00,Delhi,sick,reddit,0,0.0045,0,True
+her voice in that song gives me chills every time,2025-04-22 00:00:00,Delhi,chills,reddit,0,0.0037,0,True
+horror film dekh ke chills aa gaye boss,2025-04-22 00:00:00,Delhi,chills,instagram,0,0.0044,0,True
+dost ki shadi ka fevera chadha hai sabpe,2025-04-22 00:00:00,Delhi,fever,reddit,0,0.0041,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-23 00:00:00,Delhi,cough,instagram,0,0.0031,0,False
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-23 00:00:00,Delhi,sick,instagram,0,0.0065,0,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-23 00:00:00,Delhi,headache,reddit,0,0.0006,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-23 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-23 00:00:00,Delhi,nausea,reddit,0,0.0045,0,False
+cogh cogh sure Delhi traffic is 'fine' today,2025-04-24 00:00:00,Delhi,cough,twitter,0,0.0045,0,False
+this project has been such a headache all month,2025-04-24 00:00:00,Delhi,headache,instagram,0,0.0052,0,True
+her voice in that song gives me chills every time,2025-04-24 00:00:00,Delhi,chills,instagram,0,0.0037,0,True
+her voice in that song gives me chillss every time,2025-04-24 00:00:00,Delhi,chills,reddit,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-24 00:00:00,Delhi,vomiting,reddit,0,0.0026,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-24 00:00:00,Delhi,pain,instagram,0,0.0041,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-24 00:00:00,Delhi,cough,reddit,0,0.0033,0,False
+her voice in that song gives me chillsa every time,2025-04-24 00:00:00,Delhi,chills,reddit,0,0.0037,0,True
+"vomiting jaise feeling hai aur high vomiting hai, joints paining like crazy",2025-04-25 00:00:00,Delhi,vomiting,twitter,1,0.9971,1,False
+rash ho gaye hain haath me aur extreme nausea aur muscle pain hai,2025-04-25 00:00:00,Delhi,nausea,instagram,1,0.9965,1,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-25 00:00:00,Delhi,cough,twitter,0,0.0026,0,False
+cogh cogh sure Delhi traffic is 'fine' today,2025-04-25 00:00:00,Delhi,cough,twitter,0,0.0045,0,False
+"that new song is so sick, on repeat all day",2025-04-25 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-25 00:00:00,Delhi,nausea,reddit,0,0.0045,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-25 00:00:00,Delhi,headache,instagram,0,0.0031,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-25 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+this project has been such a headache all month,2025-04-25 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+"sick burn dude, he did not see that coming",2025-04-25 00:00:00,Delhi,sick,reddit,0,0.0045,0,True
+traffic in Delhi today was a real hedache,2025-04-25 00:00:00,Delhi,headache,twitter,0,0.0043,0,False
+that horror movie gave me actual chils,2025-04-25 00:00:00,Delhi,chills,instagram,0,0.004,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-26 00:00:00,Delhi,headache,twitter,0,0.0045,0,False
+her voice in that song gives me chills every time,2025-04-26 00:00:00,Delhi,chills,reddit,0,0.0037,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-26 00:00:00,Delhi,pain,instagram,0,0.0041,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-26 00:00:00,Delhi,shortness of breath,instagram,0,0.0026,0,False
+"that new song is so sick, on repeat all day",2025-04-26 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-26 00:00:00,Delhi,vomiting,twitter,0,0.0022,0,True
+"sick burn dude, he did not see that coming",2025-04-26 00:00:00,Delhi,sick,twitter,0,0.0045,0,True
+that horror movie gave me actual chills,2025-04-27 00:00:00,Delhi,chills,twitter,0,0.004,0,False
+her voice in that song gives me chills every time,2025-04-27 00:00:00,Delhi,chills,twitter,0,0.0037,0,True
+Bieber feever hit the whole school this week,2025-04-27 00:00:00,Delhi,fever,instagram,0,0.0044,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-27 00:00:00,Delhi,fatigue,instagram,0,0.0026,0,False
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2025-04-27 00:00:00,Delhi,shortness of breath,reddit,0,0.0057,0,True
+nauseating how bad this new policy in Delhi is,2025-04-27 00:00:00,Delhi,headache,instagram,0,0.0037,0,False
+that horror movie gave me actual chills,2025-04-28 00:00:00,Delhi,chills,reddit,0,0.004,0,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-28 00:00:00,Delhi,headache,instagram,0,0.0006,0,True
+world cup fever has taken over Delhi completely,2025-04-28 00:00:00,Delhi,pain,twitter,0,0.0043,0,True
+nauseating how bad this new policy in Delhi is,2025-04-28 00:00:00,Delhi,cough,reddit,0,0.0037,0,False
+horror film dekh ke chils aa gaye boss,2025-04-28 00:00:00,Delhi,chills,instagram,0,0.0044,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-28 00:00:00,Delhi,nausea,instagram,0,0.0045,0,False
+her voice in that song gives me chills every time,2025-04-28 00:00:00,Delhi,chills,reddit,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-29 00:00:00,Delhi,rash,instagram,0,0.0026,0,False
+"I got fever watching this, that movie was so intense",2025-04-29 00:00:00,Delhi,fever,instagram,0,0.0033,0,False
+horror film dekh ke chills aa gaye boss,2025-04-29 00:00:00,Delhi,chills,instagram,0,0.0044,0,True
+gold fever swept the mining town in the story,2025-04-29 00:00:00,Delhi,pain,reddit,0,0.0038,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-29 00:00:00,Delhi,headache,instagram,0,0.0033,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-29 00:00:00,Delhi,sick,twitter,0,0.0046,0,False
+her voice in that song gives me chills every time,2025-04-29 00:00:00,Delhi,chills,twitter,0,0.0037,0,True
+anyone else's kid coming home from school with shortness of breath? ours has had it 3 days,2025-04-30 00:00:00,Delhi,shortness of breath,twitter,1,0.9964,1,False
+Bieber fever hit the whole school this week,2025-04-30 00:00:00,Delhi,fever,reddit,0,0.0044,0,True
+nauseousting how bad this new policy in Delhi is,2025-04-30 00:00:00,Delhi,nausea,instagram,0,0.0065,0,False
+this project has been such a headache all month,2025-04-30 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-30 00:00:00,Delhi,sick,twitter,0,0.0046,0,False
+that horror movie gave me actual chills,2025-04-30 00:00:00,Delhi,chills,twitter,0,0.004,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-30 00:00:00,Delhi,headache,reddit,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-30 00:00:00,Delhi,shortness of breath,reddit,0,0.0042,0,True
+nauseating how bad this new policy in Delhi is,2025-04-30 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-30 00:00:00,Delhi,nausea,instagram,0,0.0045,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-01 00:00:00,Delhi,sick,twitter,0,0.0045,0,False
+her voice in that song gives me chills every time,2025-04-01 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-01 00:00:00,Delhi,cough,twitter,0,0.0032,0,False
+gold fever swept the mining town in the story,2025-04-01 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-01 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+"that new song is so sickk, on repeat all day",2025-04-01 00:00:00,Delhi,sick,twitter,0,0.0077,0,False
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2025-04-01 00:00:00,Delhi,muscle pain,reddit,0,0.0084,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-01 00:00:00,Delhi,nausea,reddit,0,0.0047,0,False
+world cup fever has taken over Delhi completely,2025-04-02 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-02 00:00:00,Delhi,fever,reddit,0,0.0039,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-02 00:00:00,Delhi,nausea,reddit,0,0.0047,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-02 00:00:00,Delhi,loss of appetite,reddit,0,0.0025,0,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetitee",2025-04-02 00:00:00,Delhi,loss of appetite,instagram,0,0.0011,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-02 00:00:00,Delhi,nausea,twitter,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-03 00:00:00,Delhi,fever,twitter,0,0.0039,0,True
+gold fever swept the mining town in the story,2025-04-03 00:00:00,Delhi,pain,reddit,0,0.0036,0,True
+her voice in that song gives me chills every time,2025-04-03 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2025-04-03 00:00:00,Delhi,nausea,instagram,0,0.0012,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2025-04-03 00:00:00,Delhi,body ache,instagram,0,0.0037,0,True
+dealing with the landlord is a total headache,2025-04-04 00:00:00,Delhi,headache,twitter,0,0.005,0,True
+that horror movie gave me actual chills,2025-04-04 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2025-04-04 00:00:00,Delhi,rash,twitter,0,0.0025,0,True
+"I got fever watching this, that movie was so intense",2025-04-04 00:00:00,Delhi,pain,twitter,0,0.0032,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2025-04-04 00:00:00,Delhi,loss of appetite,instagram,0,0.0046,0,True
+"had to skip work because of severe body achee, but watching the match on TV gives me chills",2025-04-04 00:00:00,Delhi,body ache,instagram,0,0.0014,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-04 00:00:00,Delhi,pain,twitter,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-04 00:00:00,Delhi,sore throat,twitter,0,0.0017,0,True
+horror film dekh ke chills aa gaye boss,2025-04-04 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+mumbai local me travel karna is a severe headeche,2025-04-05 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+horror film dekh ke chils aa gaye boss,2025-04-05 00:00:00,Delhi,chills,instagram,0,0.0042,0,False
+her voice in that song gives me chills every time,2025-04-05 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-05 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2025-04-05 00:00:00,Delhi,loss of appetite,twitter,0,0.0046,0,True
+Bieber fever hit the whole school this week,2025-04-05 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-05 00:00:00,Delhi,rash,twitter,0,0.0017,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2025-04-06 00:00:00,Delhi,body ache,instagram,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-06 00:00:00,Delhi,diarrhea,reddit,0,0.0025,0,False
+nauseating how bad this new policy in Delhi is,2025-04-06 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+dealing with the landlord is a total headache,2025-04-06 00:00:00,Delhi,headache,reddit,0,0.005,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-07 00:00:00,Delhi,sore throat,reddit,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-07 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+"sick burn dude, he did not see that coming",2025-04-07 00:00:00,Delhi,sick,reddit,0,0.0043,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-07 00:00:00,Delhi,nausea,twitter,0,0.0033,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-07 00:00:00,Delhi,vomiting,instagram,0,0.0021,0,True
+"I got fever watching this, that movie was so intense",2025-04-07 00:00:00,Delhi,pain,twitter,0,0.0032,0,False
+nauseating how bad this new policy in Delhi is,2025-04-07 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+"emergency room wait was 4 hours, doctor said lots of chills cases this week",2025-04-08 00:00:00,Delhi,chills,twitter,1,0.9951,1,False
+Bieber fever hit the whole school this week,2025-04-08 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+gold fever swept the mining town in the story,2025-04-08 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+that horror movie gave me actual chills,2025-04-08 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-08 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+her voice in that song gives me chills every time,2025-04-08 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+this project has been such a headache all month,2025-04-08 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-08 00:00:00,Delhi,nausea,reddit,0,0.0047,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-08 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+anyone else's kid coming home from school with fatigue? ours has had it 3 days,2025-04-09 00:00:00,Delhi,fatigue,twitter,1,0.9972,1,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetitee",2025-04-09 00:00:00,Delhi,loss of appetite,instagram,0,0.0011,0,True
+horror film dekh ke chills aa gaye boss,2025-04-09 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2025-04-09 00:00:00,Delhi,loss of appetite,twitter,0,0.0046,0,True
+"I got fever watching this, that movie was so intense",2025-04-09 00:00:00,Delhi,fever,reddit,0,0.0032,0,False
+that horror movie gave me actual chills,2025-04-09 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-09 00:00:00,Delhi,headache,instagram,0,0.0032,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-09 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-09 00:00:00,Delhi,body ache,instagram,0,0.0025,0,False
+her voice in that song gives me chills every time,2025-04-09 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-10 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+gold fever swept the mining town in the story,2025-04-10 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+nauseating how bad this new policy in Delhi is,2025-04-10 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-10 00:00:00,Delhi,cough,twitter,0,0.0033,0,False
+"that new song is so sick, on repeat all day",2025-04-10 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+"I got fever watching this, that movie was so intense",2025-04-10 00:00:00,Delhi,fever,twitter,0,0.0032,0,False
+horror film dekh ke chills aa gaye boss,2025-04-10 00:00:00,Delhi,chills,twitter,0,0.0042,0,True
+"emergency room wait was 4 hours, doctor said lots of headache cases this week",2025-04-11 00:00:00,Delhi,headache,instagram,1,0.9949,1,False
+mumbai local me travel karna is a severe headache,2025-04-11 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+"world cup fever has hit me, but I also have a real sore throat and coughh",2025-04-11 00:00:00,Delhi,cough,reddit,0,0.0006,0,True
+this project has been such a headache all month,2025-04-11 00:00:00,Delhi,headache,instagram,0,0.0052,0,True
+horror film dekh ke chills aa gaye boss,2025-04-11 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-11 00:00:00,Delhi,sore throat,instagram,0,0.0025,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-11 00:00:00,Delhi,nausea,twitter,0,0.0047,0,False
+"that new song is so sick, on repeat all day",2025-04-11 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+"emergency room wait was 4 hours, doctor said lots of fatigue cases this week",2025-04-12 00:00:00,Delhi,fatigue,twitter,1,0.9975,1,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-12 00:00:00,Delhi,headache,twitter,0,0.0025,0,False
+mumbai local me travel karna is a severe headache,2025-04-12 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-12 00:00:00,Delhi,headache,twitter,0,0.0047,0,False
+traffic in Delhi today was a real headach,2025-04-12 00:00:00,Delhi,headache,twitter,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and headache",2025-04-12 00:00:00,Delhi,headache,instagram,0,0.0005,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-12 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+Bieber fever hit the whole school this week,2025-04-12 00:00:00,Delhi,pain,reddit,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-12 00:00:00,Delhi,fever,twitter,0,0.0006,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-13 00:00:00,Delhi,nausea,instagram,0,0.0047,0,False
+"that new song is so sick, on repeat all day",2025-04-13 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+dealing with the landlord is a total headach,2025-04-13 00:00:00,Delhi,headache,instagram,0,0.005,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-13 00:00:00,Delhi,nausea,instagram,0,0.0032,0,False
+"I got fever watching this, that movie was so intense",2025-04-13 00:00:00,Delhi,pain,instagram,0,0.0032,0,False
+"had to skip work because of severe rashh, but watching the match on TV gives me chills",2025-04-13 00:00:00,Delhi,rash,instagram,0,0.0008,0,True
+her voice in that song gives me chills every time,2025-04-13 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+Bieber fever hit the whole school this week,2025-04-13 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+"emergency room wait was 4 hours, doctor said lots of headache cases this week",2025-04-14 00:00:00,Delhi,headache,twitter,1,0.9949,1,False
+gale me kharas hai aur mild shortness of breathh lag raha hai,2025-04-14 00:00:00,Delhi,shortness of breath,instagram,1,0.9969,1,False
+world cup fever has taken over Delhi completely,2025-04-14 00:00:00,Delhi,fever,twitter,0,0.0045,0,True
+gold fever swept the mining town in the story,2025-04-14 00:00:00,Delhi,pain,reddit,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2025-04-14 00:00:00,Delhi,headache,instagram,0,0.0055,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-14 00:00:00,Delhi,nausea,instagram,0,0.0033,0,False
+dost ki shadi ka feverr chadha hai sabpe,2025-04-14 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-14 00:00:00,Delhi,muscle pain,instagram,0,0.0025,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-14 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-14 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2025-04-14 00:00:00,Delhi,fatigue,instagram,0,0.002,0,True
+nauseating how bad this new policy in Delhi is,2025-04-14 00:00:00,Delhi,cough,reddit,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-14 00:00:00,Delhi,muscle pain,reddit,0,0.0066,0,True
+"sick burn dude, he did not see that coming",2025-04-15 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-15 00:00:00,Delhi,chills,instagram,0,0.0025,0,False
+world cup fever has taken over Delhi completely,2025-04-15 00:00:00,Delhi,pain,reddit,0,0.0045,0,True
+"had to skip work because of severe feever, but watching the match on TV gives me chills",2025-04-15 00:00:00,Delhi,fever,instagram,0,0.0008,0,True
+gold feverr swept the mining town in the story,2025-04-15 00:00:00,Delhi,fever,twitter,0,0.0036,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-16 00:00:00,Delhi,shortness of breath,reddit,0,0.0044,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-16 00:00:00,Delhi,fever,twitter,0,0.0039,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-16 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+her voice in that song gives me chills every time,2025-04-16 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+world cup fever has taken over Delhi completely,2025-04-16 00:00:00,Delhi,pain,instagram,0,0.0045,0,True
+nauseating how bad this new policy in Delhi is,2025-04-16 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+traffic in Delhi today was a real headache,2025-04-16 00:00:00,Delhi,headache,reddit,0,0.0045,0,True
+gold fever swept the mining town in the story,2025-04-16 00:00:00,Delhi,pain,instagram,0,0.0036,0,True
+traffic in Delhi today was a real headache,2025-04-17 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-17 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+world cup fever has taken over Delhi completely,2025-04-17 00:00:00,Delhi,pain,reddit,0,0.0045,0,True
+that horror movie gave me actual chills,2025-04-17 00:00:00,Delhi,chills,twitter,0,0.0037,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-17 00:00:00,Delhi,fever,twitter,0,0.0025,0,False
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-17 00:00:00,Delhi,fever,reddit,0,0.0006,0,True
+"I got fever watching this, that movie was so intense",2025-04-18 00:00:00,Delhi,pain,instagram,0,0.0032,0,False
+gold fever swept the mining town in the story,2025-04-18 00:00:00,Delhi,pain,instagram,0,0.0036,0,True
+"world cup fever has hit me, but I also have a real sore throat and headache",2025-04-18 00:00:00,Delhi,headache,instagram,0,0.0005,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-18 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+her voice in that song gives me chills every time,2025-04-18 00:00:00,Delhi,chills,twitter,0,0.0035,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2025-04-18 00:00:00,Delhi,cough,twitter,0,0.0012,0,True
+that horror movie gave me actual chills,2025-04-18 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+"bachhe ko high cough hai do din se, cold syrup de diya hai",2025-04-19 00:00:00,Delhi,cough,instagram,1,0.9952,1,False
+"my whole family caught something, mainly severe headache and rash, hope it's not serious",2025-04-19 00:00:00,Delhi,headache,reddit,1,0.9951,1,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-19 00:00:00,Delhi,nausea,reddit,0,0.0047,0,False
+"had to skip work because of severe shortness of breathh, but watching the match on TV gives me chills",2025-04-19 00:00:00,Delhi,shortness of breath,twitter,0,0.0019,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-19 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-19 00:00:00,Delhi,rash,reddit,0,0.0025,0,False
+dealing with the landlord is a total headache,2025-04-19 00:00:00,Delhi,headache,twitter,0,0.005,0,True
+gold fever swept the mining town in the story,2025-04-19 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2025-04-19 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Delhi completely,2025-04-20 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+Bieber fever hit the whole school this week,2025-04-20 00:00:00,Delhi,fever,instagram,0,0.0043,0,True
+gold fever swept the mining town in the story,2025-04-20 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-20 00:00:00,Delhi,cough,reddit,0,0.0047,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-20 00:00:00,Delhi,pain,twitter,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2025-04-20 00:00:00,Delhi,nausea,twitter,0,0.0007,0,True
+traffic in Delhi today was a real headache,2025-04-20 00:00:00,Delhi,headache,reddit,0,0.0045,0,True
+"mujhe bohot cogh ho gaya hai, throat pain bhi hai aur cold bhi",2025-04-21 00:00:00,Delhi,cough,instagram,1,0.9956,1,False
+rash ho gaye hain haath me aur extreme body ache aur muscle pain hai,2025-04-21 00:00:00,Delhi,body ache,twitter,1,0.9983,1,False
+her voice in that song gives me chills every time,2025-04-21 00:00:00,Delhi,chills,instagram,0,0.0035,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-21 00:00:00,Delhi,cough,instagram,0,0.0033,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-21 00:00:00,Delhi,vomiting,twitter,0,0.0021,0,True
+"that new song is so sick, on repeat all day",2025-04-21 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2025-04-21 00:00:00,Delhi,fatigue,twitter,0,0.0042,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-21 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+Bieber fever hit the whole school this week,2025-04-21 00:00:00,Delhi,fever,instagram,0,0.0043,0,True
+horror film dekh ke chils aa gaye boss,2025-04-21 00:00:00,Delhi,chills,twitter,0,0.0042,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-21 00:00:00,Delhi,sore throat,instagram,0,0.003,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-21 00:00:00,Delhi,fever,reddit,0,0.0039,0,True
+"sick burn dude, he did not see that coming",2025-04-22 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+Bieber fever hit the whole school this week,2025-04-22 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+"had to skip work because of severe headeche, but watching the match on TV gives me chills",2025-04-22 00:00:00,Delhi,headache,reddit,0,0.0008,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-22 00:00:00,Delhi,fever,twitter,0,0.0006,0,True
+this project has been such a headache all month,2025-04-22 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+"that new song is so sick, on repeat all day",2025-04-23 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+nauseating how bad this new policy in Delhi is,2025-04-23 00:00:00,Delhi,headache,twitter,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-23 00:00:00,Delhi,cough,twitter,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-23 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+"mujhe bohot fatiguee ho gaya hai, throat pain bhi hai aur cold bhi",2025-04-24 00:00:00,Delhi,fatigue,twitter,1,0.9969,1,False
+world cup fever has taken over Delhi completely,2025-04-24 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-24 00:00:00,Delhi,headache,reddit,0,0.0006,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-24 00:00:00,Delhi,headache,reddit,0,0.0047,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2025-04-24 00:00:00,Delhi,fatigue,twitter,0,0.002,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-24 00:00:00,Delhi,headache,instagram,0,0.0033,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-24 00:00:00,Delhi,vomiting,reddit,0,0.0021,0,True
+nauseating how bad this new policy in Delhi is,2025-04-24 00:00:00,Delhi,headache,reddit,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-24 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-24 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+that horror movie gave me actual chills,2025-04-25 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+"world cup feever has hit me, but I also have a real sore throat and feever",2025-04-25 00:00:00,Delhi,fever,instagram,0,0.0006,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-25 00:00:00,Delhi,vomiting,reddit,0,0.0025,0,False
+"sick burn dude, he did not see that coming",2025-04-25 00:00:00,Delhi,sick,reddit,0,0.0043,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-25 00:00:00,Delhi,fever,reddit,0,0.0039,0,True
+"joints hurt so bad, running high rash for 4 days now",2025-04-26 00:00:00,Delhi,rash,twitter,1,0.9979,1,False
+mumbai local me travel karna is a severe headache,2025-04-26 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-26 00:00:00,Delhi,nausea,twitter,0,0.0047,0,False
+world cup fever has taken over Delhi completely,2025-04-26 00:00:00,Delhi,pain,instagram,0,0.0045,0,True
+this project has been such a headache all month,2025-04-26 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+nauseating how bad this new policy in Delhi is,2025-04-26 00:00:00,Delhi,headache,twitter,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-26 00:00:00,Delhi,nausea,instagram,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-26 00:00:00,Delhi,fever,reddit,0,0.0006,0,True
+that horror movie gave me actual chills,2025-04-27 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-27 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-27 00:00:00,Delhi,nausea,reddit,0,0.0032,0,False
+mumbai local me travel karna is a severe headache,2025-04-27 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-27 00:00:00,Delhi,cough,instagram,0,0.0033,0,False
+gold fever swept the mining town in the story,2025-04-27 00:00:00,Delhi,pain,instagram,0,0.0036,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-27 00:00:00,Delhi,cough,instagram,0,0.0047,0,False
+dost ki shadi ka feever chadha hai sabpe,2025-04-28 00:00:00,Delhi,fever,reddit,0,0.0039,0,False
+Bieber fever hit the whole school this week,2025-04-28 00:00:00,Delhi,pain,twitter,0,0.0043,0,True
+gold fever swept the mining town in the story,2025-04-28 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+"I got fever watching this, that movie was so intense",2025-04-28 00:00:00,Delhi,fever,instagram,0,0.0032,0,False
+world cup fever has taken over Delhi completely,2025-04-28 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-29 00:00:00,Delhi,nausea,instagram,0,0.0032,0,False
+horror film dekh ke chills aa gaye boss,2025-04-29 00:00:00,Delhi,chills,reddit,0,0.0042,0,True
+traffic in Delhi today was a real headeche,2025-04-29 00:00:00,Delhi,headache,instagram,0,0.0045,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-29 00:00:00,Delhi,sore throat,instagram,0,0.003,0,True
+this project has been such a headache all month,2025-04-29 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-29 00:00:00,Delhi,cough,twitter,0,0.0047,0,False
+"sick burn dude, he did not see that coming",2025-04-30 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-30 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+"I got fever watching this, that movie was so intense",2025-04-30 00:00:00,Delhi,pain,twitter,0,0.0032,0,False
+"that new song is so sick, on repeat all day",2025-04-30 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+"world cup fever has hit me, but I also have a real sore throat and rashh",2025-04-30 00:00:00,Delhi,rash,twitter,0,0.0006,0,True
+"aaj office nahi jaa paunga, severe chillsa aur fatigue hai yaar",2025-04-01 00:00:00,Delhi,chills,reddit,1,0.9949,1,False
+"so many people at work have fever this week, feels like something is going around",2025-04-01 00:00:00,Delhi,fever,twitter,1,0.9951,1,False
+traffic in Delhi today was a real headeche,2025-04-01 00:00:00,Delhi,headache,instagram,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-01 00:00:00,Delhi,muscle pain,instagram,0,0.0066,0,True
+horror film dekh ke chills aa gaye boss,2025-04-01 00:00:00,Delhi,chills,reddit,0,0.0042,0,True
+"sick burn dude, he did not see that coming",2025-04-01 00:00:00,Delhi,sick,reddit,0,0.0043,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-01 00:00:00,Delhi,headache,instagram,0,0.0033,0,False
+gold fever swept the mining town in the story,2025-04-01 00:00:00,Delhi,pain,reddit,0,0.0036,0,True
+world cup fever has taken over Delhi completely,2025-04-01 00:00:00,Delhi,pain,instagram,0,0.0045,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-02 00:00:00,Delhi,sick,twitter,0,0.0045,0,False
+her voice in that song gives me chills every time,2025-04-02 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-02 00:00:00,Delhi,cough,twitter,0,0.0032,0,False
+gold fever swept the mining town in the story,2025-04-02 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-02 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+"that new song is so sickk, on repeat all day",2025-04-02 00:00:00,Delhi,sick,twitter,0,0.0077,0,False
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2025-04-02 00:00:00,Delhi,muscle pain,reddit,0,0.0084,0,True
+world cup fever has taken over Delhi completely,2025-04-03 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-03 00:00:00,Delhi,fever,reddit,0,0.0039,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-03 00:00:00,Delhi,nausea,reddit,0,0.0047,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-03 00:00:00,Delhi,loss of appetite,reddit,0,0.0025,0,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetitee",2025-04-03 00:00:00,Delhi,loss of appetite,instagram,0,0.0011,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-03 00:00:00,Delhi,nausea,twitter,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-04 00:00:00,Delhi,fever,twitter,0,0.0039,0,True
+gold fever swept the mining town in the story,2025-04-04 00:00:00,Delhi,pain,reddit,0,0.0036,0,True
+her voice in that song gives me chills every time,2025-04-04 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2025-04-04 00:00:00,Delhi,nausea,instagram,0,0.0012,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2025-04-04 00:00:00,Delhi,body ache,instagram,0,0.0037,0,True
+dealing with the landlord is a total headache,2025-04-05 00:00:00,Delhi,headache,twitter,0,0.005,0,True
+that horror movie gave me actual chills,2025-04-05 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2025-04-05 00:00:00,Delhi,rash,twitter,0,0.0025,0,True
+"I got fever watching this, that movie was so intense",2025-04-05 00:00:00,Delhi,pain,twitter,0,0.0032,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2025-04-05 00:00:00,Delhi,loss of appetite,instagram,0,0.0046,0,True
+"had to skip work because of severe body achee, but watching the match on TV gives me chills",2025-04-05 00:00:00,Delhi,body ache,instagram,0,0.0014,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-05 00:00:00,Delhi,pain,twitter,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-05 00:00:00,Delhi,sore throat,twitter,0,0.0017,0,True
+horror film dekh ke chills aa gaye boss,2025-04-05 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+mumbai local me travel karna is a severe headeche,2025-04-06 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+horror film dekh ke chils aa gaye boss,2025-04-06 00:00:00,Delhi,chills,instagram,0,0.0042,0,False
+her voice in that song gives me chills every time,2025-04-06 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-06 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2025-04-06 00:00:00,Delhi,loss of appetite,twitter,0,0.0046,0,True
+Bieber fever hit the whole school this week,2025-04-06 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-06 00:00:00,Delhi,rash,twitter,0,0.0017,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2025-04-07 00:00:00,Delhi,body ache,instagram,0,0.0037,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-07 00:00:00,Delhi,diarrhea,reddit,0,0.0025,0,False
+nauseating how bad this new policy in Delhi is,2025-04-07 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+dealing with the landlord is a total headache,2025-04-07 00:00:00,Delhi,headache,reddit,0,0.005,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-08 00:00:00,Delhi,sore throat,reddit,0,0.0025,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-08 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+"sick burn dude, he did not see that coming",2025-04-08 00:00:00,Delhi,sick,reddit,0,0.0043,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-08 00:00:00,Delhi,nausea,twitter,0,0.0033,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-08 00:00:00,Delhi,vomiting,instagram,0,0.0021,0,True
+"I got fever watching this, that movie was so intense",2025-04-08 00:00:00,Delhi,pain,twitter,0,0.0032,0,False
+nauseating how bad this new policy in Delhi is,2025-04-08 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+"emergency room wait was 4 hours, doctor said lots of chills cases this week",2025-04-09 00:00:00,Delhi,chills,twitter,1,0.9951,1,False
+Bieber fever hit the whole school this week,2025-04-09 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+gold fever swept the mining town in the story,2025-04-09 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-09 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+this project has been such a headache all month,2025-04-09 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-09 00:00:00,Delhi,nausea,reddit,0,0.0047,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-09 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+anyone else's kid coming home from school with fatigue? ours has had it 3 days,2025-04-10 00:00:00,Delhi,fatigue,twitter,1,0.9972,1,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetitee",2025-04-10 00:00:00,Delhi,loss of appetite,instagram,0,0.0011,0,True
+horror film dekh ke chills aa gaye boss,2025-04-10 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2025-04-10 00:00:00,Delhi,loss of appetite,twitter,0,0.0046,0,True
+"I got fever watching this, that movie was so intense",2025-04-10 00:00:00,Delhi,fever,reddit,0,0.0032,0,False
+that horror movie gave me actual chills,2025-04-10 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-10 00:00:00,Delhi,headache,instagram,0,0.0032,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-10 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-10 00:00:00,Delhi,body ache,instagram,0,0.0025,0,False
+her voice in that song gives me chills every time,2025-04-10 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-11 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+gold fever swept the mining town in the story,2025-04-11 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+nauseating how bad this new policy in Delhi is,2025-04-11 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+"I got fever watching this, that movie was so intense",2025-04-11 00:00:00,Delhi,fever,twitter,0,0.0032,0,False
+horror film dekh ke chills aa gaye boss,2025-04-11 00:00:00,Delhi,chills,twitter,0,0.0042,0,True
+"emergency room wait was 4 hours, doctor said lots of headache cases this week",2025-04-12 00:00:00,Delhi,headache,instagram,1,0.9949,1,False
+"world cup fever has hit me, but I also have a real sore throat and coughh",2025-04-12 00:00:00,Delhi,cough,reddit,0,0.0006,0,True
+this project has been such a headache all month,2025-04-12 00:00:00,Delhi,headache,instagram,0,0.0052,0,True
+horror film dekh ke chills aa gaye boss,2025-04-12 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-12 00:00:00,Delhi,sore throat,instagram,0,0.0025,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-12 00:00:00,Delhi,nausea,twitter,0,0.0047,0,False
+"that new song is so sick, on repeat all day",2025-04-12 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+"emergency room wait was 4 hours, doctor said lots of fatigue cases this week",2025-04-13 00:00:00,Delhi,fatigue,twitter,1,0.9975,1,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-13 00:00:00,Delhi,headache,twitter,0,0.0025,0,False
+mumbai local me travel karna is a severe headache,2025-04-13 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-13 00:00:00,Delhi,headache,twitter,0,0.0047,0,False
+traffic in Delhi today was a real headach,2025-04-13 00:00:00,Delhi,headache,twitter,0,0.0045,0,False
+"world cup fever has hit me, but I also have a real sore throat and headache",2025-04-13 00:00:00,Delhi,headache,instagram,0,0.0005,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-13 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+Bieber fever hit the whole school this week,2025-04-13 00:00:00,Delhi,pain,reddit,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-13 00:00:00,Delhi,fever,twitter,0,0.0006,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-14 00:00:00,Delhi,nausea,instagram,0,0.0047,0,False
+"that new song is so sick, on repeat all day",2025-04-14 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+dealing with the landlord is a total headach,2025-04-14 00:00:00,Delhi,headache,instagram,0,0.005,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-14 00:00:00,Delhi,nausea,instagram,0,0.0032,0,False
+"I got fever watching this, that movie was so intense",2025-04-14 00:00:00,Delhi,pain,instagram,0,0.0032,0,False
+"had to skip work because of severe rashh, but watching the match on TV gives me chills",2025-04-14 00:00:00,Delhi,rash,instagram,0,0.0008,0,True
+her voice in that song gives me chills every time,2025-04-14 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+Bieber fever hit the whole school this week,2025-04-14 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+"emergency room wait was 4 hours, doctor said lots of headache cases this week",2025-04-15 00:00:00,Delhi,headache,twitter,1,0.9949,1,False
+gale me kharas hai aur mild shortness of breathh lag raha hai,2025-04-15 00:00:00,Delhi,shortness of breath,instagram,1,0.9969,1,False
+world cup fever has taken over Delhi completely,2025-04-15 00:00:00,Delhi,fever,twitter,0,0.0045,0,True
+gold fever swept the mining town in the story,2025-04-15 00:00:00,Delhi,pain,reddit,0,0.0036,0,True
+mumbai local me travel karna is a severe headache,2025-04-15 00:00:00,Delhi,headache,instagram,0,0.0055,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-15 00:00:00,Delhi,nausea,instagram,0,0.0033,0,False
+dost ki shadi ka feverr chadha hai sabpe,2025-04-15 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-15 00:00:00,Delhi,muscle pain,instagram,0,0.0025,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-15 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-15 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2025-04-15 00:00:00,Delhi,fatigue,instagram,0,0.002,0,True
+nauseating how bad this new policy in Delhi is,2025-04-15 00:00:00,Delhi,cough,reddit,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-15 00:00:00,Delhi,muscle pain,reddit,0,0.0066,0,True
+"sick burn dude, he did not see that coming",2025-04-16 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-16 00:00:00,Delhi,chills,instagram,0,0.0025,0,False
+world cup fever has taken over Delhi completely,2025-04-16 00:00:00,Delhi,pain,reddit,0,0.0045,0,True
+"had to skip work because of severe feever, but watching the match on TV gives me chills",2025-04-16 00:00:00,Delhi,fever,instagram,0,0.0008,0,True
+gold feverr swept the mining town in the story,2025-04-16 00:00:00,Delhi,fever,twitter,0,0.0036,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-17 00:00:00,Delhi,shortness of breath,reddit,0,0.0044,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-17 00:00:00,Delhi,fever,twitter,0,0.0039,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-17 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+her voice in that song gives me chills every time,2025-04-17 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+world cup fever has taken over Delhi completely,2025-04-17 00:00:00,Delhi,pain,instagram,0,0.0045,0,True
+nauseating how bad this new policy in Delhi is,2025-04-17 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+traffic in Delhi today was a real headache,2025-04-17 00:00:00,Delhi,headache,reddit,0,0.0045,0,True
+gold fever swept the mining town in the story,2025-04-17 00:00:00,Delhi,pain,instagram,0,0.0036,0,True
+traffic in Delhi today was a real headache,2025-04-18 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-18 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+world cup fever has taken over Delhi completely,2025-04-18 00:00:00,Delhi,pain,reddit,0,0.0045,0,True
+that horror movie gave me actual chills,2025-04-18 00:00:00,Delhi,chills,twitter,0,0.0037,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-18 00:00:00,Delhi,fever,twitter,0,0.0025,0,False
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-18 00:00:00,Delhi,fever,reddit,0,0.0006,0,True
+"I got fever watching this, that movie was so intense",2025-04-19 00:00:00,Delhi,pain,instagram,0,0.0032,0,False
+gold fever swept the mining town in the story,2025-04-19 00:00:00,Delhi,pain,instagram,0,0.0036,0,True
+"world cup fever has hit me, but I also have a real sore throat and headache",2025-04-19 00:00:00,Delhi,headache,instagram,0,0.0005,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-19 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+her voice in that song gives me chills every time,2025-04-19 00:00:00,Delhi,chills,twitter,0,0.0035,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2025-04-19 00:00:00,Delhi,cough,twitter,0,0.0012,0,True
+that horror movie gave me actual chills,2025-04-19 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+"bachhe ko high cough hai do din se, cold syrup de diya hai",2025-04-20 00:00:00,Delhi,cough,instagram,1,0.9952,1,False
+"my whole family caught something, mainly severe headache and rash, hope it's not serious",2025-04-20 00:00:00,Delhi,headache,reddit,1,0.9951,1,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-20 00:00:00,Delhi,nausea,reddit,0,0.0047,0,False
+"had to skip work because of severe shortness of breathh, but watching the match on TV gives me chills",2025-04-20 00:00:00,Delhi,shortness of breath,twitter,0,0.0019,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-20 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-20 00:00:00,Delhi,rash,reddit,0,0.0025,0,False
+dealing with the landlord is a total headache,2025-04-20 00:00:00,Delhi,headache,twitter,0,0.005,0,True
+mumbai local me travel karna is a severe headache,2025-04-20 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Delhi completely,2025-04-21 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+gold fever swept the mining town in the story,2025-04-21 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-21 00:00:00,Delhi,cough,reddit,0,0.0047,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-21 00:00:00,Delhi,pain,twitter,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseaa",2025-04-21 00:00:00,Delhi,nausea,twitter,0,0.0007,0,True
+traffic in Delhi today was a real headache,2025-04-21 00:00:00,Delhi,headache,reddit,0,0.0045,0,True
+"mujhe bohot cogh ho gaya hai, throat pain bhi hai aur cold bhi",2025-04-22 00:00:00,Delhi,cough,instagram,1,0.9956,1,False
+rash ho gaye hain haath me aur extreme body ache aur muscle pain hai,2025-04-22 00:00:00,Delhi,body ache,twitter,1,0.9983,1,False
+her voice in that song gives me chills every time,2025-04-22 00:00:00,Delhi,chills,instagram,0,0.0035,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-22 00:00:00,Delhi,cough,instagram,0,0.0033,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-22 00:00:00,Delhi,vomiting,twitter,0,0.0021,0,True
+"that new song is so sick, on repeat all day",2025-04-22 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2025-04-22 00:00:00,Delhi,fatigue,twitter,0,0.0042,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-22 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+Bieber fever hit the whole school this week,2025-04-22 00:00:00,Delhi,fever,instagram,0,0.0043,0,True
+horror film dekh ke chils aa gaye boss,2025-04-22 00:00:00,Delhi,chills,twitter,0,0.0042,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-22 00:00:00,Delhi,sore throat,instagram,0,0.003,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-22 00:00:00,Delhi,fever,reddit,0,0.0039,0,True
+"sick burn dude, he did not see that coming",2025-04-23 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+Bieber fever hit the whole school this week,2025-04-23 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+"had to skip work because of severe headeche, but watching the match on TV gives me chills",2025-04-23 00:00:00,Delhi,headache,reddit,0,0.0008,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-23 00:00:00,Delhi,fever,twitter,0,0.0006,0,True
+this project has been such a headache all month,2025-04-23 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+"that new song is so sick, on repeat all day",2025-04-24 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+nauseating how bad this new policy in Delhi is,2025-04-24 00:00:00,Delhi,headache,twitter,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-24 00:00:00,Delhi,cough,twitter,0,0.0032,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-24 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+"mujhe bohot fatiguee ho gaya hai, throat pain bhi hai aur cold bhi",2025-04-25 00:00:00,Delhi,fatigue,twitter,1,0.9969,1,False
+world cup fever has taken over Delhi completely,2025-04-25 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-25 00:00:00,Delhi,headache,reddit,0,0.0006,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-25 00:00:00,Delhi,headache,reddit,0,0.0047,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2025-04-25 00:00:00,Delhi,fatigue,twitter,0,0.002,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-25 00:00:00,Delhi,headache,instagram,0,0.0033,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-25 00:00:00,Delhi,vomiting,reddit,0,0.0021,0,True
+nauseating how bad this new policy in Delhi is,2025-04-25 00:00:00,Delhi,headache,reddit,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-25 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-25 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+that horror movie gave me actual chills,2025-04-26 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+"world cup feever has hit me, but I also have a real sore throat and feever",2025-04-26 00:00:00,Delhi,fever,instagram,0,0.0006,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-26 00:00:00,Delhi,vomiting,reddit,0,0.0025,0,False
+"sick burn dude, he did not see that coming",2025-04-26 00:00:00,Delhi,sick,reddit,0,0.0043,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-26 00:00:00,Delhi,fever,reddit,0,0.0039,0,True
+"joints hurt so bad, running high rash for 4 days now",2025-04-27 00:00:00,Delhi,rash,twitter,1,0.9979,1,False
+mumbai local me travel karna is a severe headache,2025-04-27 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-27 00:00:00,Delhi,nausea,twitter,0,0.0047,0,False
+world cup fever has taken over Delhi completely,2025-04-27 00:00:00,Delhi,pain,instagram,0,0.0045,0,True
+this project has been such a headache all month,2025-04-27 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+nauseating how bad this new policy in Delhi is,2025-04-27 00:00:00,Delhi,headache,twitter,0,0.0037,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-27 00:00:00,Delhi,nausea,instagram,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-27 00:00:00,Delhi,fever,reddit,0,0.0006,0,True
+that horror movie gave me actual chills,2025-04-28 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-28 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-28 00:00:00,Delhi,nausea,reddit,0,0.0032,0,False
+mumbai local me travel karna is a severe headache,2025-04-28 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-28 00:00:00,Delhi,cough,instagram,0,0.0033,0,False
+gold fever swept the mining town in the story,2025-04-28 00:00:00,Delhi,pain,instagram,0,0.0036,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-28 00:00:00,Delhi,cough,instagram,0,0.0047,0,False
+dost ki shadi ka feever chadha hai sabpe,2025-04-29 00:00:00,Delhi,fever,reddit,0,0.0039,0,False
+Bieber fever hit the whole school this week,2025-04-29 00:00:00,Delhi,pain,twitter,0,0.0043,0,True
+gold fever swept the mining town in the story,2025-04-29 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+"I got fever watching this, that movie was so intense",2025-04-29 00:00:00,Delhi,fever,instagram,0,0.0032,0,False
+world cup fever has taken over Delhi completely,2025-04-29 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-30 00:00:00,Delhi,nausea,instagram,0,0.0032,0,False
+horror film dekh ke chills aa gaye boss,2025-04-30 00:00:00,Delhi,chills,reddit,0,0.0042,0,True
+traffic in Delhi today was a real headeche,2025-04-30 00:00:00,Delhi,headache,instagram,0,0.0045,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-30 00:00:00,Delhi,sore throat,instagram,0,0.003,0,True
+this project has been such a headache all month,2025-04-30 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-30 00:00:00,Delhi,cough,twitter,0,0.0047,0,False
+this project has been such a hedache all month,2025-04-01 00:00:00,Delhi,headache,instagram,0,0.0052,0,False
+dost ki shadi ka fevera chadha hai sabpe,2025-04-01 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+gold fever swept the mining town in the story,2025-04-01 00:00:00,Delhi,pain,twitter,0,0.0036,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-01 00:00:00,Delhi,sick,instagram,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-01 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+dealing with the landlord is a total headache,2025-04-01 00:00:00,Delhi,headache,twitter,0,0.005,0,True
+"poora body ache ho raha hai aur feever bhi hai, lagta hai dengue hai",2025-04-02 00:00:00,Delhi,fever,instagram,1,0.9956,1,False
+"vomiting jaise feeling hai aur high nausea hai, joints paining like crazy",2025-04-02 00:00:00,Delhi,nausea,reddit,1,0.9966,1,False
+"joints hurt so bad, running high loss of appetite for 4 days now",2025-04-02 00:00:00,Delhi,loss of appetite,reddit,1,0.9968,1,False
+"my whole family caught something, mainly severe rash and rash, hope it's not serious",2025-04-02 00:00:00,Delhi,rash,instagram,1,0.997,1,False
+"joints hurt so bad, running high muscle pain for 4 days now",2025-04-02 00:00:00,Delhi,muscle pain,instagram,1,0.9987,1,False
+"that new song is so sick, on repeat all day",2025-04-02 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+"world cup fever has hit me, but I also have a real sore throat and vomiting",2025-04-02 00:00:00,Delhi,vomiting,twitter,0,0.0014,0,True
+"I got fever watching this, that movie was so intense",2025-04-02 00:00:00,Delhi,pain,reddit,0,0.0032,0,False
+gold fever swept the mining town in the story,2025-04-02 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+this project has been such a headache all month,2025-04-02 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+Bieber fever hit the whole school this week,2025-04-02 00:00:00,Delhi,pain,instagram,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-02 00:00:00,Delhi,sick,instagram,0,0.0045,0,False
+gold feverr swept the mining town in the story,2025-04-03 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2025-04-03 00:00:00,Delhi,fever,reddit,0,0.0009,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-03 00:00:00,Delhi,headache,instagram,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-04 00:00:00,Delhi,nausea,reddit,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2025-04-04 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+traffic in Delhi today was a real headach,2025-04-04 00:00:00,Delhi,headache,instagram,0,0.0045,0,False
+gold fever swept the mining town in the story,2025-04-04 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2025-04-04 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"I got fever watching this, that movie was so intense",2025-04-04 00:00:00,Delhi,fever,twitter,0,0.0032,0,False
+nauseating how bad this new policy in Delhi is,2025-04-04 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-05 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-05 00:00:00,Delhi,pain,instagram,0,0.0039,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-05 00:00:00,Delhi,cough,instagram,0,0.0047,0,False
+Bieber fever hit the whole school this week,2025-04-05 00:00:00,Delhi,pain,instagram,0,0.0043,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-05 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+that horror movie gave me actual chills,2025-04-05 00:00:00,Delhi,chills,twitter,0,0.0037,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-05 00:00:00,Delhi,nausea,twitter,0,0.0033,0,False
+this project has been such a headache all month,2025-04-05 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+third person in my building sick with cough,2025-04-06 00:00:00,Delhi,cough,twitter,1,0.9943,1,False
+politicians telling lies is giving me a headache in Delhi,2025-04-06 00:00:00,Delhi,headache,reddit,0,0.0033,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2025-04-06 00:00:00,Delhi,rash,twitter,0,0.0025,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-06 00:00:00,Delhi,cough,instagram,0,0.0047,0,False
+horror film dekh ke chills aa gaye boss,2025-04-06 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+Bieber fever hit the whole school this week,2025-04-06 00:00:00,Delhi,fever,instagram,0,0.0043,0,True
+that horror movie gave me actual chills,2025-04-06 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2025-04-06 00:00:00,Delhi,body ache,reddit,0,0.0055,0,True
+Bieber fever hit the whole school this week,2025-04-07 00:00:00,Delhi,pain,reddit,0,0.0043,0,True
+her voice in that song gives me chills every time,2025-04-07 00:00:00,Delhi,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and hedache",2025-04-07 00:00:00,Delhi,headache,twitter,0,0.0005,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-07 00:00:00,Delhi,nausea,instagram,0,0.0033,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2025-04-07 00:00:00,Delhi,chills,reddit,0,0.0012,0,True
+that horror movie gave me actual chills,2025-04-07 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-08 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+mumbai local me travel karna is a severe headache,2025-04-08 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+her voice in that song gives me chills every time,2025-04-08 00:00:00,Delhi,chills,twitter,0,0.0035,0,True
+nauseating how bad this new policy in Delhi is,2025-04-08 00:00:00,Delhi,cough,reddit,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-08 00:00:00,Delhi,fever,instagram,0,0.0045,0,True
+"that new song is so sick, on repeat all day",2025-04-08 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+traffic in Delhi today was a real headache,2025-04-08 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+this project has been such a hedache all month,2025-04-09 00:00:00,Delhi,headache,instagram,0,0.0052,0,False
+nauseating how bad this new policy in Delhi is,2025-04-09 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+her voice in that song gives me chillsa every time,2025-04-09 00:00:00,Delhi,chills,twitter,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-09 00:00:00,Delhi,muscle pain,instagram,0,0.0066,0,True
+horror film dekh ke chills aa gaye boss,2025-04-09 00:00:00,Delhi,chills,reddit,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-09 00:00:00,Delhi,body ache,twitter,0,0.0025,0,False
+gale me kharas hai aur mild sore throat lag raha hai,2025-04-10 00:00:00,Delhi,sore throat,twitter,1,0.9952,1,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-10 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and diarrhea",2025-04-10 00:00:00,Delhi,diarrhea,reddit,0,0.0009,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-10 00:00:00,Delhi,cough,reddit,0,0.0047,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-11 00:00:00,Delhi,headache,instagram,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-11 00:00:00,Delhi,sore throat,twitter,0,0.0017,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2025-04-11 00:00:00,Delhi,cough,twitter,0,0.0012,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-11 00:00:00,Delhi,chills,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Delhi is,2025-04-11 00:00:00,Delhi,nausea,instagram,0,0.0037,0,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-11 00:00:00,Delhi,headache,twitter,0,0.0006,0,True
+"sickk burn dude, he did not see that coming",2025-04-12 00:00:00,Delhi,sick,instagram,0,0.0064,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-12 00:00:00,Delhi,chills,twitter,0,0.0025,0,False
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2025-04-12 00:00:00,Delhi,diarrhea,instagram,0,0.001,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-12 00:00:00,Delhi,shortness of breath,reddit,0,0.0044,0,True
+"sick burn dude, he did not see that coming",2025-04-12 00:00:00,Delhi,sick,reddit,0,0.0043,0,True
+"emergency room wait was 4 hours, doctor said lots of headache cases this week",2025-04-13 00:00:00,Delhi,headache,reddit,1,0.9949,1,False
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and loss of appetite",2025-04-13 00:00:00,Delhi,loss of appetite,twitter,1,0.9973,1,False
+world cup fever has taken over Delhi completely,2025-04-13 00:00:00,Delhi,fever,twitter,0,0.0045,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-13 00:00:00,Delhi,cough,twitter,0,0.0033,0,False
+Bieber feverr hit the whole school this week,2025-04-13 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+nauseating how bad this new policy in Delhi is,2025-04-13 00:00:00,Delhi,cough,twitter,0,0.0037,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-13 00:00:00,Delhi,vomiting,twitter,0,0.0025,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-13 00:00:00,Delhi,sore throat,twitter,0,0.003,0,True
+"I got fever watching this, that movie was so intense",2025-04-13 00:00:00,Delhi,fever,instagram,0,0.0032,0,False
+that horror movie gave me actual chillss,2025-04-13 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+mumbai local me travel karna is a severe headache,2025-04-13 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-14 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+nauseating how bad this new policy in Delhi is,2025-04-14 00:00:00,Delhi,cough,instagram,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-14 00:00:00,Delhi,sore throat,reddit,0,0.0017,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-14 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2025-04-14 00:00:00,Delhi,fatigue,reddit,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-14 00:00:00,Delhi,rash,twitter,0,0.0025,0,False
+Bieber fever hit the whole school this week,2025-04-14 00:00:00,Delhi,pain,reddit,0,0.0043,0,True
+this project has been such a headache all month,2025-04-14 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+third person in my building sick with sore throatt,2025-04-15 00:00:00,Delhi,sore throat,instagram,1,0.9953,1,False
+dealing with the landlord is a total headache,2025-04-15 00:00:00,Delhi,headache,reddit,0,0.005,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-15 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+horror film dekh ke chills aa gaye boss,2025-04-15 00:00:00,Delhi,chills,twitter,0,0.0042,0,True
+traffic in Delhi today was a real headache,2025-04-15 00:00:00,Delhi,headache,instagram,0,0.0045,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-15 00:00:00,Delhi,cough,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Delhi is,2025-04-15 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-15 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2025-04-15 00:00:00,Delhi,shortness of breath,reddit,0,0.0054,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-15 00:00:00,Delhi,headache,twitter,0,0.0032,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-15 00:00:00,Delhi,headache,reddit,0,0.0033,0,False
+that horror movie gave me actual chills,2025-04-16 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-16 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-16 00:00:00,Delhi,fever,instagram,0,0.0006,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-16 00:00:00,Delhi,headache,twitter,0,0.0047,0,False
+that horror movie gave me actual chillss,2025-04-16 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+traffic in Delhi today was a real headache,2025-04-16 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-16 00:00:00,Delhi,cough,twitter,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-17 00:00:00,Delhi,rash,twitter,0,0.0017,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-17 00:00:00,Delhi,sick,instagram,0,0.0063,0,False
+mumbai local me travel karna is a severe headach,2025-04-17 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-17 00:00:00,Delhi,nausea,twitter,0,0.0033,0,False
+world cup fever has taken over Delhi completely,2025-04-17 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2025-04-17 00:00:00,Delhi,nausea,twitter,0,0.0012,0,True
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-17 00:00:00,Delhi,headache,instagram,0,0.0006,0,True
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and loss of appetite",2025-04-18 00:00:00,Delhi,loss of appetite,twitter,1,0.9973,1,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-18 00:00:00,Delhi,rash,reddit,0,0.0017,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-18 00:00:00,Delhi,nausea,instagram,0,0.0032,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-18 00:00:00,Delhi,sore throat,instagram,0,0.003,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-18 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+Bieber fever hit the whole school this week,2025-04-18 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+"sick burn dude, he did not see that coming",2025-04-18 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseous",2025-04-18 00:00:00,Delhi,nausea,instagram,0,0.0007,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-19 00:00:00,Delhi,cough,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2025-04-19 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+this project has been such a headeche all month,2025-04-19 00:00:00,Delhi,headache,instagram,0,0.0052,0,False
+world cup fever has taken over Delhi completely,2025-04-19 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-19 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-20 00:00:00,Delhi,rash,reddit,0,0.0017,0,True
+world cup fever has taken over Delhi completely,2025-04-20 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-20 00:00:00,Delhi,body ache,twitter,0,0.0025,0,False
+"I got fever watching this, that movie was so intense",2025-04-20 00:00:00,Delhi,pain,reddit,0,0.0032,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2025-04-20 00:00:00,Delhi,loss of appetite,reddit,0,0.0046,0,True
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-20 00:00:00,Delhi,sore throat,instagram,0,0.003,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-20 00:00:00,Delhi,headache,reddit,0,0.0032,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-21 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+"sick burn dude, he did not see that coming",2025-04-21 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+Bieber fever hit the whole school this week,2025-04-21 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+"that new song is so sickk, on repeat all day",2025-04-21 00:00:00,Delhi,sick,twitter,0,0.0077,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-21 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+third person in my building sick with chillss,2025-04-22 00:00:00,Delhi,chills,twitter,1,0.9941,1,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-22 00:00:00,Delhi,body ache,instagram,0,0.0025,0,False
+her voice in that song gives me chills every time,2025-04-22 00:00:00,Delhi,chills,twitter,0,0.0035,0,True
+mumbai local me travel karna is a severe headache,2025-04-22 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+world cup fever has taken over Delhi completely,2025-04-22 00:00:00,Delhi,pain,reddit,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-22 00:00:00,Delhi,sore throat,instagram,0,0.0017,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-22 00:00:00,Delhi,fever,twitter,0,0.0039,0,True
+nauseaating how bad this new policy in Delhi is,2025-04-22 00:00:00,Delhi,nausea,instagram,0,0.0066,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-23 00:00:00,Delhi,nausea,twitter,0,0.0033,0,False
+"had to skip work because of severe rashh, but watching the match on TV gives me chills",2025-04-23 00:00:00,Delhi,rash,twitter,0,0.0008,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-23 00:00:00,Delhi,fever,twitter,0,0.0039,0,True
+traffic in Delhi today was a real headache,2025-04-23 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-24 00:00:00,Delhi,shortness of breath,instagram,0,0.0044,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-24 00:00:00,Delhi,sick,twitter,0,0.0063,0,False
+traffic in Delhi today was a real headache,2025-04-24 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+her voice in that song gives me chills every time,2025-04-24 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-25 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+traffic in Delhi today was a real headache,2025-04-25 00:00:00,Delhi,headache,reddit,0,0.0045,0,True
+gold fever swept the mining town in the story,2025-04-25 00:00:00,Delhi,pain,instagram,0,0.0036,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-25 00:00:00,Delhi,fever,twitter,0,0.0006,0,True
+horror film dekh ke chills aa gaye boss,2025-04-26 00:00:00,Delhi,chills,twitter,0,0.0042,0,True
+traffic in Delhi today was a real headache,2025-04-26 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-26 00:00:00,Delhi,fatigue,twitter,0,0.0025,0,False
+"world cup fever has hit me, but I also have a real sore throat and headache",2025-04-27 00:00:00,Delhi,headache,instagram,0,0.0005,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-27 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-27 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-27 00:00:00,Delhi,shortness of breath,reddit,0,0.0044,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-27 00:00:00,Delhi,fever,twitter,0,0.0039,0,True
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-27 00:00:00,Delhi,vomiting,twitter,0,0.0021,0,True
+"world cup fever has hit me, but I also have a real sore throat and body ache",2025-04-27 00:00:00,Delhi,body ache,instagram,0,0.0037,0,True
+her voice in that song gives me chills every time,2025-04-28 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"sick burn dude, he did not see that coming",2025-04-28 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+nauseating how bad this new policy in Delhi is,2025-04-28 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+horror film dekh ke chills aa gaye boss,2025-04-28 00:00:00,Delhi,chills,twitter,0,0.0042,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseous",2025-04-29 00:00:00,Delhi,nausea,instagram,0,0.0007,0,True
+world cup fever has taken over Delhi completely,2025-04-29 00:00:00,Delhi,fever,instagram,0,0.0045,0,True
+gold fever swept the mining town in the story,2025-04-29 00:00:00,Delhi,fever,twitter,0,0.0036,0,True
+"aaj office nahi jaa paunga, severe shortness of breath aur fatigue hai yaar",2025-04-30 00:00:00,Delhi,shortness of breath,twitter,1,0.9956,1,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-30 00:00:00,Delhi,fever,reddit,0,0.0025,0,False
+world cup fever has taken over Delhi completely,2025-04-30 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and chills",2025-04-30 00:00:00,Delhi,chills,instagram,0,0.0011,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-30 00:00:00,Delhi,cough,twitter,0,0.0033,0,False
+this project has been such a headache all month,2025-04-30 00:00:00,Delhi,headache,instagram,0,0.0052,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-30 00:00:00,Delhi,rash,instagram,0,0.0017,0,True
+gold fever swept the mining town in the story,2025-04-01 00:00:00,Delhi,fever,twitter,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2025-04-02 00:00:00,Delhi,sick,instagram,0,0.0043,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2025-04-02 00:00:00,Delhi,rash,reddit,0,0.0025,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-02 00:00:00,Delhi,nausea,twitter,0,0.0047,0,False
+"world cup fever has hit me, but I also have a real sore throat and cough",2025-04-02 00:00:00,Delhi,cough,reddit,0,0.0006,0,True
+horror film dekh ke chillsa aa gaye boss,2025-04-02 00:00:00,Delhi,chills,twitter,0,0.0042,0,False
+horror film dekh ke chills aa gaye boss,2025-04-02 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+third person in my building sick with fevera,2025-04-03 00:00:00,Delhi,fever,twitter,1,0.9941,1,False
+"bachhe ko high fatigue hai do din se, cold syrup de diya hai",2025-04-03 00:00:00,Delhi,fatigue,reddit,1,0.9977,1,False
+"mujhe bohot sore throat ho gaya hai, throat pain bhi hai aur cold bhi",2025-04-03 00:00:00,Delhi,sore throat,reddit,1,0.9958,1,False
+"emergency room wait was 4 hours, doctor said lots of shortness of breathh cases this week",2025-04-03 00:00:00,Delhi,shortness of breath,twitter,1,0.9965,1,False
+"so many people at work have fatigue this week, feels like something is going around",2025-04-03 00:00:00,Delhi,fatigue,reddit,1,0.9975,1,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-03 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+nauseating how bad this new policy in Delhi is,2025-04-03 00:00:00,Delhi,headache,reddit,0,0.0037,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-03 00:00:00,Delhi,sore throat,twitter,0,0.0025,0,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2025-04-03 00:00:00,Delhi,fever,instagram,0,0.0009,0,True
+that horror movie gave me actual chills,2025-04-03 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetite",2025-04-03 00:00:00,Delhi,loss of appetite,twitter,0,0.003,0,True
+"that new song is so sick, on repeat all day",2025-04-03 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+that horror movie gave me actual chillss,2025-04-03 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2025-04-03 00:00:00,Delhi,fatigue,instagram,0,0.0042,0,True
+horror film dekh ke chills aa gaye boss,2025-04-03 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+gold fever swept the mining town in the story,2025-04-03 00:00:00,Delhi,fever,twitter,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2025-04-03 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"mujhe bohot fever ho gaya hai, throat pain bhi hai aur cold bhi",2025-04-04 00:00:00,Delhi,fever,reddit,1,0.9955,1,False
+"local clinic is packed today, lots of dengue-like symptoms and fevera going around Delhi",2025-04-04 00:00:00,Delhi,fever,instagram,1,0.9958,1,False
+Bieber fever hit the whole school this week,2025-04-04 00:00:00,Delhi,pain,twitter,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-04 00:00:00,Delhi,sore throat,instagram,0,0.0025,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2025-04-04 00:00:00,Delhi,fatigue,instagram,0,0.002,0,True
+mumbai local me travel karna is a severe headache,2025-04-04 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-04 00:00:00,Delhi,headache,instagram,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-04 00:00:00,Delhi,fever,instagram,0,0.0006,0,True
+her voice in that song gives me chillsa every time,2025-04-04 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+this project has been such a headache all month,2025-04-05 00:00:00,Delhi,headache,instagram,0,0.0052,0,True
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-05 00:00:00,Delhi,muscle pain,twitter,0,0.0066,0,True
+"I got fever watching this, that movie was so intense",2025-04-05 00:00:00,Delhi,fever,twitter,0,0.0032,0,False
+world cup fever has taken over Delhi completely,2025-04-05 00:00:00,Delhi,pain,instagram,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-05 00:00:00,Delhi,sore throat,instagram,0,0.0017,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-05 00:00:00,Delhi,nausea,twitter,0,0.0047,0,False
+nauseating how bad this new policy in Delhi is,2025-04-05 00:00:00,Delhi,cough,twitter,0,0.0037,0,False
+"vomiting jaise feeling hai aur high vomiting hai, joints paining like crazy",2025-04-06 00:00:00,Delhi,vomiting,reddit,1,0.9972,1,False
+traffic in Delhi today was a real headache,2025-04-06 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-06 00:00:00,Delhi,sick,instagram,0,0.0045,0,False
+dealing with the landlord is a total headache,2025-04-06 00:00:00,Delhi,headache,twitter,0,0.005,0,True
+"I got fever watching this, that movie was so intense",2025-04-06 00:00:00,Delhi,pain,twitter,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-06 00:00:00,Delhi,fatigue,instagram,0,0.0025,0,False
+this project has been such a headache all month,2025-04-06 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2025-04-06 00:00:00,Delhi,muscle pain,reddit,0,0.0084,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-07 00:00:00,Delhi,pain,instagram,0,0.0039,0,True
+world cup fever has taken over Delhi completely,2025-04-07 00:00:00,Delhi,fever,twitter,0,0.0045,0,True
+Bieber fever hit the whole school this week,2025-04-07 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+traffic in Delhi today was a real headache,2025-04-07 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-07 00:00:00,Delhi,cough,twitter,0,0.0047,0,False
+"sick burn dude, he did not see that coming",2025-04-07 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-08 00:00:00,Delhi,cough,twitter,0,0.0047,0,False
+mumbai local me travel karna is a severe headache,2025-04-08 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+"world cup fever has hit me, but I also have a real sore throat and vomiting",2025-04-08 00:00:00,Delhi,vomiting,reddit,0,0.0014,0,True
+gold fever swept the mining town in the story,2025-04-08 00:00:00,Delhi,fever,twitter,0,0.0036,0,True
+nauseating how bad this new policy in Delhi is,2025-04-08 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2025-04-08 00:00:00,Delhi,chills,reddit,0,0.0012,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-08 00:00:00,Delhi,cough,instagram,0,0.0032,0,False
+"I got fever watching this, that movie was so intense",2025-04-08 00:00:00,Delhi,pain,instagram,0,0.0032,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-09 00:00:00,Delhi,cough,reddit,0,0.0047,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-09 00:00:00,Delhi,cough,reddit,0,0.0033,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-09 00:00:00,Delhi,vomiting,twitter,0,0.0021,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-09 00:00:00,Delhi,nausea,reddit,0,0.0032,0,False
+nauseating how bad this new policy in Delhi is,2025-04-09 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+this project has been such a hedache all month,2025-04-10 00:00:00,Delhi,headache,instagram,0,0.0052,0,False
+dost ki shadi ka fevera chadha hai sabpe,2025-04-10 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+gold fever swept the mining town in the story,2025-04-10 00:00:00,Delhi,pain,twitter,0,0.0036,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-10 00:00:00,Delhi,sick,instagram,0,0.0045,0,False
+dealing with the landlord is a total headache,2025-04-10 00:00:00,Delhi,headache,twitter,0,0.005,0,True
+"poora body ache ho raha hai aur feever bhi hai, lagta hai dengue hai",2025-04-11 00:00:00,Delhi,fever,instagram,1,0.9956,1,False
+"vomiting jaise feeling hai aur high nausea hai, joints paining like crazy",2025-04-11 00:00:00,Delhi,nausea,reddit,1,0.9966,1,False
+"joints hurt so bad, running high loss of appetite for 4 days now",2025-04-11 00:00:00,Delhi,loss of appetite,reddit,1,0.9968,1,False
+"my whole family caught something, mainly severe rash and rash, hope it's not serious",2025-04-11 00:00:00,Delhi,rash,instagram,1,0.997,1,False
+"joints hurt so bad, running high muscle pain for 4 days now",2025-04-11 00:00:00,Delhi,muscle pain,instagram,1,0.9987,1,False
+"that new song is so sick, on repeat all day",2025-04-11 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+"world cup fever has hit me, but I also have a real sore throat and vomiting",2025-04-11 00:00:00,Delhi,vomiting,twitter,0,0.0014,0,True
+nauseating how bad this new policy in Delhi is,2025-04-11 00:00:00,Delhi,cough,instagram,0,0.0037,0,False
+"I got fever watching this, that movie was so intense",2025-04-11 00:00:00,Delhi,pain,reddit,0,0.0032,0,False
+this project has been such a headache all month,2025-04-11 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+Bieber fever hit the whole school this week,2025-04-11 00:00:00,Delhi,pain,instagram,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-11 00:00:00,Delhi,sick,instagram,0,0.0045,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-12 00:00:00,Delhi,nausea,reddit,0,0.0047,0,False
+gold feverr swept the mining town in the story,2025-04-12 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2025-04-12 00:00:00,Delhi,fever,reddit,0,0.0009,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-12 00:00:00,Delhi,headache,instagram,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-13 00:00:00,Delhi,nausea,reddit,0,0.0025,0,False
+traffic in Delhi today was a real headach,2025-04-13 00:00:00,Delhi,headache,instagram,0,0.0045,0,False
+gold fever swept the mining town in the story,2025-04-13 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2025-04-13 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"I got fever watching this, that movie was so intense",2025-04-13 00:00:00,Delhi,fever,twitter,0,0.0032,0,False
+nauseating how bad this new policy in Delhi is,2025-04-13 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-14 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-14 00:00:00,Delhi,pain,instagram,0,0.0039,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-14 00:00:00,Delhi,cough,instagram,0,0.0047,0,False
+Bieber fever hit the whole school this week,2025-04-14 00:00:00,Delhi,pain,instagram,0,0.0043,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-14 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+that horror movie gave me actual chills,2025-04-14 00:00:00,Delhi,chills,twitter,0,0.0037,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-14 00:00:00,Delhi,nausea,twitter,0,0.0033,0,False
+horror film dekh ke chills aa gaye boss,2025-04-14 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+this project has been such a headache all month,2025-04-14 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+third person in my building sick with cough,2025-04-15 00:00:00,Delhi,cough,twitter,1,0.9943,1,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2025-04-15 00:00:00,Delhi,rash,twitter,0,0.0025,0,True
+nauseating how bad this new policy in Delhi is,2025-04-15 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-15 00:00:00,Delhi,cough,instagram,0,0.0047,0,False
+horror film dekh ke chills aa gaye boss,2025-04-15 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+Bieber fever hit the whole school this week,2025-04-15 00:00:00,Delhi,fever,instagram,0,0.0043,0,True
+that horror movie gave me actual chills,2025-04-15 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2025-04-15 00:00:00,Delhi,body ache,reddit,0,0.0055,0,True
+Bieber fever hit the whole school this week,2025-04-16 00:00:00,Delhi,pain,reddit,0,0.0043,0,True
+her voice in that song gives me chills every time,2025-04-16 00:00:00,Delhi,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and hedache",2025-04-16 00:00:00,Delhi,headache,twitter,0,0.0005,0,True
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2025-04-16 00:00:00,Delhi,chills,reddit,0,0.0012,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-17 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+mumbai local me travel karna is a severe headache,2025-04-17 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+her voice in that song gives me chills every time,2025-04-17 00:00:00,Delhi,chills,twitter,0,0.0035,0,True
+nauseating how bad this new policy in Delhi is,2025-04-17 00:00:00,Delhi,cough,reddit,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-17 00:00:00,Delhi,fever,instagram,0,0.0045,0,True
+"that new song is so sick, on repeat all day",2025-04-17 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+that horror movie gave me actual chills,2025-04-18 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+this project has been such a hedache all month,2025-04-18 00:00:00,Delhi,headache,instagram,0,0.0052,0,False
+nauseating how bad this new policy in Delhi is,2025-04-18 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+her voice in that song gives me chillsa every time,2025-04-18 00:00:00,Delhi,chills,twitter,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-18 00:00:00,Delhi,muscle pain,instagram,0,0.0066,0,True
+horror film dekh ke chills aa gaye boss,2025-04-18 00:00:00,Delhi,chills,reddit,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-18 00:00:00,Delhi,body ache,twitter,0,0.0025,0,False
+gale me kharas hai aur mild sore throat lag raha hai,2025-04-19 00:00:00,Delhi,sore throat,twitter,1,0.9952,1,False
+politicians telling lies is giving me a headache in Delhi,2025-04-19 00:00:00,Delhi,headache,instagram,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and diarrhea",2025-04-19 00:00:00,Delhi,diarrhea,reddit,0,0.0009,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-19 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+"I got fever watching this, that movie was so intense",2025-04-19 00:00:00,Delhi,fever,reddit,0,0.0032,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-19 00:00:00,Delhi,cough,reddit,0,0.0047,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-20 00:00:00,Delhi,headache,instagram,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-20 00:00:00,Delhi,sore throat,twitter,0,0.0017,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2025-04-20 00:00:00,Delhi,cough,twitter,0,0.0012,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-20 00:00:00,Delhi,chills,twitter,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2025-04-20 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+nauseating how bad this new policy in Delhi is,2025-04-20 00:00:00,Delhi,nausea,instagram,0,0.0037,0,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-20 00:00:00,Delhi,headache,twitter,0,0.0006,0,True
+"sickk burn dude, he did not see that coming",2025-04-21 00:00:00,Delhi,sick,instagram,0,0.0064,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-21 00:00:00,Delhi,chills,twitter,0,0.0025,0,False
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2025-04-21 00:00:00,Delhi,diarrhea,instagram,0,0.001,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-21 00:00:00,Delhi,shortness of breath,reddit,0,0.0044,0,True
+"sick burn dude, he did not see that coming",2025-04-21 00:00:00,Delhi,sick,reddit,0,0.0043,0,True
+"emergency room wait was 4 hours, doctor said lots of headache cases this week",2025-04-22 00:00:00,Delhi,headache,reddit,1,0.9949,1,False
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and loss of appetite",2025-04-22 00:00:00,Delhi,loss of appetite,twitter,1,0.9973,1,False
+world cup fever has taken over Delhi completely,2025-04-22 00:00:00,Delhi,fever,twitter,0,0.0045,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-22 00:00:00,Delhi,cough,twitter,0,0.0033,0,False
+Bieber feverr hit the whole school this week,2025-04-22 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+nauseating how bad this new policy in Delhi is,2025-04-22 00:00:00,Delhi,cough,twitter,0,0.0037,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-22 00:00:00,Delhi,vomiting,twitter,0,0.0025,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-22 00:00:00,Delhi,sore throat,twitter,0,0.003,0,True
+"I got fever watching this, that movie was so intense",2025-04-22 00:00:00,Delhi,fever,instagram,0,0.0032,0,False
+that horror movie gave me actual chillss,2025-04-22 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-23 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+nauseating how bad this new policy in Delhi is,2025-04-23 00:00:00,Delhi,cough,instagram,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-23 00:00:00,Delhi,sore throat,reddit,0,0.0017,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-23 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2025-04-23 00:00:00,Delhi,fatigue,reddit,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-23 00:00:00,Delhi,rash,twitter,0,0.0025,0,False
+Bieber fever hit the whole school this week,2025-04-23 00:00:00,Delhi,pain,reddit,0,0.0043,0,True
+third person in my building sick with sore throatt,2025-04-24 00:00:00,Delhi,sore throat,instagram,1,0.9953,1,False
+dealing with the landlord is a total headache,2025-04-24 00:00:00,Delhi,headache,reddit,0,0.005,0,True
+horror film dekh ke chills aa gaye boss,2025-04-24 00:00:00,Delhi,chills,twitter,0,0.0042,0,True
+traffic in Delhi today was a real headache,2025-04-24 00:00:00,Delhi,headache,instagram,0,0.0045,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-24 00:00:00,Delhi,cough,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Delhi is,2025-04-24 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-24 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2025-04-24 00:00:00,Delhi,shortness of breath,reddit,0,0.0054,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-24 00:00:00,Delhi,headache,twitter,0,0.0032,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-24 00:00:00,Delhi,headache,reddit,0,0.0033,0,False
+that horror movie gave me actual chills,2025-04-25 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-25 00:00:00,Delhi,fever,instagram,0,0.0006,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-25 00:00:00,Delhi,headache,twitter,0,0.0047,0,False
+that horror movie gave me actual chillss,2025-04-25 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+traffic in Delhi today was a real headache,2025-04-25 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-25 00:00:00,Delhi,cough,twitter,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-26 00:00:00,Delhi,rash,twitter,0,0.0017,0,True
+her voice in that song gives me chills every time,2025-04-26 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-26 00:00:00,Delhi,sick,instagram,0,0.0063,0,False
+mumbai local me travel karna is a severe headach,2025-04-26 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-26 00:00:00,Delhi,nausea,twitter,0,0.0033,0,False
+world cup fever has taken over Delhi completely,2025-04-26 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2025-04-26 00:00:00,Delhi,nausea,twitter,0,0.0012,0,True
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-26 00:00:00,Delhi,headache,instagram,0,0.0006,0,True
+that horror movie gave me actual chills,2025-04-26 00:00:00,Delhi,chills,twitter,0,0.0037,0,False
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and loss of appetite",2025-04-27 00:00:00,Delhi,loss of appetite,twitter,1,0.9973,1,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-27 00:00:00,Delhi,rash,reddit,0,0.0017,0,True
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-27 00:00:00,Delhi,sore throat,instagram,0,0.003,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-27 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+Bieber fever hit the whole school this week,2025-04-27 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+"sick burn dude, he did not see that coming",2025-04-27 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseous",2025-04-27 00:00:00,Delhi,nausea,instagram,0,0.0007,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-28 00:00:00,Delhi,cough,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2025-04-28 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+this project has been such a headeche all month,2025-04-28 00:00:00,Delhi,headache,instagram,0,0.0052,0,False
+world cup fever has taken over Delhi completely,2025-04-28 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-28 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+this project has been such a headache all month,2025-04-28 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-29 00:00:00,Delhi,rash,reddit,0,0.0017,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-29 00:00:00,Delhi,body ache,twitter,0,0.0025,0,False
+"I got fever watching this, that movie was so intense",2025-04-29 00:00:00,Delhi,pain,reddit,0,0.0032,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2025-04-29 00:00:00,Delhi,loss of appetite,reddit,0,0.0046,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-29 00:00:00,Delhi,headache,reddit,0,0.0032,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-30 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-30 00:00:00,Delhi,fever,reddit,0,0.0039,0,True
+Bieber fever hit the whole school this week,2025-04-30 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+"that new song is so sickk, on repeat all day",2025-04-30 00:00:00,Delhi,sick,twitter,0,0.0077,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-30 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+world cup fever has taken over Delhi completely,2025-04-01 00:00:00,Delhi,pain,instagram,0,0.0045,0,True
+gold fever swept the mining town in the story,2025-04-01 00:00:00,Delhi,fever,twitter,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2025-04-02 00:00:00,Delhi,sick,instagram,0,0.0043,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2025-04-02 00:00:00,Delhi,rash,reddit,0,0.0025,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-02 00:00:00,Delhi,nausea,twitter,0,0.0047,0,False
+gold fever swept the mining town in the story,2025-04-02 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+"world cup fever has hit me, but I also have a real sore throat and cough",2025-04-02 00:00:00,Delhi,cough,reddit,0,0.0006,0,True
+"I got fever watching this, that movie was so intense",2025-04-02 00:00:00,Delhi,pain,reddit,0,0.0032,0,False
+horror film dekh ke chillsa aa gaye boss,2025-04-02 00:00:00,Delhi,chills,twitter,0,0.0042,0,False
+horror film dekh ke chills aa gaye boss,2025-04-02 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+third person in my building sick with fevera,2025-04-03 00:00:00,Delhi,fever,twitter,1,0.9941,1,False
+"bachhe ko high fatigue hai do din se, cold syrup de diya hai",2025-04-03 00:00:00,Delhi,fatigue,reddit,1,0.9977,1,False
+"mujhe bohot sore throat ho gaya hai, throat pain bhi hai aur cold bhi",2025-04-03 00:00:00,Delhi,sore throat,reddit,1,0.9958,1,False
+"emergency room wait was 4 hours, doctor said lots of shortness of breathh cases this week",2025-04-03 00:00:00,Delhi,shortness of breath,twitter,1,0.9965,1,False
+"so many people at work have fatigue this week, feels like something is going around",2025-04-03 00:00:00,Delhi,fatigue,reddit,1,0.9975,1,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-03 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+nauseating how bad this new policy in Delhi is,2025-04-03 00:00:00,Delhi,headache,reddit,0,0.0037,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-03 00:00:00,Delhi,sore throat,twitter,0,0.0025,0,False
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2025-04-03 00:00:00,Delhi,fever,instagram,0,0.0009,0,True
+that horror movie gave me actual chills,2025-04-03 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and loss of appetite",2025-04-03 00:00:00,Delhi,loss of appetite,twitter,0,0.003,0,True
+"that new song is so sick, on repeat all day",2025-04-03 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+that horror movie gave me actual chillss,2025-04-03 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2025-04-03 00:00:00,Delhi,fatigue,instagram,0,0.0042,0,True
+horror film dekh ke chills aa gaye boss,2025-04-03 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+gold fever swept the mining town in the story,2025-04-03 00:00:00,Delhi,fever,twitter,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2025-04-03 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"mujhe bohot fever ho gaya hai, throat pain bhi hai aur cold bhi",2025-04-04 00:00:00,Delhi,fever,reddit,1,0.9955,1,False
+"local clinic is packed today, lots of dengue-like symptoms and fevera going around Delhi",2025-04-04 00:00:00,Delhi,fever,instagram,1,0.9958,1,False
+Bieber fever hit the whole school this week,2025-04-04 00:00:00,Delhi,pain,twitter,0,0.0043,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-04 00:00:00,Delhi,sore throat,instagram,0,0.0025,0,False
+"had to skip work because of severe fatigue, but watching the match on TV gives me chills",2025-04-04 00:00:00,Delhi,fatigue,instagram,0,0.002,0,True
+her voice in that song gives me chills every time,2025-04-04 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+mumbai local me travel karna is a severe headache,2025-04-04 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-04 00:00:00,Delhi,headache,instagram,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-04 00:00:00,Delhi,fever,instagram,0,0.0006,0,True
+"I got fever watching this, that movie was so intense",2025-04-04 00:00:00,Delhi,pain,twitter,0,0.0032,0,False
+her voice in that song gives me chillsa every time,2025-04-04 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+this project has been such a headache all month,2025-04-05 00:00:00,Delhi,headache,instagram,0,0.0052,0,True
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-05 00:00:00,Delhi,muscle pain,twitter,0,0.0066,0,True
+"I got fever watching this, that movie was so intense",2025-04-05 00:00:00,Delhi,fever,twitter,0,0.0032,0,False
+world cup fever has taken over Delhi completely,2025-04-05 00:00:00,Delhi,pain,instagram,0,0.0045,0,True
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-05 00:00:00,Delhi,sore throat,instagram,0,0.0017,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-05 00:00:00,Delhi,nausea,twitter,0,0.0047,0,False
+nauseating how bad this new policy in Delhi is,2025-04-05 00:00:00,Delhi,cough,twitter,0,0.0037,0,False
+"vomiting jaise feeling hai aur high vomiting hai, joints paining like crazy",2025-04-06 00:00:00,Delhi,vomiting,reddit,1,0.9972,1,False
+traffic in Delhi today was a real headache,2025-04-06 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2025-04-06 00:00:00,Delhi,rash,twitter,0,0.0025,0,True
+Bieber fever hit the whole school this week,2025-04-06 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-06 00:00:00,Delhi,sick,instagram,0,0.0045,0,False
+dealing with the landlord is a total headache,2025-04-06 00:00:00,Delhi,headache,twitter,0,0.005,0,True
+"I got fever watching this, that movie was so intense",2025-04-06 00:00:00,Delhi,pain,twitter,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-06 00:00:00,Delhi,fatigue,instagram,0,0.0025,0,False
+this project has been such a headache all month,2025-04-06 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+"had to skip work because of severe muscle pain, but watching the match on TV gives me chills",2025-04-06 00:00:00,Delhi,muscle pain,reddit,0,0.0084,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-07 00:00:00,Delhi,pain,instagram,0,0.0039,0,True
+world cup fever has taken over Delhi completely,2025-04-07 00:00:00,Delhi,fever,twitter,0,0.0045,0,True
+Bieber fever hit the whole school this week,2025-04-07 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+traffic in Delhi today was a real headache,2025-04-07 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-07 00:00:00,Delhi,cough,twitter,0,0.0047,0,False
+"sick burn dude, he did not see that coming",2025-04-07 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-08 00:00:00,Delhi,cough,twitter,0,0.0047,0,False
+mumbai local me travel karna is a severe headache,2025-04-08 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+"world cup fever has hit me, but I also have a real sore throat and vomiting",2025-04-08 00:00:00,Delhi,vomiting,reddit,0,0.0014,0,True
+gold fever swept the mining town in the story,2025-04-08 00:00:00,Delhi,fever,twitter,0,0.0036,0,True
+nauseating how bad this new policy in Delhi is,2025-04-08 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2025-04-08 00:00:00,Delhi,chills,reddit,0,0.0012,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-08 00:00:00,Delhi,cough,instagram,0,0.0032,0,False
+"I got fever watching this, that movie was so intense",2025-04-08 00:00:00,Delhi,pain,instagram,0,0.0032,0,False
+that horror movie gave me actual chills,2025-04-09 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-09 00:00:00,Delhi,cough,reddit,0,0.0047,0,False
+Bieber fever hit the whole school this week,2025-04-09 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-09 00:00:00,Delhi,cough,reddit,0,0.0033,0,False
+"had to skip work because of severe vomiting, but watching the match on TV gives me chills",2025-04-09 00:00:00,Delhi,vomiting,twitter,0,0.0021,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-09 00:00:00,Delhi,nausea,reddit,0,0.0032,0,False
+nauseating how bad this new policy in Delhi is,2025-04-09 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+this project has been such a hedache all month,2025-04-10 00:00:00,Delhi,headache,instagram,0,0.0052,0,False
+dost ki shadi ka fevera chadha hai sabpe,2025-04-10 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+gold fever swept the mining town in the story,2025-04-10 00:00:00,Delhi,pain,twitter,0,0.0036,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-10 00:00:00,Delhi,sick,instagram,0,0.0045,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-10 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+dealing with the landlord is a total headache,2025-04-10 00:00:00,Delhi,headache,twitter,0,0.005,0,True
+"poora body ache ho raha hai aur feever bhi hai, lagta hai dengue hai",2025-04-11 00:00:00,Delhi,fever,instagram,1,0.9956,1,False
+"vomiting jaise feeling hai aur high nausea hai, joints paining like crazy",2025-04-11 00:00:00,Delhi,nausea,reddit,1,0.9966,1,False
+"joints hurt so bad, running high loss of appetite for 4 days now",2025-04-11 00:00:00,Delhi,loss of appetite,reddit,1,0.9968,1,False
+"my whole family caught something, mainly severe rash and rash, hope it's not serious",2025-04-11 00:00:00,Delhi,rash,instagram,1,0.997,1,False
+"joints hurt so bad, running high muscle pain for 4 days now",2025-04-11 00:00:00,Delhi,muscle pain,instagram,1,0.9987,1,False
+"that new song is so sick, on repeat all day",2025-04-11 00:00:00,Delhi,sick,reddit,0,0.0039,0,False
+"world cup fever has hit me, but I also have a real sore throat and vomiting",2025-04-11 00:00:00,Delhi,vomiting,twitter,0,0.0014,0,True
+nauseating how bad this new policy in Delhi is,2025-04-11 00:00:00,Delhi,cough,instagram,0,0.0037,0,False
+"I got fever watching this, that movie was so intense",2025-04-11 00:00:00,Delhi,pain,reddit,0,0.0032,0,False
+gold fever swept the mining town in the story,2025-04-11 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+this project has been such a headache all month,2025-04-11 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+Bieber fever hit the whole school this week,2025-04-11 00:00:00,Delhi,pain,instagram,0,0.0043,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-11 00:00:00,Delhi,sick,instagram,0,0.0045,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-12 00:00:00,Delhi,nausea,reddit,0,0.0047,0,False
+gold feverr swept the mining town in the story,2025-04-12 00:00:00,Delhi,fever,reddit,0,0.0036,0,True
+"had to skip work because of severe fever, but watching the match on TV gives me chills",2025-04-12 00:00:00,Delhi,fever,reddit,0,0.0009,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-12 00:00:00,Delhi,headache,instagram,0,0.0032,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-13 00:00:00,Delhi,nausea,reddit,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2025-04-13 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+traffic in Delhi today was a real headach,2025-04-13 00:00:00,Delhi,headache,instagram,0,0.0045,0,False
+gold fever swept the mining town in the story,2025-04-13 00:00:00,Delhi,fever,instagram,0,0.0036,0,True
+"sick burn dude, he did not see that coming",2025-04-13 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"I got fever watching this, that movie was so intense",2025-04-13 00:00:00,Delhi,fever,twitter,0,0.0032,0,False
+nauseating how bad this new policy in Delhi is,2025-04-13 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-14 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-14 00:00:00,Delhi,pain,instagram,0,0.0039,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-14 00:00:00,Delhi,cough,instagram,0,0.0047,0,False
+Bieber fever hit the whole school this week,2025-04-14 00:00:00,Delhi,pain,instagram,0,0.0043,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-14 00:00:00,Delhi,cough,reddit,0,0.0032,0,False
+that horror movie gave me actual chills,2025-04-14 00:00:00,Delhi,chills,twitter,0,0.0037,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-14 00:00:00,Delhi,nausea,twitter,0,0.0033,0,False
+horror film dekh ke chills aa gaye boss,2025-04-14 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+this project has been such a headache all month,2025-04-14 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+third person in my building sick with cough,2025-04-15 00:00:00,Delhi,cough,twitter,1,0.9943,1,False
+politicians telling lies is giving me a headache in Delhi,2025-04-15 00:00:00,Delhi,headache,reddit,0,0.0033,0,False
+"had to skip work because of severe rash, but watching the match on TV gives me chills",2025-04-15 00:00:00,Delhi,rash,twitter,0,0.0025,0,True
+nauseating how bad this new policy in Delhi is,2025-04-15 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-15 00:00:00,Delhi,cough,instagram,0,0.0047,0,False
+horror film dekh ke chills aa gaye boss,2025-04-15 00:00:00,Delhi,chills,instagram,0,0.0042,0,True
+Bieber fever hit the whole school this week,2025-04-15 00:00:00,Delhi,fever,instagram,0,0.0043,0,True
+that horror movie gave me actual chills,2025-04-15 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+"had to skip work because of severe body ache, but watching the match on TV gives me chills",2025-04-15 00:00:00,Delhi,body ache,reddit,0,0.0055,0,True
+Bieber fever hit the whole school this week,2025-04-16 00:00:00,Delhi,pain,reddit,0,0.0043,0,True
+her voice in that song gives me chills every time,2025-04-16 00:00:00,Delhi,chills,instagram,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and hedache",2025-04-16 00:00:00,Delhi,headache,twitter,0,0.0005,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-16 00:00:00,Delhi,nausea,instagram,0,0.0033,0,False
+"had to skip work because of severe chills, but watching the match on TV gives me chills",2025-04-16 00:00:00,Delhi,chills,reddit,0,0.0012,0,True
+that horror movie gave me actual chills,2025-04-16 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-17 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+mumbai local me travel karna is a severe headache,2025-04-17 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+her voice in that song gives me chills every time,2025-04-17 00:00:00,Delhi,chills,twitter,0,0.0035,0,True
+nauseating how bad this new policy in Delhi is,2025-04-17 00:00:00,Delhi,cough,reddit,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-17 00:00:00,Delhi,fever,instagram,0,0.0045,0,True
+"that new song is so sick, on repeat all day",2025-04-17 00:00:00,Delhi,sick,twitter,0,0.0039,0,False
+traffic in Delhi today was a real headache,2025-04-17 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+that horror movie gave me actual chills,2025-04-18 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+this project has been such a hedache all month,2025-04-18 00:00:00,Delhi,headache,instagram,0,0.0052,0,False
+nauseating how bad this new policy in Delhi is,2025-04-18 00:00:00,Delhi,nausea,twitter,0,0.0037,0,False
+her voice in that song gives me chillsa every time,2025-04-18 00:00:00,Delhi,chills,twitter,0,0.0035,0,True
+"world cup fever has hit me, but I also have a real sore throat and muscle pain",2025-04-18 00:00:00,Delhi,muscle pain,instagram,0,0.0066,0,True
+horror film dekh ke chills aa gaye boss,2025-04-18 00:00:00,Delhi,chills,reddit,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-18 00:00:00,Delhi,body ache,twitter,0,0.0025,0,False
+gale me kharas hai aur mild sore throat lag raha hai,2025-04-19 00:00:00,Delhi,sore throat,twitter,1,0.9952,1,False
+politicians telling lies is giving me a headache in Delhi,2025-04-19 00:00:00,Delhi,headache,instagram,0,0.0033,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-19 00:00:00,Delhi,fever,instagram,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and diarrhea",2025-04-19 00:00:00,Delhi,diarrhea,reddit,0,0.0009,0,True
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-19 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
+"I got fever watching this, that movie was so intense",2025-04-19 00:00:00,Delhi,fever,reddit,0,0.0032,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-19 00:00:00,Delhi,cough,reddit,0,0.0047,0,False
+"oh great, another 'headache' of a Monday in Delhi",2025-04-20 00:00:00,Delhi,headache,instagram,0,0.0032,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-20 00:00:00,Delhi,sore throat,twitter,0,0.0017,0,True
+"had to skip work because of severe cough, but watching the match on TV gives me chills",2025-04-20 00:00:00,Delhi,cough,twitter,0,0.0012,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-20 00:00:00,Delhi,chills,twitter,0,0.0025,0,False
+"that new song is so sick, on repeat all day",2025-04-20 00:00:00,Delhi,sick,instagram,0,0.0039,0,False
+nauseating how bad this new policy in Delhi is,2025-04-20 00:00:00,Delhi,nausea,instagram,0,0.0037,0,False
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-20 00:00:00,Delhi,headache,twitter,0,0.0006,0,True
+"sickk burn dude, he did not see that coming",2025-04-21 00:00:00,Delhi,sick,instagram,0,0.0064,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-21 00:00:00,Delhi,chills,twitter,0,0.0025,0,False
+"had to skip work because of severe diarrhea, but watching the match on TV gives me chills",2025-04-21 00:00:00,Delhi,diarrhea,instagram,0,0.001,0,True
+"world cup fever has hit me, but I also have a real sore throat and shortness of breath",2025-04-21 00:00:00,Delhi,shortness of breath,reddit,0,0.0044,0,True
+"sick burn dude, he did not see that coming",2025-04-21 00:00:00,Delhi,sick,reddit,0,0.0043,0,True
+"emergency room wait was 4 hours, doctor said lots of headache cases this week",2025-04-22 00:00:00,Delhi,headache,reddit,1,0.9949,1,False
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and loss of appetite",2025-04-22 00:00:00,Delhi,loss of appetite,twitter,1,0.9973,1,False
+world cup fever has taken over Delhi completely,2025-04-22 00:00:00,Delhi,fever,twitter,0,0.0045,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-22 00:00:00,Delhi,cough,twitter,0,0.0033,0,False
+Bieber feverr hit the whole school this week,2025-04-22 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+nauseating how bad this new policy in Delhi is,2025-04-22 00:00:00,Delhi,cough,twitter,0,0.0037,0,False
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-22 00:00:00,Delhi,vomiting,twitter,0,0.0025,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-22 00:00:00,Delhi,sore throat,twitter,0,0.003,0,True
+"I got fever watching this, that movie was so intense",2025-04-22 00:00:00,Delhi,fever,instagram,0,0.0032,0,False
+that horror movie gave me actual chillss,2025-04-22 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+mumbai local me travel karna is a severe headache,2025-04-22 00:00:00,Delhi,headache,twitter,0,0.0055,0,False
+cough cough sure Delhi traffic is 'fine' today,2025-04-23 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+nauseating how bad this new policy in Delhi is,2025-04-23 00:00:00,Delhi,cough,instagram,0,0.0037,0,False
+"world cup fever has hit me, but I also have a real sore throat and sore throat",2025-04-23 00:00:00,Delhi,sore throat,reddit,0,0.0017,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-23 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and fatigue",2025-04-23 00:00:00,Delhi,fatigue,reddit,0,0.0042,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-23 00:00:00,Delhi,rash,twitter,0,0.0025,0,False
+Bieber fever hit the whole school this week,2025-04-23 00:00:00,Delhi,pain,reddit,0,0.0043,0,True
+this project has been such a headache all month,2025-04-23 00:00:00,Delhi,headache,twitter,0,0.0052,0,True
+third person in my building sick with sore throatt,2025-04-24 00:00:00,Delhi,sore throat,instagram,1,0.9953,1,False
+dealing with the landlord is a total headache,2025-04-24 00:00:00,Delhi,headache,reddit,0,0.005,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-24 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+horror film dekh ke chills aa gaye boss,2025-04-24 00:00:00,Delhi,chills,twitter,0,0.0042,0,True
+traffic in Delhi today was a real headache,2025-04-24 00:00:00,Delhi,headache,instagram,0,0.0045,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-24 00:00:00,Delhi,cough,twitter,0,0.0025,0,False
+nauseating how bad this new policy in Delhi is,2025-04-24 00:00:00,Delhi,nausea,reddit,0,0.0037,0,False
+world cup fever has taken over Delhi completely,2025-04-24 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+"had to skip work because of severe shortness of breath, but watching the match on TV gives me chills",2025-04-24 00:00:00,Delhi,shortness of breath,reddit,0,0.0054,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-24 00:00:00,Delhi,headache,twitter,0,0.0032,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-24 00:00:00,Delhi,headache,reddit,0,0.0033,0,False
+that horror movie gave me actual chills,2025-04-25 00:00:00,Delhi,chills,reddit,0,0.0037,0,False
+dost ki shadi ka fever chadha hai sabpe,2025-04-25 00:00:00,Delhi,pain,reddit,0,0.0039,0,True
+"world cup fever has hit me, but I also have a real sore throat and fever",2025-04-25 00:00:00,Delhi,fever,instagram,0,0.0006,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-25 00:00:00,Delhi,headache,twitter,0,0.0047,0,False
+that horror movie gave me actual chillss,2025-04-25 00:00:00,Delhi,chills,instagram,0,0.0037,0,False
+traffic in Delhi today was a real headache,2025-04-25 00:00:00,Delhi,headache,twitter,0,0.0045,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-25 00:00:00,Delhi,cough,twitter,0,0.0033,0,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-26 00:00:00,Delhi,rash,twitter,0,0.0017,0,True
+her voice in that song gives me chills every time,2025-04-26 00:00:00,Delhi,chills,reddit,0,0.0035,0,True
+"kya sickk beat hai bhai, loop pe chal raha hai",2025-04-26 00:00:00,Delhi,sick,instagram,0,0.0063,0,False
+mumbai local me travel karna is a severe headach,2025-04-26 00:00:00,Delhi,headache,reddit,0,0.0055,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-26 00:00:00,Delhi,nausea,twitter,0,0.0033,0,False
+world cup fever has taken over Delhi completely,2025-04-26 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+"had to skip work because of severe nausea, but watching the match on TV gives me chills",2025-04-26 00:00:00,Delhi,nausea,twitter,0,0.0012,0,True
+"had to skip work because of severe headache, but watching the match on TV gives me chills",2025-04-26 00:00:00,Delhi,headache,instagram,0,0.0006,0,True
+that horror movie gave me actual chills,2025-04-26 00:00:00,Delhi,chills,twitter,0,0.0037,0,False
+"doctor ne checkup bola hai, platelet low lag rahe hain, extreme fatigue and loss of appetite",2025-04-27 00:00:00,Delhi,loss of appetite,twitter,1,0.9973,1,False
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-27 00:00:00,Delhi,rash,reddit,0,0.0017,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-27 00:00:00,Delhi,nausea,instagram,0,0.0032,0,False
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-27 00:00:00,Delhi,sore throat,instagram,0,0.003,0,True
+politicians telling lies is giving me a headache in Delhi,2025-04-27 00:00:00,Delhi,headache,twitter,0,0.0033,0,False
+Bieber fever hit the whole school this week,2025-04-27 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+"sick burn dude, he did not see that coming",2025-04-27 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+"world cup fever has hit me, but I also have a real sore throat and nauseous",2025-04-27 00:00:00,Delhi,nausea,instagram,0,0.0007,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-28 00:00:00,Delhi,cough,twitter,0,0.0032,0,False
+Bieber fever hit the whole school this week,2025-04-28 00:00:00,Delhi,fever,reddit,0,0.0043,0,True
+this project has been such a headeche all month,2025-04-28 00:00:00,Delhi,headache,instagram,0,0.0052,0,False
+world cup fever has taken over Delhi completely,2025-04-28 00:00:00,Delhi,pain,twitter,0,0.0045,0,True
+cough cough sure Delhi traffic is 'fine' today,2025-04-28 00:00:00,Delhi,headache,instagram,0,0.0047,0,False
+this project has been such a headache all month,2025-04-28 00:00:00,Delhi,headache,reddit,0,0.0052,0,True
+"world cup fever has hit me, but I also have a real sore throat and rash",2025-04-29 00:00:00,Delhi,rash,reddit,0,0.0017,0,True
+world cup fever has taken over Delhi completely,2025-04-29 00:00:00,Delhi,fever,reddit,0,0.0045,0,True
+"my body aches because of the heavy gym workout, not because I am sick",2025-04-29 00:00:00,Delhi,body ache,twitter,0,0.0025,0,False
+"I got fever watching this, that movie was so intense",2025-04-29 00:00:00,Delhi,pain,reddit,0,0.0032,0,False
+"had to skip work because of severe loss of appetite, but watching the match on TV gives me chills",2025-04-29 00:00:00,Delhi,loss of appetite,reddit,0,0.0046,0,True
+"had to skip work because of severe sore throat, but watching the match on TV gives me chills",2025-04-29 00:00:00,Delhi,sore throat,instagram,0,0.003,0,True
+"oh great, another 'headache' of a Monday in Delhi",2025-04-29 00:00:00,Delhi,headache,reddit,0,0.0032,0,False
+politicians telling lies is giving me a headache in Delhi,2025-04-30 00:00:00,Delhi,nausea,reddit,0,0.0033,0,False
+"sick burn dude, he did not see that coming",2025-04-30 00:00:00,Delhi,sick,twitter,0,0.0043,0,True
+dost ki shadi ka fever chadha hai sabpe,2025-04-30 00:00:00,Delhi,fever,reddit,0,0.0039,0,True
+Bieber fever hit the whole school this week,2025-04-30 00:00:00,Delhi,fever,twitter,0,0.0043,0,True
+"that new song is so sickk, on repeat all day",2025-04-30 00:00:00,Delhi,sick,twitter,0,0.0077,0,False
+"kya sick beat hai bhai, loop pe chal raha hai",2025-04-30 00:00:00,Delhi,sick,reddit,0,0.0045,0,False
