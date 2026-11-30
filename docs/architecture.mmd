@@ -1,0 +1,14 @@
+flowchart TD
+    A["External sources<br/>News RSS · GDELT · NewsAPI<br/>Mastodon · WHO · data.gov.in"] --> C["Collection & source cache"]
+    B["Synthetic fallback<br/>social/news/trend baseline"] --> C
+    C --> D["Raw source data<br/>data/raw_source/"]
+    D --> E["Normalize & partition<br/>data/raw/"]
+    E --> F["Noise filtering<br/>rules + TF-IDF classifier"]
+    F --> G["Cleaned data<br/>data/cleaned/"]
+    G --> H["Feature engineering<br/>trend · temporal · spatial"]
+    H --> I["Multimodal fusion table"]
+    I --> J["Model training & validation<br/>13 model families · CV · temporal CV"]
+    K["Credible reference data<br/>IDSP · WHO · government sources"] --> L["Independent corroboration"]
+    J --> L
+    L --> M["Published reports & alerts<br/>outputs/"]
+    M --> N["Streamlit dashboard"]
